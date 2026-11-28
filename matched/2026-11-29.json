@@ -1,0 +1,782 @@
+{
+  "run_date": "2026-11-29",
+  "today": "2026-11-29",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "TP.HCM",
+        "daily_hours": null,
+        "end": "2027-01-26",
+        "from_cross": "Lâm Văn Bền",
+        "note": "1 nguon B (vovgiaothong.vn, ban tin 27/11). So TB 42609 lay tu voh.com.vn/htv.vn (ngoai whitelist) — bai VOV khong ghi so TB; chi tiet xem log 29/11. Cam xe so-mi ro-mooc ca hai huong.",
+        "notice_no": "42609/TB-SXD-BTKT",
+        "sources": [
+          {
+            "evidence": [
+              "Từ hôm nay 27/11 đến hết ngày 26/1/2027, TP.HCM cấm xe sơ-mi rơ-moóc lưu thông theo cả hai hướng trên đường Trần Xuân Soạn, đoạn từ đường Lâm Văn Bền đến cầu Rạch Ông, để phục vụ thi công công trình nâng cấp, cải tạo chống ngập.",
+              "Các phương tiện này được hướng dẫn đi theo lộ trình thay thế: Trần Xuân Soạn – Lâm Văn Bền – Nguyễn Thị Thập – Hoàng Trọng Mậu – Trần Xuân Soạn và ngược lại."
+            ],
+            "published": "2026-11-27",
+            "tier": "B",
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-ngay-27-11-d57041.html"
+          }
+        ],
+        "start": "2026-11-27",
+        "street": "Trần Xuân Soạn",
+        "to_cross": "cầu Rạch Ông",
+        "turn": null,
+        "type": "VEHICLE_BAN",
+        "vehicles": [
+          "truck"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-ngay-27-11-d57041.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "geometry_raw": [
+          [
+            10.7518694,
+            106.7158332
+          ],
+          [
+            10.7518687,
+            106.7157432
+          ],
+          [
+            10.7518643,
+            106.7151681
+          ],
+          [
+            10.7518629,
+            106.714977
+          ],
+          [
+            10.7518602,
+            106.7146325
+          ],
+          [
+            10.7518557,
+            106.7140378
+          ],
+          [
+            10.7518531,
+            106.7136893
+          ],
+          [
+            10.7518511,
+            106.7134266
+          ],
+          [
+            10.751848,
+            106.7130227
+          ],
+          [
+            10.7518436,
+            106.7124427
+          ],
+          [
+            10.7518423,
+            106.712281
+          ],
+          [
+            10.7518417,
+            106.7122033
+          ],
+          [
+            10.751839,
+            106.7118408
+          ],
+          [
+            10.7518341,
+            106.7112039
+          ],
+          [
+            10.7518288,
+            106.7105013
+          ],
+          [
+            10.7518273,
+            106.7103143
+          ],
+          [
+            10.751822,
+            106.7096133
+          ],
+          [
+            10.751821,
+            106.7094862
+          ],
+          [
+            10.7518162,
+            106.7088518
+          ],
+          [
+            10.7518064,
+            106.707568
+          ],
+          [
+            10.7518053,
+            106.7074289
+          ],
+          [
+            10.7517997,
+            106.70669
+          ],
+          [
+            10.7517943,
+            106.7059778
+          ],
+          [
+            10.7517915,
+            106.7056104
+          ],
+          [
+            10.751786,
+            106.7051849
+          ],
+          [
+            10.7517862,
+            106.7051422
+          ],
+          [
+            10.7517869,
+            106.7050119
+          ],
+          [
+            10.7517888,
+            106.7049191
+          ],
+          [
+            10.7517899,
+            106.7048639
+          ],
+          [
+            10.7517924,
+            106.704688
+          ],
+          [
+            10.7517836,
+            106.7040081
+          ],
+          [
+            10.7517777,
+            106.7035544
+          ],
+          [
+            10.7517715,
+            106.7028463
+          ],
+          [
+            10.7517677,
+            106.7023641
+          ],
+          [
+            10.7517668,
+            106.702184
+          ],
+          [
+            10.7517666,
+            106.7021482
+          ],
+          [
+            10.7517644,
+            106.701785
+          ],
+          [
+            10.7517598,
+            106.70145
+          ],
+          [
+            10.7517551,
+            106.7011031
+          ],
+          [
+            10.7517338,
+            106.7002898
+          ],
+          [
+            10.7517288,
+            106.7001892
+          ],
+          [
+            10.751727,
+            106.6997533
+          ],
+          [
+            10.7517251,
+            106.6992778
+          ],
+          [
+            10.7517247,
+            106.6991923
+          ],
+          [
+            10.7517243,
+            106.6990763
+          ],
+          [
+            10.7517237,
+            106.6989264
+          ],
+          [
+            10.7517229,
+            106.698717
+          ],
+          [
+            10.7517206,
+            106.6986141
+          ],
+          [
+            10.751721,
+            106.6984938
+          ],
+          [
+            10.751723,
+            106.6977945
+          ],
+          [
+            10.7517236,
+            106.6975692
+          ],
+          [
+            10.7517242,
+            106.6973319
+          ],
+          [
+            10.7517253,
+            106.6969684
+          ],
+          [
+            10.7517259,
+            106.6967512
+          ],
+          [
+            10.751706,
+            106.6960994
+          ],
+          [
+            10.7517019,
+            106.6956885
+          ],
+          [
+            10.7517016,
+            106.695658
+          ],
+          [
+            10.7517006,
+            106.6955852
+          ],
+          [
+            10.7516997,
+            106.6954734
+          ],
+          [
+            10.7517005,
+            106.6953761
+          ],
+          [
+            10.7517008,
+            106.6953452
+          ],
+          [
+            10.7517068,
+            106.6946553
+          ],
+          [
+            10.7517033,
+            106.6944495
+          ],
+          [
+            10.7516447,
+            106.6940276
+          ],
+          [
+            10.7515878,
+            106.6937244
+          ],
+          [
+            10.7515272,
+            106.6934101
+          ],
+          [
+            10.7514896,
+            106.6932086
+          ],
+          [
+            10.7514511,
+            106.6930148
+          ],
+          [
+            10.751421,
+            106.6928702
+          ],
+          [
+            10.7513332,
+            106.6924193
+          ],
+          [
+            10.7512604,
+            106.6920857
+          ],
+          [
+            10.7512445,
+            106.6920173
+          ]
+        ],
+        "length_m": 2606.8,
+        "way_nodes": [
+          366466532,
+          6769884409,
+          2156217937,
+          2156217936,
+          5778820370,
+          6783106410,
+          366402244,
+          2156217933,
+          6783106417,
+          6783106422,
+          366473188,
+          6783171975,
+          2156217932,
+          2302060719,
+          5778755617,
+          6783171976,
+          366438993,
+          6783171977,
+          366439129,
+          366473777,
+          6783171978,
+          366441577,
+          6783155097,
+          5778755637,
+          6783155098,
+          14299508587,
+          366388361,
+          14299508588,
+          6783155099,
+          2159588455,
+          2159588453,
+          366422333,
+          2159588451,
+          366425895,
+          2159588450,
+          13673913454,
+          366464405,
+          11209227688,
+          366390363,
+          366463885,
+          2314025626,
+          5778659794,
+          6783155100,
+          5778659804,
+          5778659796,
+          6783155101,
+          366427276,
+          366382203,
+          11553003076,
+          5813622291,
+          5813622284,
+          6778201365,
+          6783155102,
+          366431629,
+          6778201368,
+          13441792851,
+          6783155104,
+          6435398358,
+          10709291225,
+          13441792848,
+          13441792849,
+          366381209,
+          2692556769,
+          366372405,
+          2692556767,
+          2156217910,
+          6783155103,
+          2154852773,
+          11811394769,
+          2156217894,
+          2309294271,
+          5813691633
+        ],
+        "osm_blocked_tags": false,
+        "osm_highway_values": [
+          "secondary"
+        ]
+      },
+      "match_error": null,
+      "level": "SOFT",
+      "level_reason": null
+    },
+    {
+      "record": {
+        "allowed_direction": "từ Xuân Hồng đến Cách Mạng Tháng Tám",
+        "backlog": true,
+        "city": "TP.HCM",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": "Xuân Hồng",
+        "note": "Backlog: bai thanhnien 15/9/2026 (goi ST7 ga Bay Hien), start lay theo ngay dang bai theo tien le Mai Thi Luu 26/11. Doan mot chieu tai cong truong ga ST7; khong xung dot BH1/BH2 (cam re tai nut giao). Them nguon A ttbc-hcm.gov.vn (ban tin tong hop 16/9, trich dung bai Thanh Nien) — tien le CMT8 18/11.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Ngoài ra, đường Trường Chinh đoạn tại công trường sẽ tổ chức lưu thông 1 chiều theo hướng từ đường Xuân Hồng đến đường Cách Mạng Tháng Tám.",
+              "Tại nhà ga ST7 (ga Bảy Hiền) nằm trên trục Cách Mạng Tháng Tám và Trường Chinh, thời gian thi công dự kiến kéo dài 1.257 ngày qua 5 giai đoạn."
+            ],
+            "published": "2026-09-15",
+            "tier": "B",
+            "url": "https://thanhnien.vn/loat-tuyen-duong-doi-thanh-1-chieu-cam-xe-de-lam-3-ga-ngam-metro-2-tphcm-185260915113040966.htm"
+          },
+          {
+            "evidence": [
+              "Ngoài ra, đường Trường Chinh đoạn tại công trường sẽ tổ chức lưu thông 1 chiều theo hướng từ đường Xuân Hồng đến đường Cách Mạng Tháng Tám."
+            ],
+            "published": "2026-09-16",
+            "tier": "A",
+            "url": "https://ttbc-hcm.gov.vn/print/1022128.html"
+          }
+        ],
+        "start": "2026-09-15",
+        "street": "Trường Chinh",
+        "to_cross": "Cách Mạng Tháng Tám",
+        "turn": null,
+        "type": "ONEWAY",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://thanhnien.vn/loat-tuyen-duong-doi-thanh-1-chieu-cam-xe-de-lam-3-ga-ngam-metro-2-tphcm-185260915113040966.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+            "tier": "A"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "allowed_direction_dest": true,
+          "start": true,
+          "start_via_published": true,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "no_intersection:Cách Mạng Tháng Tám",
+      "level": "REJECT",
+      "level_reason": "no_intersection:Cách Mạng Tháng Tám"
+    },
+    {
+      "record": {
+        "allowed_direction": "từ Lê Trọng Tấn đến Cộng Hòa",
+        "backlog": true,
+        "city": "TP.HCM",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": "Cộng Hòa",
+        "note": "Backlog: bai thanhnien 15/9/2026 (goi ST9 ga Ba Queo, 'ke tu 16.9'). Cam o to THEO HUONG Cong Hoa -> Le Trong Tan; allowed_direction ghi huong nguoc lai (van duoc di) de assemble_day suy banned=forward theo tien le VEHICLE_BAN Truong Chinh. Them nguon A ttbc-hcm.gov.vn (ban tin tong hop 16/9, trich dung bai Thanh Nien).",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Cùng thời điểm này, đường Tân Kỳ Tân Quý áp dụng cấm xe ô tô lưu thông theo hướng từ đường Cộng Hòa đến đường Lê Trọng Tấn, còn đường Huỳnh Văn Gấm áp dụng cấm xe ô tô di chuyển theo hướng từ đường Tân Kỳ Tân Quý đến đường Hồ Đắc Di.",
+              "Đối với nhà ga ST9 (ga Bà Quẹo), kể từ 16.9, lòng đường Trường Chinh tại khu vực nhà ga sẽ bị rào chắn một phần để phục vụ thi công."
+            ],
+            "published": "2026-09-15",
+            "tier": "B",
+            "url": "https://thanhnien.vn/loat-tuyen-duong-doi-thanh-1-chieu-cam-xe-de-lam-3-ga-ngam-metro-2-tphcm-185260915113040966.htm"
+          },
+          {
+            "evidence": [
+              "Cùng thời điểm này, đường Tân Kỳ Tân Quý áp dụng cấm xe ô tô lưu thông theo hướng từ đường Cộng Hòa đến đường Lê Trọng Tấn, còn đường Huỳnh Văn Gấm áp dụng cấm xe ô tô di chuyển theo hướng từ đường Tân Kỳ Tân Quý đến đường Hồ Đắc Di.",
+              "Đối với nhà ga ST9 (ga Bà Quẹo), kể từ 16/9, lòng đường Trường Chinh tại khu vực nhà ga sẽ bị rào chắn một phần để phục vụ thi công."
+            ],
+            "published": "2026-09-16",
+            "tier": "A",
+            "url": "https://ttbc-hcm.gov.vn/print/1022128.html"
+          }
+        ],
+        "start": "2026-09-16",
+        "street": "Tân Kỳ Tân Quý",
+        "to_cross": "Lê Trọng Tấn",
+        "turn": null,
+        "type": "VEHICLE_BAN",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://thanhnien.vn/loat-tuyen-duong-doi-thanh-1-chieu-cam-xe-de-lam-3-ga-ngam-metro-2-tphcm-185260915113040966.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+            "tier": "A"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "geometry_raw": [
+          [
+            10.8041927,
+            106.6375256
+          ],
+          [
+            10.804165,
+            106.6374421
+          ],
+          [
+            10.8041547,
+            106.6374109
+          ],
+          [
+            10.8040649,
+            106.637148
+          ],
+          [
+            10.8040327,
+            106.6370537
+          ],
+          [
+            10.8039448,
+            106.6367398
+          ],
+          [
+            10.8039377,
+            106.6367018
+          ],
+          [
+            10.8039128,
+            106.6364665
+          ],
+          [
+            10.8038534,
+            106.6359242
+          ],
+          [
+            10.8038478,
+            106.6358732
+          ],
+          [
+            10.8038408,
+            106.635809
+          ],
+          [
+            10.803833,
+            106.6357388
+          ],
+          [
+            10.8038267,
+            106.6356653
+          ],
+          [
+            10.803823,
+            106.6356224
+          ],
+          [
+            10.8037738,
+            106.6351318
+          ],
+          [
+            10.8037259,
+            106.6347618
+          ],
+          [
+            10.8036702,
+            106.6342544
+          ],
+          [
+            10.8036273,
+            106.6338631
+          ],
+          [
+            10.8036297,
+            106.6338353
+          ],
+          [
+            10.8035762,
+            106.6333356
+          ],
+          [
+            10.8035322,
+            106.6329663
+          ],
+          [
+            10.8035284,
+            106.6329338
+          ],
+          [
+            10.8035152,
+            106.6328232
+          ]
+        ],
+        "length_m": 520.7,
+        "way_nodes": [
+          11399978032,
+          11402929533,
+          11402929532,
+          11453123701,
+          5762610002,
+          11446167734,
+          11252164639,
+          5762610004,
+          11446167738,
+          11446167737,
+          11446167735,
+          11446167736,
+          11453135189,
+          11453135190,
+          5762610000,
+          5762610001,
+          11955485434,
+          5758081996,
+          12067831161,
+          5003306375,
+          12069333678,
+          12069333679,
+          2621185426
+        ],
+        "osm_blocked_tags": false,
+        "osm_highway_values": [
+          "secondary"
+        ]
+      },
+      "match_error": null,
+      "level": "HARD",
+      "level_reason": null
+    },
+    {
+      "record": {
+        "allowed_direction": "từ Hồ Đắc Di đến Tân Kỳ Tân Quý",
+        "backlog": true,
+        "city": "TP.HCM",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": "Tân Kỳ Tân Quý",
+        "note": "Backlog: bai thanhnien 15/9/2026 (goi ST9, 'ke tu 16.9'). Cam o to THEO HUONG Tan Ky Tan Quy -> Ho Dac Di; allowed_direction ghi huong nguoc lai de assemble_day suy banned=forward. Them nguon A ttbc-hcm.gov.vn (ban tin tong hop 16/9, trich dung bai Thanh Nien).",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Cùng thời điểm này, đường Tân Kỳ Tân Quý áp dụng cấm xe ô tô lưu thông theo hướng từ đường Cộng Hòa đến đường Lê Trọng Tấn, còn đường Huỳnh Văn Gấm áp dụng cấm xe ô tô di chuyển theo hướng từ đường Tân Kỳ Tân Quý đến đường Hồ Đắc Di.",
+              "Đối với nhà ga ST9 (ga Bà Quẹo), kể từ 16.9, lòng đường Trường Chinh tại khu vực nhà ga sẽ bị rào chắn một phần để phục vụ thi công."
+            ],
+            "published": "2026-09-15",
+            "tier": "B",
+            "url": "https://thanhnien.vn/loat-tuyen-duong-doi-thanh-1-chieu-cam-xe-de-lam-3-ga-ngam-metro-2-tphcm-185260915113040966.htm"
+          },
+          {
+            "evidence": [
+              "Cùng thời điểm này, đường Tân Kỳ Tân Quý áp dụng cấm xe ô tô lưu thông theo hướng từ đường Cộng Hòa đến đường Lê Trọng Tấn, còn đường Huỳnh Văn Gấm áp dụng cấm xe ô tô di chuyển theo hướng từ đường Tân Kỳ Tân Quý đến đường Hồ Đắc Di.",
+              "Đối với nhà ga ST9 (ga Bà Quẹo), kể từ 16/9, lòng đường Trường Chinh tại khu vực nhà ga sẽ bị rào chắn một phần để phục vụ thi công."
+            ],
+            "published": "2026-09-16",
+            "tier": "A",
+            "url": "https://ttbc-hcm.gov.vn/print/1022128.html"
+          }
+        ],
+        "start": "2026-09-16",
+        "street": "Huỳnh Văn Gấm",
+        "to_cross": "Hồ Đắc Di",
+        "turn": null,
+        "type": "VEHICLE_BAN",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://thanhnien.vn/loat-tuyen-duong-doi-thanh-1-chieu-cam-xe-de-lam-3-ga-ngam-metro-2-tphcm-185260915113040966.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+            "tier": "A"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "geometry_raw": [
+          [
+            10.8036273,
+            106.6338631
+          ],
+          [
+            10.8040635,
+            106.6338064
+          ],
+          [
+            10.8047427,
+            106.6337104
+          ],
+          [
+            10.8058076,
+            106.633551
+          ]
+        ],
+        "length_m": 244.8,
+        "way_nodes": [
+          5758081996,
+          6717933382,
+          6717969905,
+          366403692
+        ],
+        "osm_blocked_tags": false,
+        "osm_highway_values": [
+          "residential"
+        ]
+      },
+      "match_error": null,
+      "level": "HARD",
+      "level_reason": null
+    }
+  ]
+}

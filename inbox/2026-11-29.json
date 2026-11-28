@@ -1,0 +1,153 @@
+{
+  "agent": "muse",
+  "articles_read": 83,
+  "records": [
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "TP.HCM",
+      "daily_hours": null,
+      "end": "2027-01-26",
+      "from_cross": "Lâm Văn Bền",
+      "note": "1 nguon B (vovgiaothong.vn, ban tin 27/11). So TB 42609 lay tu voh.com.vn/htv.vn (ngoai whitelist) — bai VOV khong ghi so TB; chi tiet xem log 29/11. Cam xe so-mi ro-mooc ca hai huong.",
+      "notice_no": "42609/TB-SXD-BTKT",
+      "sources": [
+        {
+          "evidence": [
+            "Từ hôm nay 27/11 đến hết ngày 26/1/2027, TP.HCM cấm xe sơ-mi rơ-moóc lưu thông theo cả hai hướng trên đường Trần Xuân Soạn, đoạn từ đường Lâm Văn Bền đến cầu Rạch Ông, để phục vụ thi công công trình nâng cấp, cải tạo chống ngập.",
+            "Các phương tiện này được hướng dẫn đi theo lộ trình thay thế: Trần Xuân Soạn – Lâm Văn Bền – Nguyễn Thị Thập – Hoàng Trọng Mậu – Trần Xuân Soạn và ngược lại."
+          ],
+          "published": "2026-11-27",
+          "tier": "B",
+          "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-ngay-27-11-d57041.html"
+        }
+      ],
+      "start": "2026-11-27",
+      "street": "Trần Xuân Soạn",
+      "to_cross": "cầu Rạch Ông",
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "truck"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": "từ Xuân Hồng đến Cách Mạng Tháng Tám",
+      "backlog": true,
+      "city": "TP.HCM",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Xuân Hồng",
+      "note": "Backlog: bai thanhnien 15/9/2026 (goi ST7 ga Bay Hien), start lay theo ngay dang bai theo tien le Mai Thi Luu 26/11. Doan mot chieu tai cong truong ga ST7; khong xung dot BH1/BH2 (cam re tai nut giao). Them nguon A ttbc-hcm.gov.vn (ban tin tong hop 16/9, trich dung bai Thanh Nien) — tien le CMT8 18/11.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Ngoài ra, đường Trường Chinh đoạn tại công trường sẽ tổ chức lưu thông 1 chiều theo hướng từ đường Xuân Hồng đến đường Cách Mạng Tháng Tám.",
+            "Tại nhà ga ST7 (ga Bảy Hiền) nằm trên trục Cách Mạng Tháng Tám và Trường Chinh, thời gian thi công dự kiến kéo dài 1.257 ngày qua 5 giai đoạn."
+          ],
+          "published": "2026-09-15",
+          "tier": "B",
+          "url": "https://thanhnien.vn/loat-tuyen-duong-doi-thanh-1-chieu-cam-xe-de-lam-3-ga-ngam-metro-2-tphcm-185260915113040966.htm"
+        },
+        {
+          "evidence": [
+            "Ngoài ra, đường Trường Chinh đoạn tại công trường sẽ tổ chức lưu thông 1 chiều theo hướng từ đường Xuân Hồng đến đường Cách Mạng Tháng Tám."
+          ],
+          "published": "2026-09-16",
+          "tier": "A",
+          "url": "https://ttbc-hcm.gov.vn/print/1022128.html"
+        }
+      ],
+      "start": "2026-09-15",
+      "street": "Trường Chinh",
+      "to_cross": "Cách Mạng Tháng Tám",
+      "turn": null,
+      "type": "ONEWAY",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": "từ Lê Trọng Tấn đến Cộng Hòa",
+      "backlog": true,
+      "city": "TP.HCM",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Cộng Hòa",
+      "note": "Backlog: bai thanhnien 15/9/2026 (goi ST9 ga Ba Queo, 'ke tu 16.9'). Cam o to THEO HUONG Cong Hoa -> Le Trong Tan; allowed_direction ghi huong nguoc lai (van duoc di) de assemble_day suy banned=forward theo tien le VEHICLE_BAN Truong Chinh. Them nguon A ttbc-hcm.gov.vn (ban tin tong hop 16/9, trich dung bai Thanh Nien).",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Cùng thời điểm này, đường Tân Kỳ Tân Quý áp dụng cấm xe ô tô lưu thông theo hướng từ đường Cộng Hòa đến đường Lê Trọng Tấn, còn đường Huỳnh Văn Gấm áp dụng cấm xe ô tô di chuyển theo hướng từ đường Tân Kỳ Tân Quý đến đường Hồ Đắc Di.",
+            "Đối với nhà ga ST9 (ga Bà Quẹo), kể từ 16.9, lòng đường Trường Chinh tại khu vực nhà ga sẽ bị rào chắn một phần để phục vụ thi công."
+          ],
+          "published": "2026-09-15",
+          "tier": "B",
+          "url": "https://thanhnien.vn/loat-tuyen-duong-doi-thanh-1-chieu-cam-xe-de-lam-3-ga-ngam-metro-2-tphcm-185260915113040966.htm"
+        },
+        {
+          "evidence": [
+            "Cùng thời điểm này, đường Tân Kỳ Tân Quý áp dụng cấm xe ô tô lưu thông theo hướng từ đường Cộng Hòa đến đường Lê Trọng Tấn, còn đường Huỳnh Văn Gấm áp dụng cấm xe ô tô di chuyển theo hướng từ đường Tân Kỳ Tân Quý đến đường Hồ Đắc Di.",
+            "Đối với nhà ga ST9 (ga Bà Quẹo), kể từ 16/9, lòng đường Trường Chinh tại khu vực nhà ga sẽ bị rào chắn một phần để phục vụ thi công."
+          ],
+          "published": "2026-09-16",
+          "tier": "A",
+          "url": "https://ttbc-hcm.gov.vn/print/1022128.html"
+        }
+      ],
+      "start": "2026-09-16",
+      "street": "Tân Kỳ Tân Quý",
+      "to_cross": "Lê Trọng Tấn",
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": "từ Hồ Đắc Di đến Tân Kỳ Tân Quý",
+      "backlog": true,
+      "city": "TP.HCM",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Tân Kỳ Tân Quý",
+      "note": "Backlog: bai thanhnien 15/9/2026 (goi ST9, 'ke tu 16.9'). Cam o to THEO HUONG Tan Ky Tan Quy -> Ho Dac Di; allowed_direction ghi huong nguoc lai de assemble_day suy banned=forward. Them nguon A ttbc-hcm.gov.vn (ban tin tong hop 16/9, trich dung bai Thanh Nien).",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Cùng thời điểm này, đường Tân Kỳ Tân Quý áp dụng cấm xe ô tô lưu thông theo hướng từ đường Cộng Hòa đến đường Lê Trọng Tấn, còn đường Huỳnh Văn Gấm áp dụng cấm xe ô tô di chuyển theo hướng từ đường Tân Kỳ Tân Quý đến đường Hồ Đắc Di.",
+            "Đối với nhà ga ST9 (ga Bà Quẹo), kể từ 16.9, lòng đường Trường Chinh tại khu vực nhà ga sẽ bị rào chắn một phần để phục vụ thi công."
+          ],
+          "published": "2026-09-15",
+          "tier": "B",
+          "url": "https://thanhnien.vn/loat-tuyen-duong-doi-thanh-1-chieu-cam-xe-de-lam-3-ga-ngam-metro-2-tphcm-185260915113040966.htm"
+        },
+        {
+          "evidence": [
+            "Cùng thời điểm này, đường Tân Kỳ Tân Quý áp dụng cấm xe ô tô lưu thông theo hướng từ đường Cộng Hòa đến đường Lê Trọng Tấn, còn đường Huỳnh Văn Gấm áp dụng cấm xe ô tô di chuyển theo hướng từ đường Tân Kỳ Tân Quý đến đường Hồ Đắc Di.",
+            "Đối với nhà ga ST9 (ga Bà Quẹo), kể từ 16/9, lòng đường Trường Chinh tại khu vực nhà ga sẽ bị rào chắn một phần để phục vụ thi công."
+          ],
+          "published": "2026-09-16",
+          "tier": "A",
+          "url": "https://ttbc-hcm.gov.vn/print/1022128.html"
+        }
+      ],
+      "start": "2026-09-16",
+      "street": "Huỳnh Văn Gấm",
+      "to_cross": "Hồ Đắc Di",
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": null
+    }
+  ],
+  "run_date": "2026-11-29"
+}
