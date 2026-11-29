@@ -1,0 +1,169 @@
+{
+ "date": "2026-11-30",
+ "source": "suspected-finished.json (generated 2026-11-29)",
+ "results": [
+  {
+   "way_id": 1457057529,
+   "record_id": "hanoi-new-road-open-vanh-dai-4-song-hanh-w1457057529",
+   "level": "HARD",
+   "level_reason": "3 nguon B khac domain",
+   "paved_since_before": true,
+   "sources": [
+    {
+     "url": "https://hanoimoi.vn/du-an-vanh-dai-4-la-kinh-nghiem-de-ha-noi-trien-khai-duong-vanh-dai-5-1766588.html",
+     "tier": "B",
+     "published": "2026-11-19"
+    },
+    {
+     "url": "https://vov.vn/chinh-tri/doan-dai-bieu-quoc-hoi-thanh-pho-ha-noi-giam-sat-du-an-duong-vanh-dai-4-post1351980.vov",
+     "tier": "B",
+     "published": "2026-11-21"
+    },
+    {
+     "url": "https://tienphong.vn/ha-tang-lien-vung-mo-rong-khong-gian-kinh-te-phia-nam-ha-noi-post1897722.tpo",
+     "tier": "B",
+     "published": "2026-11-27"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-11-28 -> osm_knows=false"
+  },
+  {
+   "way_id": 1566860113,
+   "record_id": "hanoi-new-road-open-vanh-dai-4-song-hanh-w1566860113",
+   "level": "HARD",
+   "level_reason": "3 nguon B khac domain",
+   "paved_since_before": true,
+   "sources": [
+    {
+     "url": "https://hanoimoi.vn/du-an-vanh-dai-4-la-kinh-nghiem-de-ha-noi-trien-khai-duong-vanh-dai-5-1766588.html",
+     "tier": "B",
+     "published": "2026-11-19"
+    },
+    {
+     "url": "https://vov.vn/chinh-tri/doan-dai-bieu-quoc-hoi-thanh-pho-ha-noi-giam-sat-du-an-duong-vanh-dai-4-post1351980.vov",
+     "tier": "B",
+     "published": "2026-11-21"
+    },
+    {
+     "url": "https://tienphong.vn/ha-tang-lien-vung-mo-rong-khong-gian-kinh-te-phia-nam-ha-noi-post1897722.tpo",
+     "tier": "B",
+     "published": "2026-11-27"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-11-28 -> osm_knows=false"
+  },
+  {
+   "way_id": 1178123701,
+   "record_id": "hanoi-new-road-open-vanh-dai-2-w1178123701",
+   "level": "HARD",
+   "level_reason": "2 nguon B khac domain",
+   "paved_since_before": true,
+   "sources": [
+    {
+     "url": "https://vov.gov.vn/chinh-thuc-thong-xe-duong-vanh-dai-2-tren-cao-tu-nga-tu-so-den-cau-vinh-tuy-dtnew-461088",
+     "tier": "B",
+     "published": "2023-01-11"
+    },
+    {
+     "url": "https://dttc.sggp.org.vn/ha-noi-thong-xe-vanh-dai-2-tren-cao-tu-nga-tu-so-den-cau-vinh-tuy-post101224.html",
+     "tier": "B",
+     "published": "2023-01-11"
+    }
+   ],
+   "osm": "highway=proposed trong pbf 2026-11-28 -> osm_knows=false"
+  },
+  {
+   "way_id": 1176087578,
+   "record_id": "hanoi-new-road-open-vanh-dai-2-w1176087578",
+   "level": "HARD",
+   "level_reason": "2 nguon B khac domain",
+   "paved_since_before": true,
+   "sources": [
+    {
+     "url": "https://vov.gov.vn/chinh-thuc-thong-xe-duong-vanh-dai-2-tren-cao-tu-nga-tu-so-den-cau-vinh-tuy-dtnew-461088",
+     "tier": "B",
+     "published": "2023-01-11"
+    },
+    {
+     "url": "https://dttc.sggp.org.vn/ha-noi-thong-xe-vanh-dai-2-tren-cao-tu-nga-tu-so-den-cau-vinh-tuy-post101224.html",
+     "tier": "B",
+     "published": "2023-01-11"
+    }
+   ],
+   "osm": "highway=proposed trong pbf 2026-11-28 -> osm_knows=false"
+  },
+  {
+   "way_id": 1182385572,
+   "record_id": "hcm-new-road-open-n4-2-w1182385572",
+   "level": "SOFT",
+   "level_reason": "1 nguon B",
+   "paved_since_before": true,
+   "sources": [
+    {
+     "url": "https://thanhnien.vn/cau-n4-mo-huong-moi-giao-thong-tai-nut-giao-an-phu-thay-doi-ra-sao-185260824165538043.htm",
+     "tier": "B",
+     "published": "2026-08-25"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-11-28 -> osm_knows=false"
+  },
+  {
+   "way_id": 771909991,
+   "record_id": "hanoi-new-road-open-duong-dinh-nghe-keo-dai-w771909991",
+   "level": "HARD",
+   "level_reason": "2 nguon B khac domain",
+   "paved_since_before": true,
+   "sources": [
+    {
+     "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
+     "tier": "B",
+     "published": "2026-11-13"
+    },
+    {
+     "url": "https://dantri.com.vn/bat-dong-san/ba-tuyen-vanh-dai-ha-noi-tang-toc-thi-cong-truoc-them-apec-2027-20261128113807138.htm",
+     "tier": "B",
+     "published": "2026-11-28"
+    }
+   ],
+   "osm": "highway=primary + access=no trong pbf 2026-11-28 -> osm_knows=false"
+  },
+  {
+   "way_id": 1552255194,
+   "record_id": "hanoi-new-road-open-vanh-dai-1-w1552255194",
+   "level": "HARD",
+   "level_reason": "2 nguon B khac domain",
+   "paved_since_before": true,
+   "sources": [
+    {
+     "url": "https://dantri.com.vn/bat-dong-san/toan-canh-duong-vanh-dai-ha-noi-tuyen-da-khep-kin-tuyen-con-dang-do-20261126014020516.htm",
+     "tier": "B",
+     "published": "2026-11-26"
+    },
+    {
+     "url": "https://hanoimoi.vn/ha-noi-khoi-thong-diem-nghen-khai-mo-nguon-luc-phat-trien-1763462.html",
+     "tier": "B"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-11-28 -> osm_knows=false"
+  },
+  {
+   "way_id": 1552255195,
+   "record_id": "hanoi-new-road-open-vanh-dai-1-w1552255195",
+   "level": "HARD",
+   "level_reason": "2 nguon B khac domain",
+   "paved_since_before": true,
+   "sources": [
+    {
+     "url": "https://dantri.com.vn/bat-dong-san/toan-canh-duong-vanh-dai-ha-noi-tuyen-da-khep-kin-tuyen-con-dang-do-20261126014020516.htm",
+     "tier": "B",
+     "published": "2026-11-26"
+    },
+    {
+     "url": "https://hanoimoi.vn/ha-noi-khoi-thong-diem-nghen-khai-mo-nguon-luc-phat-trien-1763462.html",
+     "tier": "B"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-11-28 -> osm_knows=false"
+  }
+ ]
+}
