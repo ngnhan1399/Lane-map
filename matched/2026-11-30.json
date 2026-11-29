@@ -1,0 +1,166 @@
+{
+  "run_date": "2026-11-30",
+  "today": "2026-11-30",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": true,
+        "city": "TP.HCM",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": null,
+        "note": "Backlog: dong dai phan cach giua duong Truong Chinh tai giao lo Truong Chinh - Pham Van Bach tu 4/4/2026 de thi cong ga ngam S10 (ga Pham Van Bach) metro so 2; cam re trai ca hai huong. Van hieu luc (tuoitre 20/11/2026 xac nhan rao chan van con, giao thong 'hien nay tuong doi on dinh'). Nguon A ttbc (9/4) co ngay 4/4 nhung khong ghi dong tu 're trai'; tuoitre 20/11 co 're trai' nhung khong co ngay 4/4; ban tieng Anh news.tuoitre.vn co ca hai yeu to nhung bang tieng Anh nen field check tieng Viet khong khop. Du kien evidence.py REJECT core_single_article — ghi log de chu du an chot (xem logs/2026-11-30.md muc 8.1).",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Trước đó, từ ngày 4/4, Sở Xây dựng TPHCM cho biết sẽ đóng dải phân cách giữa trên đường Trường Chinh, đoạn qua giao lộ Trường Chinh – Phạm Văn Bạch (phường Tân Sơn), để phục vụ thi công ga ngầm S10 thuộc tuyến metro số 2 (Bến Thành – Tham Lương).",
+              "Hôm nay (9/4), Phòng CSGT Công an TPHCM thông báo điều chỉnh giao thông tại khu vực cửa ngõ, giao lộ Trường Chinh – Phạm Văn Bạch (phường Tân Sơn)."
+            ],
+            "published": "2026-04-09",
+            "tier": "A",
+            "url": "https://ttbc-hcm.gov.vn/dong-giao-lo-cua-ngo-xay-ga-metro-csgt-tphcm-khuyen-cao-6-lo-trinh-thay-the-1021060.html"
+          },
+          {
+            "evidence": [
+              "Cơ quan chức năng lắp đặt rào chắn tại khu vực Trường Chinh - Phạm Văn Bạch, góp phần giảm xung đột giữa dòng xe từ Phạm Văn Bạch băng ngang đường Trường Chinh, rẽ trái trực tiếp về trung tâm TP với dòng xe từ trung tâm TP đổ về hướng An Sương. Nhờ đó, tình trạng giao thông tại khu vực này hiện nay tương đối ổn định"
+            ],
+            "published": "2026-11-20",
+            "tier": "B",
+            "url": "https://tuoitre.vn/tuc-truc-phan-luong-dieu-chinh-giao-thong-tren-duong-truong-chinh-cong-hoa-gio-cao-diem-100261120080149936.htm"
+          },
+          {
+            "evidence": [
+              "Under the plan, vehicles from Pham Van Bach will not be allowed to turn left onto Truong Chinh, and traffic on Truong Chinh cannot turn left into Pham Van Bach.",
+              "The median on Truong Chinh Street at the Pham Van Bach intersection will be closed from April 4, restricting left turns to make way for the construction of Metro Line 2."
+            ],
+            "published": "2026-04-01",
+            "tier": "B",
+            "url": "https://news.tuoitre.vn/saigontimes/hcmc-closes-median-on-truong-chinh-road-for-metro-line-2-construction-105533167.htm"
+          }
+        ],
+        "start": "2026-04-04",
+        "street": "Phạm Văn Bạch",
+        "to_cross": null,
+        "turn": "từ Phạm Văn Bạch rẽ trái sang Trường Chinh bị cấm",
+        "type": "TURN_BAN",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": "phường Tân Sơn"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://ttbc-hcm.gov.vn/dong-giao-lo-cua-ngo-xay-ga-metro-csgt-tphcm-khuyen-cao-6-lo-trinh-thay-the-1021060.html",
+            "tier": "A"
+          },
+          {
+            "url": "https://tuoitre.vn/tuc-truc-phan-luong-dieu-chinh-giao-thong-tren-duong-truong-chinh-cong-hoa-gio-cao-diem-100261120080149936.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://news.tuoitre.vn/saigontimes/hcmc-closes-median-on-truong-chinh-road-for-metro-line-2-construction-105533167.htm",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": false
+        },
+        "reject_reason": "evidence_fields_missing:core_single_article"
+      },
+      "match": null,
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "evidence_fields_missing:core_single_article"
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": true,
+        "city": "TP.HCM",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": null,
+        "note": "Backlog: cung quy dinh dong dai phan cach 4/4/2026 nhu ban ghi tren, huong cam thu hai (Truong Chinh re trai vao Pham Van Bach). Cung han che bang chung core_single_article — xem logs/2026-11-30.md muc 8.1.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Trước đó, từ ngày 4/4, Sở Xây dựng TPHCM cho biết sẽ đóng dải phân cách giữa trên đường Trường Chinh, đoạn qua giao lộ Trường Chinh – Phạm Văn Bạch (phường Tân Sơn), để phục vụ thi công ga ngầm S10 thuộc tuyến metro số 2 (Bến Thành – Tham Lương).",
+              "Hôm nay (9/4), Phòng CSGT Công an TPHCM thông báo điều chỉnh giao thông tại khu vực cửa ngõ, giao lộ Trường Chinh – Phạm Văn Bạch (phường Tân Sơn)."
+            ],
+            "published": "2026-04-09",
+            "tier": "A",
+            "url": "https://ttbc-hcm.gov.vn/dong-giao-lo-cua-ngo-xay-ga-metro-csgt-tphcm-khuyen-cao-6-lo-trinh-thay-the-1021060.html"
+          },
+          {
+            "evidence": [
+              "Cơ quan chức năng lắp đặt rào chắn tại khu vực Trường Chinh - Phạm Văn Bạch, góp phần giảm xung đột giữa dòng xe từ Phạm Văn Bạch băng ngang đường Trường Chinh, rẽ trái trực tiếp về trung tâm TP với dòng xe từ trung tâm TP đổ về hướng An Sương. Nhờ đó, tình trạng giao thông tại khu vực này hiện nay tương đối ổn định"
+            ],
+            "published": "2026-11-20",
+            "tier": "B",
+            "url": "https://tuoitre.vn/tuc-truc-phan-luong-dieu-chinh-giao-thong-tren-duong-truong-chinh-cong-hoa-gio-cao-diem-100261120080149936.htm"
+          },
+          {
+            "evidence": [
+              "Under the plan, vehicles from Pham Van Bach will not be allowed to turn left onto Truong Chinh, and traffic on Truong Chinh cannot turn left into Pham Van Bach.",
+              "The median on Truong Chinh Street at the Pham Van Bach intersection will be closed from April 4, restricting left turns to make way for the construction of Metro Line 2."
+            ],
+            "published": "2026-04-01",
+            "tier": "B",
+            "url": "https://news.tuoitre.vn/saigontimes/hcmc-closes-median-on-truong-chinh-road-for-metro-line-2-construction-105533167.htm"
+          }
+        ],
+        "start": "2026-04-04",
+        "street": "Trường Chinh",
+        "to_cross": null,
+        "turn": "từ Trường Chinh rẽ trái sang Phạm Văn Bạch bị cấm",
+        "type": "TURN_BAN",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": "phường Tân Sơn"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://ttbc-hcm.gov.vn/dong-giao-lo-cua-ngo-xay-ga-metro-csgt-tphcm-khuyen-cao-6-lo-trinh-thay-the-1021060.html",
+            "tier": "A"
+          },
+          {
+            "url": "https://tuoitre.vn/tuc-truc-phan-luong-dieu-chinh-giao-thong-tren-duong-truong-chinh-cong-hoa-gio-cao-diem-100261120080149936.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://news.tuoitre.vn/saigontimes/hcmc-closes-median-on-truong-chinh-road-for-metro-line-2-construction-105533167.htm",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": false
+        },
+        "reject_reason": "evidence_fields_missing:core_single_article"
+      },
+      "match": null,
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "evidence_fields_missing:core_single_article"
+    }
+  ]
+}
