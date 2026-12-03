@@ -1,0 +1,91 @@
+{
+  "run_date": "2026-12-04",
+  "today": "2026-12-04",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "TP.HCM",
+        "daily_hours": null,
+        "end": "2027-02-08",
+        "from_cross": "Lương Định Của",
+        "note": "Mo tam phan duong hon hop 2 ben cua R1 (moi ben 1 chieu, rong 6,5m), chi xe 2 banh + o to con 4-9 cho; o to tai/khach cam; phan duong chinh o giua CHUA mo (dantri 3/12). Phuong an ap dung tu 3/12, du kien keo dai 67 ngay -> end 8/2/2027 (3/12 + 67 ngay).",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Theo Sở Xây dựng TP.HCM, đường Trần Bạch Đằng (tuyến R1), đoạn từ nút giao Lương Định Của - Trần Não đến cầu Thủ Thiêm, phường An Khánh được tổ chức giao thông tạm từ hôm nay, 3-12.",
+              "Cụ thể, hướng từ đường Lương Định Của đến đường Nguyễn Cơ Thạch, xe hai bánh và ô tô con được chạy một chiều trên phần đường hỗn hợp rộng 6,5m.",
+              "Ghi nhận của Tuổi Trẻ sáng 3-12, xe máy, ô tô đã có thể di chuyển thuận lợi trên phần đường vừa tổ chức thông xe tạm."
+            ],
+            "published": "2026-12-03",
+            "tier": "B",
+            "url": "https://tuoitre.vn/print/tphcm-mo-duong-tam-o-thu-thiem-xe-khong-can-di-vong-qua-mai-chi-tho-100261203095634452.htm"
+          },
+          {
+            "evidence": [
+              "Ngày 2/12, Sở Xây dựng TPHCM thông báo phương án mở một đoạn đường R1, khu đô thị mới Thủ Thiêm (còn gọi là đường Trần Bạch Đằng, đại lộ vòng cung) cho phương tiện lưu thông tạm.",
+              "Phạm vi lưu thông từ nút giao Lương Định Của - Trần Não (nút giao C1) đến đường Nguyễn Cơ Thạch (chân cầu Thủ Thiêm) và ngược lại.",
+              "Phương án được áp dụng từ ngày 3/12, dự kiến kéo dài trong 67 ngày.",
+              "Theo phương án phân luồng, xe máy và ô tô con được lưu thông 2 chiều trên phần đường hỗn hợp (đường cặp 2 bên) của đường R1, từ nút giao C1 đến đường Nguyễn Cơ Thạch và ngược lại."
+            ],
+            "published": "2026-12-03",
+            "tier": "B",
+            "url": "https://dantri.com.vn/thoi-su/tphcm-mo-tam-mot-doan-dai-lo-vong-cung-thu-thiem-de-giam-ket-xe-20261202222705004.htm"
+          },
+          {
+            "evidence": [
+              "Cụ thể, hướng lưu thông từ đường Lương Định Của đến đường Nguyễn Cơ Thạch: tổ chức lưu thông 1 chiều các loại xe 2 bánh, xe ô-tô con trên phần đường hỗn hợp R1 rộng 6,5m.",
+              "Theo phương án khai thác tạm, mỗi bên đường R1 sẽ cho ô-tô 4-9 chỗ và xe máy chạy một chiều.",
+              "Ô-tô tải và xe khách bị cấm lưu thông, trừ xe phục vụ thi công dự án.",
+              "Tuyến đường R1 (đường Bạch Đằng) đã thông xe tạm, giúp giảm áp lực cho đại lộ Mai Chí Thọ vốn hay ùn ứ giao thông"
+            ],
+            "published": "2026-12-03",
+            "tier": "B",
+            "url": "https://nhandan.vn/thong-xe-mot-phan-duong-bach-dang-trong-khu-do-thi-thu-thiem-post1007283.html"
+          }
+        ],
+        "start": "2026-12-03",
+        "street": "Trần Bạch Đằng",
+        "to_cross": "Nguyễn Cơ Thạch",
+        "turn": null,
+        "type": "NEW_ROAD_OPEN",
+        "vehicles": [
+          "motorbike",
+          "car"
+        ],
+        "ward_or_district": "phường An Khánh"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://tuoitre.vn/print/tphcm-mo-duong-tam-o-thu-thiem-xe-khong-can-di-vong-qua-mai-chi-tho-100261203095634452.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/tphcm-mo-tam-mot-doan-dai-lo-vong-cung-thu-thiem-de-giam-ket-xe-20261202222705004.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://nhandan.vn/thong-xe-mot-phan-duong-bach-dang-trong-khu-do-thi-thu-thiem-post1007283.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "no_intersection:Lương Định Của",
+      "level": "REJECT",
+      "level_reason": "no_intersection:Lương Định Của"
+    }
+  ]
+}
