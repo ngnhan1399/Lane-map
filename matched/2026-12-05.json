@@ -1,0 +1,144 @@
+{
+  "run_date": "2026-12-05",
+  "today": "2026-12-05",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": "từ Trần Khánh Dư đến Trần Thánh Tông",
+        "backlog": false,
+        "city": "Hà Nội",
+        "daily_hours": null,
+        "end": "2027-06-30",
+        "from_cross": "Trần Khánh Dư",
+        "note": "TB 1791/TB-SXD (1/12/2026), phuc vu thi cong cau Tran Hung Dao. PENDING den 5/12.",
+        "notice_no": "1791/TB-SXD",
+        "sources": [
+          {
+            "evidence": [
+              "Trên đường Nguyễn Huy Tự, tổ chức giao thông một chiều đối với ô-tô theo hướng từ đường Trần Khánh Dư qua đường Nguyễn Huy Tự đến đường Trần Thánh Tông; cấm ô-tô lưu thông theo chiều ngược lại.",
+              "Phương án điều chỉnh tổ chức giao thông nêu trên có hiệu lực từ ngày 5/12/2026 đến hết ngày 30/6/2027 hoặc đến khi có thông báo thay thế.",
+              "Sở Xây dựng thành phố Hà Nội vừa ban hành Thông báo số 1791/TB-SXD ngày 1/12/2026 về việc điều chỉnh tổ chức giao thông trên các tuyến đường Trần Khánh Dư, đê Nguyễn Khoái, Lê Quý Đôn, Nguyễn Huy Tự và khu vực lân cận."
+            ],
+            "published": "2026-12-01",
+            "tier": "B",
+            "url": "https://nhandan.vn/ha-noi-dieu-chinh-to-chuc-giao-thong-nhieu-tuyen-duong-phuc-vu-thi-cong-cau-tran-hung-dao-post1006788.html"
+          },
+          {
+            "evidence": [
+              "Đường Nguyễn Huy Tự: Tổ chức giao thông một chiều ô tô theo hướng Trần Khánh Dư - Nguyễn Huy Tự - Trần Thánh Tông, cấm ô tô lưu thông theo chiều ngược lại.",
+              "Thời gian thực hiện phương án tổ chức giao thông trên từ ngày 5-12-2026 đến 30-6-2027 hoặc đến khi có thông báo thay thế.",
+              "Từ ngày 5-12 đến 30-6-2027, Hà Nội điều chỉnh tổ chức giao thông trên các tuyến đường Trần Khánh Dư, đê Nguyễn Khoái, Lê Quý Đôn, Nguyễn Huy Tự và khu vực lân cận để phục vụ thi công cầu Trần Hưng Đạo."
+            ],
+            "published": "2026-12-01",
+            "tier": "B",
+            "url": "https://tuoitre.vn/ha-noi-dieu-chinh-giao-thong-nhieu-tuyen-pho-de-xay-cau-tran-hung-dao-10026120117492916.htm"
+          }
+        ],
+        "start": "2026-12-05",
+        "street": "Nguyễn Huy Tự",
+        "to_cross": "Trần Thánh Tông",
+        "turn": null,
+        "type": "ONEWAY",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://nhandan.vn/ha-noi-dieu-chinh-to-chuc-giao-thong-nhieu-tuyen-duong-phuc-vu-thi-cong-cau-tran-hung-dao-post1006788.html",
+            "tier": "B"
+          },
+          {
+            "url": "https://tuoitre.vn/ha-noi-dieu-chinh-giao-thong-nhieu-tuyen-pho-de-xay-cau-tran-hung-dao-10026120117492916.htm",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "allowed_direction_dest": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "geometry_raw": [
+          [
+            21.0140733,
+            105.8627915
+          ],
+          [
+            21.0140648,
+            105.8627216
+          ],
+          [
+            21.013714,
+            105.8608635
+          ],
+          [
+            21.0136187,
+            105.8602893
+          ],
+          [
+            21.0135956,
+            105.8601202
+          ],
+          [
+            21.0135821,
+            105.8599559
+          ]
+        ],
+        "length_m": 299.5,
+        "way_nodes": [
+          995292117,
+          6689745528,
+          319490496,
+          5305617954,
+          5305617956,
+          317968674
+        ],
+        "osm_blocked_tags": false,
+        "osm_highway_values": [
+          "tertiary"
+        ]
+      },
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "suspect_direction",
+      "banned": "backward",
+      "valhalla_banned": {
+        "motor_scooter": {
+          "straight_through": true,
+          "coverage": 1.0,
+          "route_km": 0.3
+        },
+        "auto": {
+          "straight_through": true,
+          "coverage": 1.0,
+          "route_km": 0.3
+        },
+        "osm_knows": false
+      },
+      "osm_knows": false,
+      "valhalla_allowed": {
+        "motor_scooter": {
+          "direct": false,
+          "coverage": 0.235,
+          "route_km": 0.402
+        },
+        "auto": {
+          "direct": false,
+          "coverage": 0.235,
+          "route_km": 0.402
+        },
+        "suspect_direction": true,
+        "scooter_only_divergence": false
+      }
+    }
+  ]
+}
