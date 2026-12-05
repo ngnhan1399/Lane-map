@@ -1,0 +1,123 @@
+{
+  "agent": "muse",
+  "articles_read": 79,
+  "records": [
+    {
+      "allowed_direction": "từ Tam Trinh đến Cổ Mai",
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": "06:00-09:00,16:00-19:30",
+      "end": "2027-02-28",
+      "from_cross": "Cổ Mai",
+      "note": "TB 1813/TB-SXD (so TB lay tu laodong.vn). Cam o to tai tong trong luong tren 10 tan theo huong nut giao Phap Van -> nut giao Do Muoi-Tam Trinh gio cao diem. from_cross ghi Co Mai vi bai bao goi nut dau doan la \"Phap Van - Do Muoi - Co Mai\" va OSM chi co 1 way ten \"Phap Van\" giao Do Muoi o phia dong Tam Trinh (doan 330,9m sai vi tri); doan Co Mai->Tam Trinh dai 2016,2m highway=primary (duong gom duoi thap). allowed_direction ghi huong nguoc lai de assemble_day suy banned=forward. Dong nhanh xuong Vanh dai 3 tren cao khong lap (ram khong ten).",
+      "notice_no": "1813/TB-SXD",
+      "sources": [
+        {
+          "evidence": [
+            "Sở Xây dựng Hà Nội vừa thông báo phương án thí điểm điều chỉnh tổ chức giao thông trên đường Đỗ Mười - Vành đai 3, gồm cả tuyến trên cao và dưới thấp, khu vực nút giao Đỗ Mười - Tam Trinh. Phương án được triển khai từ ngày 6/12/2026 đến hết ngày 28/2/2027.",
+            "Cụ thể, thành phố cấm ô tô tải có tổng trọng lượng trên 10 tấn lưu thông theo hướng từ nút giao Pháp Vân đến nút giao Đỗ Mười - Tam Trinh trong hai khung giờ cao điểm, từ 6h đến 9h và từ 16h đến 19h30 hằng ngày.",
+            "Đơn vị này đồng thời phối hợp với Trung tâm Điều khiển giao thông - Công an TP Hà Nội điều chỉnh hệ thống đèn tín hiệu tại các nút giao Đỗ Mười - Tam Trinh, Pháp Vân - Đỗ Mười - Cổ Mai và các nút giao lân cận."
+          ],
+          "published": "2026-12-05",
+          "tier": "B",
+          "url": "https://vov.vn/xa-hoi/ha-noi-dong-loi-xuong-vanh-dai-3-tren-cao-nguoi-dan-can-luu-y-lo-trinh-moi-post1355863.vov"
+        },
+        {
+          "evidence": [
+            "Trên đường Đỗ Mười (Vành đai 3 dưới thấp), cấm xe ô-tô tải có tải trọng toàn bộ hơn 10 tấn hoạt động theo hướng và đoạn từ nút giao Pháp Vân đến nút giao Đỗ Mười-Tam Trinh trong các khung giờ cao điểm sáng từ 6 giờ đến 9 giờ, chiều từ 16 giờ đến 19 giờ 30 phút.",
+            "Để triển khai phương án, Sở Xây dựng đề nghị các đơn vị liên quan điều chỉnh hệ thống biển báo, vạch sơn, biển chỉ dẫn hướng đi từ xa và tại chỗ; phối hợp điều chỉnh hệ thống đèn tín hiệu giao thông tại các nút giao Đỗ Mười-Tam Trinh, Pháp Vân-Đỗ Mười-Cổ Mai và các nút lân cận phù hợp phương án thí điểm và lưu lượng phương tiện."
+          ],
+          "published": "2026-12-04",
+          "tier": "B",
+          "url": "https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-duong-do-muoi-vanh-dai-3-tu-ngay-612-post1007630.html"
+        }
+      ],
+      "start": "2026-12-06",
+      "street": "Đỗ Mười",
+      "to_cross": "Tam Trinh",
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "truck"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": null,
+      "end": "2027-02-28",
+      "from_cross": null,
+      "note": "TB 1813/TB-SXD, cung phuong an thi diem Do Muoi-Vanh dai 3. Cam di thang tu ngo Yen So (doi dien Tam Trinh) sang Tam Trinh.",
+      "notice_no": "1813/TB-SXD",
+      "sources": [
+        {
+          "evidence": [
+            "Sở Xây dựng Hà Nội vừa thông báo phương án thí điểm điều chỉnh tổ chức giao thông trên đường Đỗ Mười - Vành đai 3, gồm cả tuyến trên cao và dưới thấp, khu vực nút giao Đỗ Mười - Tam Trinh. Phương án được triển khai từ ngày 6/12/2026 đến hết ngày 28/2/2027.",
+            "Tại nút giao Tam Trinh - Đỗ Mười, thành phố tổ chức cấm phương tiện đi thẳng và rẽ trái từ ngõ Yên Sở (đối diện đường Tam Trinh) ra đường Đỗ Mười."
+          ],
+          "published": "2026-12-05",
+          "tier": "B",
+          "url": "https://vov.vn/xa-hoi/ha-noi-dong-loi-xuong-vanh-dai-3-tren-cao-nguoi-dan-can-luu-y-lo-trinh-moi-post1355863.vov"
+        },
+        {
+          "evidence": [
+            "Tại nút giao Tam Trinh-Đỗ Mười, tổ chức cấm các phương tiện đi thẳng, rẽ trái từ ngõ Yên Sở (đối diện đường Tam Trinh) ra đường Đỗ Mười."
+          ],
+          "published": "2026-12-04",
+          "tier": "B",
+          "url": "https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-duong-do-muoi-vanh-dai-3-tu-ngay-612-post1007630.html"
+        }
+      ],
+      "start": "2026-12-06",
+      "street": "Ngõ Yên Sở",
+      "to_cross": null,
+      "turn": "từ Ngõ Yên Sở đi thẳng sang Tam Trinh bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": null,
+      "end": "2027-02-28",
+      "from_cross": null,
+      "note": "TB 1813/TB-SXD, cung phuong an thi diem Do Muoi-Vanh dai 3. Cam re trai tu ngo Yen So ra duong Do Muoi.",
+      "notice_no": "1813/TB-SXD",
+      "sources": [
+        {
+          "evidence": [
+            "Sở Xây dựng Hà Nội vừa thông báo phương án thí điểm điều chỉnh tổ chức giao thông trên đường Đỗ Mười - Vành đai 3, gồm cả tuyến trên cao và dưới thấp, khu vực nút giao Đỗ Mười - Tam Trinh. Phương án được triển khai từ ngày 6/12/2026 đến hết ngày 28/2/2027.",
+            "Tại nút giao Tam Trinh - Đỗ Mười, thành phố tổ chức cấm phương tiện đi thẳng và rẽ trái từ ngõ Yên Sở (đối diện đường Tam Trinh) ra đường Đỗ Mười."
+          ],
+          "published": "2026-12-05",
+          "tier": "B",
+          "url": "https://vov.vn/xa-hoi/ha-noi-dong-loi-xuong-vanh-dai-3-tren-cao-nguoi-dan-can-luu-y-lo-trinh-moi-post1355863.vov"
+        },
+        {
+          "evidence": [
+            "Tại nút giao Tam Trinh-Đỗ Mười, tổ chức cấm các phương tiện đi thẳng, rẽ trái từ ngõ Yên Sở (đối diện đường Tam Trinh) ra đường Đỗ Mười."
+          ],
+          "published": "2026-12-04",
+          "tier": "B",
+          "url": "https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-duong-do-muoi-vanh-dai-3-tu-ngay-612-post1007630.html"
+        }
+      ],
+      "start": "2026-12-06",
+      "street": "Ngõ Yên Sở",
+      "to_cross": null,
+      "turn": "từ Ngõ Yên Sở rẽ trái sang Đỗ Mười bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    }
+  ],
+  "run_date": "2026-12-06"
+}

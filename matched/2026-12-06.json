@@ -1,0 +1,477 @@
+{
+  "run_date": "2026-12-06",
+  "today": "2026-12-06",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": "từ Tam Trinh đến Cổ Mai",
+        "backlog": false,
+        "city": "Hà Nội",
+        "daily_hours": "06:00-09:00,16:00-19:30",
+        "end": "2027-02-28",
+        "from_cross": "Cổ Mai",
+        "note": "TB 1813/TB-SXD (so TB lay tu laodong.vn). Cam o to tai tong trong luong tren 10 tan theo huong nut giao Phap Van -> nut giao Do Muoi-Tam Trinh gio cao diem. from_cross ghi Co Mai vi bai bao goi nut dau doan la \"Phap Van - Do Muoi - Co Mai\" va OSM chi co 1 way ten \"Phap Van\" giao Do Muoi o phia dong Tam Trinh (doan 330,9m sai vi tri); doan Co Mai->Tam Trinh dai 2016,2m highway=primary (duong gom duoi thap). allowed_direction ghi huong nguoc lai de assemble_day suy banned=forward. Dong nhanh xuong Vanh dai 3 tren cao khong lap (ram khong ten).",
+        "notice_no": "1813/TB-SXD",
+        "sources": [
+          {
+            "evidence": [
+              "Sở Xây dựng Hà Nội vừa thông báo phương án thí điểm điều chỉnh tổ chức giao thông trên đường Đỗ Mười - Vành đai 3, gồm cả tuyến trên cao và dưới thấp, khu vực nút giao Đỗ Mười - Tam Trinh. Phương án được triển khai từ ngày 6/12/2026 đến hết ngày 28/2/2027.",
+              "Cụ thể, thành phố cấm ô tô tải có tổng trọng lượng trên 10 tấn lưu thông theo hướng từ nút giao Pháp Vân đến nút giao Đỗ Mười - Tam Trinh trong hai khung giờ cao điểm, từ 6h đến 9h và từ 16h đến 19h30 hằng ngày.",
+              "Đơn vị này đồng thời phối hợp với Trung tâm Điều khiển giao thông - Công an TP Hà Nội điều chỉnh hệ thống đèn tín hiệu tại các nút giao Đỗ Mười - Tam Trinh, Pháp Vân - Đỗ Mười - Cổ Mai và các nút giao lân cận."
+            ],
+            "published": "2026-12-05",
+            "tier": "B",
+            "url": "https://vov.vn/xa-hoi/ha-noi-dong-loi-xuong-vanh-dai-3-tren-cao-nguoi-dan-can-luu-y-lo-trinh-moi-post1355863.vov"
+          },
+          {
+            "evidence": [
+              "Trên đường Đỗ Mười (Vành đai 3 dưới thấp), cấm xe ô-tô tải có tải trọng toàn bộ hơn 10 tấn hoạt động theo hướng và đoạn từ nút giao Pháp Vân đến nút giao Đỗ Mười-Tam Trinh trong các khung giờ cao điểm sáng từ 6 giờ đến 9 giờ, chiều từ 16 giờ đến 19 giờ 30 phút.",
+              "Để triển khai phương án, Sở Xây dựng đề nghị các đơn vị liên quan điều chỉnh hệ thống biển báo, vạch sơn, biển chỉ dẫn hướng đi từ xa và tại chỗ; phối hợp điều chỉnh hệ thống đèn tín hiệu giao thông tại các nút giao Đỗ Mười-Tam Trinh, Pháp Vân-Đỗ Mười-Cổ Mai và các nút lân cận phù hợp phương án thí điểm và lưu lượng phương tiện."
+            ],
+            "published": "2026-12-04",
+            "tier": "B",
+            "url": "https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-duong-do-muoi-vanh-dai-3-tu-ngay-612-post1007630.html"
+          }
+        ],
+        "start": "2026-12-06",
+        "street": "Đỗ Mười",
+        "to_cross": "Tam Trinh",
+        "turn": null,
+        "type": "VEHICLE_BAN",
+        "vehicles": [
+          "truck"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vov.vn/xa-hoi/ha-noi-dong-loi-xuong-vanh-dai-3-tren-cao-nguoi-dan-can-luu-y-lo-trinh-moi-post1355863.vov",
+            "tier": "B"
+          },
+          {
+            "url": "https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-duong-do-muoi-vanh-dai-3-tu-ngay-612-post1007630.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "geometry_raw": [
+          [
+            20.9659958,
+            105.8492883
+          ],
+          [
+            20.9659926,
+            105.8493515
+          ],
+          [
+            20.9659876,
+            105.8494195
+          ],
+          [
+            20.9659815,
+            105.8495942
+          ],
+          [
+            20.9659808,
+            105.8498034
+          ],
+          [
+            20.9659816,
+            105.8499629
+          ],
+          [
+            20.9659511,
+            105.8504149
+          ],
+          [
+            20.96595,
+            105.8504408
+          ],
+          [
+            20.9659442,
+            105.8505782
+          ],
+          [
+            20.9659289,
+            105.8509378
+          ],
+          [
+            20.9659127,
+            105.8511175
+          ],
+          [
+            20.9659014,
+            105.8512423
+          ],
+          [
+            20.9658849,
+            105.8513805
+          ],
+          [
+            20.9658683,
+            105.8515188
+          ],
+          [
+            20.9658467,
+            105.8516384
+          ],
+          [
+            20.9658032,
+            105.8518798
+          ],
+          [
+            20.9658004,
+            105.8518953
+          ],
+          [
+            20.9657734,
+            105.8520447
+          ],
+          [
+            20.9657533,
+            105.8521535
+          ],
+          [
+            20.9655291,
+            105.8535203
+          ],
+          [
+            20.9653721,
+            105.8544633
+          ],
+          [
+            20.9652175,
+            105.8553521
+          ],
+          [
+            20.9650319,
+            105.8564866
+          ],
+          [
+            20.9649279,
+            105.8571069
+          ],
+          [
+            20.9647294,
+            105.8582438
+          ],
+          [
+            20.9646785,
+            105.8585701
+          ],
+          [
+            20.9646135,
+            105.8589637
+          ],
+          [
+            20.9645684,
+            105.8592442
+          ],
+          [
+            20.9645116,
+            105.8595479
+          ],
+          [
+            20.9643812,
+            105.8603397
+          ],
+          [
+            20.9642869,
+            105.8609283
+          ],
+          [
+            20.9641944,
+            105.8618754
+          ],
+          [
+            20.9641778,
+            105.8625284
+          ],
+          [
+            20.9641865,
+            105.8630641
+          ],
+          [
+            20.9642362,
+            105.863699
+          ],
+          [
+            20.9642479,
+            105.8638288
+          ],
+          [
+            20.9642637,
+            105.8639735
+          ],
+          [
+            20.9642684,
+            105.8640644
+          ],
+          [
+            20.9642736,
+            105.8641411
+          ],
+          [
+            20.9642789,
+            105.8642213
+          ],
+          [
+            20.9642792,
+            105.8642251
+          ],
+          [
+            20.9642842,
+            105.8643003
+          ],
+          [
+            20.9642968,
+            105.864492
+          ],
+          [
+            20.9643075,
+            105.8646472
+          ],
+          [
+            20.9643169,
+            105.8647984
+          ],
+          [
+            20.9644207,
+            105.8655677
+          ],
+          [
+            20.96451,
+            105.8665516
+          ],
+          [
+            20.9645025,
+            105.8671912
+          ],
+          [
+            20.9644751,
+            105.8678737
+          ],
+          [
+            20.9644511,
+            105.8682343
+          ],
+          [
+            20.9644301,
+            105.8684433
+          ],
+          [
+            20.9644289,
+            105.8685216
+          ]
+        ],
+        "length_m": 2016.2,
+        "way_nodes": [
+          1222039155,
+          4064685620,
+          5835713080,
+          1222038981,
+          5835713079,
+          3779265850,
+          1222039017,
+          12088411740,
+          13508749515,
+          1222039419,
+          13655343023,
+          1893251068,
+          13655343024,
+          1893251061,
+          13655343025,
+          14130977735,
+          13655343026,
+          1893251056,
+          13655343027,
+          1893251019,
+          14241208080,
+          1893251006,
+          5716824833,
+          1893250986,
+          1893250956,
+          6641776748,
+          6641776755,
+          6630002712,
+          1893250620,
+          5716917864,
+          1893249370,
+          1893249087,
+          1893248860,
+          1893248980,
+          13817198739,
+          1893249285,
+          5710030996,
+          6606594283,
+          6630002717,
+          6630002716,
+          14005747107,
+          6641776756,
+          14005747105,
+          5710080236,
+          1893249899,
+          1893250283,
+          1893250706,
+          1893250925,
+          1893250370,
+          5710100018,
+          6606566038,
+          6606587019
+        ],
+        "osm_blocked_tags": false,
+        "osm_highway_values": [
+          "primary"
+        ]
+      },
+      "match_error": null,
+      "level": "HARD",
+      "level_reason": null
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Hà Nội",
+        "daily_hours": null,
+        "end": "2027-02-28",
+        "from_cross": null,
+        "note": "TB 1813/TB-SXD, cung phuong an thi diem Do Muoi-Vanh dai 3. Cam di thang tu ngo Yen So (doi dien Tam Trinh) sang Tam Trinh.",
+        "notice_no": "1813/TB-SXD",
+        "sources": [
+          {
+            "evidence": [
+              "Sở Xây dựng Hà Nội vừa thông báo phương án thí điểm điều chỉnh tổ chức giao thông trên đường Đỗ Mười - Vành đai 3, gồm cả tuyến trên cao và dưới thấp, khu vực nút giao Đỗ Mười - Tam Trinh. Phương án được triển khai từ ngày 6/12/2026 đến hết ngày 28/2/2027.",
+              "Tại nút giao Tam Trinh - Đỗ Mười, thành phố tổ chức cấm phương tiện đi thẳng và rẽ trái từ ngõ Yên Sở (đối diện đường Tam Trinh) ra đường Đỗ Mười."
+            ],
+            "published": "2026-12-05",
+            "tier": "B",
+            "url": "https://vov.vn/xa-hoi/ha-noi-dong-loi-xuong-vanh-dai-3-tren-cao-nguoi-dan-can-luu-y-lo-trinh-moi-post1355863.vov"
+          },
+          {
+            "evidence": [
+              "Tại nút giao Tam Trinh-Đỗ Mười, tổ chức cấm các phương tiện đi thẳng, rẽ trái từ ngõ Yên Sở (đối diện đường Tam Trinh) ra đường Đỗ Mười."
+            ],
+            "published": "2026-12-04",
+            "tier": "B",
+            "url": "https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-duong-do-muoi-vanh-dai-3-tu-ngay-612-post1007630.html"
+          }
+        ],
+        "start": "2026-12-06",
+        "street": "Ngõ Yên Sở",
+        "to_cross": null,
+        "turn": "từ Ngõ Yên Sở đi thẳng sang Tam Trinh bị cấm",
+        "type": "TURN_BAN",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vov.vn/xa-hoi/ha-noi-dong-loi-xuong-vanh-dai-3-tren-cao-nguoi-dan-can-luu-y-lo-trinh-moi-post1355863.vov",
+            "tier": "B"
+          },
+          {
+            "url": "https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-duong-do-muoi-vanh-dai-3-tu-ngay-612-post1007630.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "street_not_found",
+      "level": "REJECT",
+      "level_reason": "street_not_found"
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Hà Nội",
+        "daily_hours": null,
+        "end": "2027-02-28",
+        "from_cross": null,
+        "note": "TB 1813/TB-SXD, cung phuong an thi diem Do Muoi-Vanh dai 3. Cam re trai tu ngo Yen So ra duong Do Muoi.",
+        "notice_no": "1813/TB-SXD",
+        "sources": [
+          {
+            "evidence": [
+              "Sở Xây dựng Hà Nội vừa thông báo phương án thí điểm điều chỉnh tổ chức giao thông trên đường Đỗ Mười - Vành đai 3, gồm cả tuyến trên cao và dưới thấp, khu vực nút giao Đỗ Mười - Tam Trinh. Phương án được triển khai từ ngày 6/12/2026 đến hết ngày 28/2/2027.",
+              "Tại nút giao Tam Trinh - Đỗ Mười, thành phố tổ chức cấm phương tiện đi thẳng và rẽ trái từ ngõ Yên Sở (đối diện đường Tam Trinh) ra đường Đỗ Mười."
+            ],
+            "published": "2026-12-05",
+            "tier": "B",
+            "url": "https://vov.vn/xa-hoi/ha-noi-dong-loi-xuong-vanh-dai-3-tren-cao-nguoi-dan-can-luu-y-lo-trinh-moi-post1355863.vov"
+          },
+          {
+            "evidence": [
+              "Tại nút giao Tam Trinh-Đỗ Mười, tổ chức cấm các phương tiện đi thẳng, rẽ trái từ ngõ Yên Sở (đối diện đường Tam Trinh) ra đường Đỗ Mười."
+            ],
+            "published": "2026-12-04",
+            "tier": "B",
+            "url": "https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-duong-do-muoi-vanh-dai-3-tu-ngay-612-post1007630.html"
+          }
+        ],
+        "start": "2026-12-06",
+        "street": "Ngõ Yên Sở",
+        "to_cross": null,
+        "turn": "từ Ngõ Yên Sở rẽ trái sang Đỗ Mười bị cấm",
+        "type": "TURN_BAN",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vov.vn/xa-hoi/ha-noi-dong-loi-xuong-vanh-dai-3-tren-cao-nguoi-dan-can-luu-y-lo-trinh-moi-post1355863.vov",
+            "tier": "B"
+          },
+          {
+            "url": "https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-to-chuc-giao-thong-duong-do-muoi-vanh-dai-3-tu-ngay-612-post1007630.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "street_not_found",
+      "level": "REJECT",
+      "level_reason": "street_not_found"
+    }
+  ]
+}
