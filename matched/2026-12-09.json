@@ -1,0 +1,170 @@
+{
+  "run_date": "2026-12-09",
+  "today": "2026-12-09",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "TP.HCM",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": null,
+        "note": "Nut giao An Phu: tu 7/12 dong tam huong tu cao toc ve nut giao/Luong Dinh Cua de thi cong nhanh cau vuot N1.1 (60 ngay) va N1.2 (80 ngay). end=null: bai chi noi thoi gian thi cong tung nhanh, khong cho ngay ket thuc dong duong (khong doan). street ghi theo ten bao dung (TP.HCM viet tat) nhu tien le Truong Dinh; ten OSM day du la 'Duong cao toc Thanh pho Ho Chi Minh - Long Thanh - Dau Giay'. Dong tu 'di thang' theo nghia cam chi co o dantri (khong co ngay 7/12 trong bai), tuoitre co ngay 7/12 nhung chi noi 'dong tam' (cau 'di thang' trong bai tuoitre noi ve huong nguoc lai Luong Dinh Cua -> cao toc, van duoc di, KHONG dung lam bang chung). Cho chu du an chot: (a) alias/norm mo rong 'TP.HCM', (b) core_single_article khi dong tu cam va ngay o 2 bai khac nhau.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Ngày 7-12, Ban Quản lý dự án đầu tư xây dựng các công trình giao thông TP.HCM (chủ đầu tư) vừa thông tin phương án tổ chức giao thông phục vụ thi công hai nhánh cầu vượt N1.1 và N1.2 thuộc dự án nút giao An Phú, phường Bình Trưng.",
+              "Riêng hướng từ cao tốc TP.HCM - Long Thành - Dầu Giây về nút giao An Phú sẽ được đóng tạm, nhằm hạn chế xung đột giữa các dòng xe, đảm bảo an toàn cho người đi xe hai bánh.",
+              "Cụ thể, xe từ cao tốc muốn về đường Lương Định Của phải rẽ phải vào đường Mai Chí Thọ, đến điểm quay đầu dưới chân cầu vượt ngã ba Cát Lái, sau đó quay đầu để về lại nút giao rồi rẽ phải vào Lương Định Của.",
+              "Thời gian thi công nhánh cầu N1.1 là 60 ngày và nhánh cầu N1.2 là 80 ngày."
+            ],
+            "published": "2026-12-07",
+            "tier": "B",
+            "url": "https://tuoitre.vn/rao-chan-nut-giao-an-phu-de-thi-cong-hai-nhanh-cau-vuot-xe-co-di-lai-the-nao-10026120711273304.htm"
+          },
+          {
+            "evidence": [
+              "Theo phương án mới, các hướng lưu thông cơ bản tại nút giao được giữ nguyên. Riêng hướng từ cao tốc đi cắt sang đường Lương Định Của sẽ bị đóng tạm để hạn chế xung đột với các hướng khác và đảm bảo an toàn cho dòng xe máy.",
+              "Theo phương án phân luồng mới, phương tiện không được đi thẳng từ cao tốc sang đường Lương Định Của mà phải đi vòng"
+            ],
+            "published": "2026-12-08",
+            "tier": "B",
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nut-giao-an-phu-tam-dong-huong-tu-cao-toc-di-luong-dinh-cua-20261208111408084.htm"
+          }
+        ],
+        "start": "2026-12-07",
+        "street": "cao tốc TP.HCM - Long Thành - Dầu Giây",
+        "to_cross": null,
+        "turn": "từ cao tốc TP.HCM - Long Thành - Dầu Giây đi thẳng sang Lương Định Của bị cấm",
+        "type": "TURN_BAN",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://tuoitre.vn/rao-chan-nut-giao-an-phu-de-thi-cong-hai-nhanh-cau-vuot-xe-co-di-lai-the-nao-10026120711273304.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nut-giao-an-phu-tam-dong-huong-tu-cao-toc-di-luong-dinh-cua-20261208111408084.htm",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": false
+        },
+        "reject_reason": "evidence_fields_missing:core_single_article"
+      },
+      "match": null,
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "evidence_fields_missing:core_single_article"
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "TP.HCM",
+        "daily_hours": "06:00-09:00,16:00-19:00",
+        "end": null,
+        "from_cross": null,
+        "note": "So Xay dung TP.HCM thong nhat phuong an dieu chinh to chuc giao thong khu vuc trung tam (quan 1 va quan 3 cu). Chi 1 nguon B (thanhnien) nen toi da SOFT khi den ngay hieu luc; PENDING den 12/12: chay lai match.py --today 2026-12-12 tren verified-2026-12-09.json. Hai Ba Trung (cam dung/do tren 3 phut) la quy dinh do xe, khong co loai ban ghi trong overlay nen khong lap; Dien Bien Phu - Phan Liem chi them bien bao; Nam Ky Khoi Nghia chi de nghi nghien cuu.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Cũng từ ngày 12.12.2026, TP.HCM cũng triển khai một số phương án tổ chức giao thông khác ở khu vực trung tâm:",
+              "Đường Kỳ Đồng: Cấm ô tô rẽ trái vào đường Trần Quốc Thảo từ 6 giờ - 9 giờ và từ 16 giờ - 19 giờ."
+            ],
+            "published": "2026-12-08",
+            "tier": "B",
+            "url": "https://thanhnien.vn/tu-ngay-12122026-duong-hai-ba-trung-o-tphcm-cam-dung-va-do-xe-tren-3-phut-185261208145041957.htm"
+          }
+        ],
+        "start": "2026-12-12",
+        "street": "Kỳ Đồng",
+        "to_cross": null,
+        "turn": "từ Kỳ Đồng rẽ trái sang Trần Quốc Thảo bị cấm",
+        "type": "TURN_BAN",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://thanhnien.vn/tu-ngay-12122026-duong-hai-ba-trung-o-tphcm-cam-dung-va-do-xe-tren-3-phut-185261208145041957.htm",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "turn": {
+          "from": [
+            [
+              10.784442258025297,
+              106.68291846998704
+            ],
+            [
+              10.7849624,
+              106.6830239
+            ]
+          ],
+          "via": [
+            10.7849624,
+            106.6830239
+          ],
+          "to": [
+            [
+              10.7849624,
+              106.6830239
+            ],
+            [
+              10.785248847519215,
+              106.68257247119033
+            ]
+          ],
+          "kind": "no_left_turn"
+        },
+        "check_from": [
+          10.7842484,
+          106.6829036
+        ],
+        "check_to": [
+          10.785419,
+          106.682281
+        ],
+        "via_node": 411924672,
+        "via_approx": false,
+        "turn_angle_deg": -83.2
+      },
+      "match_error": null,
+      "level": "PENDING",
+      "level_reason": "future_start"
+    }
+  ]
+}
