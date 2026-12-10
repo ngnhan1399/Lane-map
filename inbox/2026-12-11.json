@@ -1,0 +1,124 @@
+{
+  "agent": "muse",
+  "articles_read": 122,
+  "records": [
+    {
+      "allowed_direction": "từ Hoàng Văn Thụ đến Bùi Thị Xuân",
+      "backlog": true,
+      "city": "TP.HCM",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Bùi Thị Xuân",
+      "note": "Backlog: phat hien qua bai thanhnien 7/12 nhac lai; quy dinh tu 30/10/2026 quanh san bay Tan Son Nhat, van hieu luc, chua tung vao overlay. Cam o to theo huong Bui Thi Xuan -> Hoang Van Thu (banned=forward theo hinh hoc from->to); allowed_direction ghi chieu nguoc lai theo tien le VEHICLE_BAN mot huong (Tan Ky Tan Quy 29/11).",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Theo phương án được Sở Xây dựng TPHCM thống nhất, từ ngày 30/10, ô tô bị cấm lưu thông trên đường Lê Văn Sỹ, đoạn từ đường Bùi Thị Xuân đến đường Hoàng Văn Thụ, theo hướng từ Bùi Thị Xuân rẽ phải đi Hoàng Văn Thụ.",
+            "Đường Lê Văn Sỹ: Cấm ô tô lưu thông theo hướng từ Bùi Thị Xuân đến Hoàng Văn Thụ (đoạn từ đường Bùi Thị Xuân đến đường Hoàng Văn Thụ)."
+          ],
+          "published": "2026-10-30",
+          "tier": "B",
+          "url": "https://tienphong.vn/doi-luong-quanh-san-bay-tan-son-nhat-nhieu-tai-xe-lung-tung-post1889864.tpo"
+        },
+        {
+          "evidence": [
+            "Đáng chú ý, tại đường Lê Văn Sỹ, dù đã áp dụng quy định cấm ô tô lưu thông theo hướng từ đường Bùi Thị Xuân đến đường Hoàng Văn Thụ nhưng ghi nhận sáng cùng ngày vẫn còn nhiều ô tô đi vào.",
+            "Theo Sở Xây dựng TP.HCM, từ ngày 30.10, nhiều tuyến đường, giao lộ quanh sân bay Tân Sơn Nhất được điều chỉnh tổ chức giao thông nhằm bảo đảm an toàn và phù hợp với tình hình lưu thông thực tế."
+          ],
+          "published": "2026-10-30",
+          "tier": "B",
+          "url": "https://thanhnien.vn/dieu-chinh-giao-thong-quanh-san-bay-tan-son-nhat-sang-3010-tinh-hinh-ra-sao-185261030095204207.htm"
+        }
+      ],
+      "start": "2026-10-30",
+      "street": "Lê Văn Sỹ",
+      "to_cross": "Hoàng Văn Thụ",
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": "từ Hoàng Văn Thụ đến Nguyễn Trọng Tuyển",
+      "backlog": true,
+      "city": "TP.HCM",
+      "daily_hours": "06:00-22:00",
+      "end": null,
+      "from_cross": "Nguyễn Trọng Tuyển",
+      "note": "Backlog: quy dinh cam o to 6-22h co tu truoc, duoc giu nguyen trong phuong an dieu chinh quanh san bay Tan Son Nhat thuc hien tu 30/10/2026; start ghi ngay phuong an 30/10/2026 (ngay cam goc khong ro trong bai). Cam theo huong Nguyen Trong Tuyen -> Hoang Van Thu (banned=forward).",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Đường Phạm Văn Hai: Giữ nguyên phương án cấm ô tô lưu thông theo hướng từ Nguyễn Trọng Tuyển đến Hoàng Văn Thụ trong khung giờ 6h–22h.",
+            "Những điểm điều chỉnh giao thông quanh sân bay Tân Sơn Nhất từ ngày 30/10"
+          ],
+          "published": "2026-10-30",
+          "tier": "B",
+          "url": "https://tienphong.vn/doi-luong-quanh-san-bay-tan-son-nhat-nhieu-tai-xe-lung-tung-post1889864.tpo"
+        },
+        {
+          "evidence": [
+            "Một số tuyến đường lân cận cũng được điều chỉnh, trong đó có phương án cấm ô tô lưu thông trên đường Lê Văn Sỹ theo hướng từ đường Bùi Thị Xuân đến đường Hoàng Văn Thụ; giữ nguyên quy định cấm ô tô từ 6 - 22 giờ trên đoạn đường Phạm Văn Hai từ đường Nguyễn Trọng Tuyển đến đường Hoàng Văn Thụ.",
+            "Trước đó, Sở Xây dựng TP.HCM thống nhất phương án điều chỉnh giao thông tại nhiều vị trí, với thời gian thực hiện từ ngày 30.10.2026."
+          ],
+          "published": "2026-11-21",
+          "tier": "B",
+          "url": "https://thanhnien.vn/csgt-tphcm-dung-hang-rao-di-dong-giai-quyet-ket-xe-cua-ngo-san-bay-tan-son-nhat-185261120222252003.htm"
+        }
+      ],
+      "start": "2026-10-30",
+      "street": "Phạm Văn Hai",
+      "to_cross": "Hoàng Văn Thụ",
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "TP.HCM",
+      "daily_hours": "06:00-22:00",
+      "end": null,
+      "from_cross": null,
+      "note": "Backlog cung dot 30/10/2026: cam o to re trai tu cong Benh vien Tam Anh vao Pho Quang 6-22h. Duong di vao la cong benh vien (duong noi bo), OSM co the khong co way mang ten nay - ky vong REJECT street_not_found, ghi de chu du an biet gioi han mo hinh.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Tại giao lộ Phổ Quang - cổng Bệnh viện Tâm Anh, ô tô cũng bị cấm rẽ trái từ cổng bệnh viện vào đường Phổ Quang trong khung giờ 6-22h.",
+            "Giao lộ Phổ Quang – cổng Bệnh viện Tâm Anh: Cấm ô tô từ cổng bệnh viện rẽ trái vào đường Phổ Quang trong khung giờ 6h–22h."
+          ],
+          "published": "2026-10-30",
+          "tier": "B",
+          "url": "https://tienphong.vn/doi-luong-quanh-san-bay-tan-son-nhat-nhieu-tai-xe-lung-tung-post1889864.tpo"
+        },
+        {
+          "evidence": [
+            "Ở giao lộ Phổ Quang - cổng Bệnh viện Tâm Anh, ô tô bị cấm rẽ trái từ cổng bệnh viện vào đường Phổ Quang trong khung giờ 6 - 22 giờ.",
+            "Theo Sở Xây dựng TP.HCM, từ ngày 30.10, nhiều tuyến đường, giao lộ quanh sân bay Tân Sơn Nhất được điều chỉnh tổ chức giao thông nhằm bảo đảm an toàn và phù hợp với tình hình lưu thông thực tế."
+          ],
+          "published": "2026-10-30",
+          "tier": "B",
+          "url": "https://thanhnien.vn/dieu-chinh-giao-thong-quanh-san-bay-tan-son-nhat-sang-3010-tinh-hinh-ra-sao-185261030095204207.htm"
+        }
+      ],
+      "start": "2026-10-30",
+      "street": "cổng Bệnh viện Tâm Anh",
+      "to_cross": null,
+      "turn": "từ cổng Bệnh viện Tâm Anh rẽ trái sang Phổ Quang bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": null
+    }
+  ],
+  "run_date": "2026-12-11"
+}
