@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T05:06:58+07:00",
-  "osm_date": "2026-12-09",
+  "generated_at": "2026-12-12T05:04:51+07:00",
+  "osm_date": "2026-12-10",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
     {
@@ -6001,6 +6001,154 @@
         "tier": "B",
         "notice_no": null,
         "published": "2026-10-30"
+      }
+    },
+    {
+      "id": "hcm-turn-ban-ky-dong-tran-quoc-thao",
+      "city": "TP.HCM",
+      "type": "TURN_BAN",
+      "level": "HARD",
+      "vehicles": [
+        "car"
+      ],
+      "start": "2026-12-12",
+      "end": null,
+      "daily_hours": "06:00-09:00,16:00-19:00",
+      "street": "Kỳ Đồng",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          10.7844423,
+          106.6829185
+        ],
+        [
+          10.7847023,
+          106.6829712
+        ],
+        [
+          10.7849624,
+          106.6830239
+        ],
+        [
+          10.7851056,
+          106.6827982
+        ],
+        [
+          10.7852488,
+          106.6825725
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            10.784442258025297,
+            106.68291846998704
+          ],
+          [
+            10.7849624,
+            106.6830239
+          ]
+        ],
+        "via": [
+          10.7849624,
+          106.6830239
+        ],
+        "to": [
+          [
+            10.7849624,
+            106.6830239
+          ],
+          [
+            10.785248847519215,
+            106.68257247119033
+          ]
+        ],
+        "kind": "no_left_turn"
+      },
+      "osm_knows": false,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "source": {
+        "url": "https://thanhnien.vn/tu-ngay-12122026-duong-hai-ba-trung-o-tphcm-cam-dung-va-do-xe-tren-3-phut-185261208145041957.htm",
+        "tier": "B",
+        "notice_no": null,
+        "published": "2026-12-08"
+      }
+    },
+    {
+      "id": "hanoi-turn-ban-truong-chinh-khuong-thuong",
+      "city": "Hà Nội",
+      "type": "TURN_BAN",
+      "level": "SOFT",
+      "vehicles": [
+        "car"
+      ],
+      "start": "2026-12-12",
+      "end": "2027-03-12",
+      "daily_hours": "06:00-09:00,16:00-19:30",
+      "street": "Trường Chinh",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          21.0021575,
+          105.8245296
+        ],
+        [
+          21.0022318,
+          105.8242518
+        ],
+        [
+          21.0023062,
+          105.823974
+        ],
+        [
+          21.002547,
+          105.8241029
+        ],
+        [
+          21.0027879,
+          105.8242318
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            21.00215748618278,
+            105.82452960611585
+          ],
+          [
+            21.0023062,
+            105.823974
+          ]
+        ],
+        "via": [
+          21.0023062,
+          105.823974
+        ],
+        "to": [
+          [
+            21.0023062,
+            105.823974
+          ],
+          [
+            21.00278788217104,
+            105.82423184169
+          ]
+        ],
+        "kind": "no_right_turn"
+      },
+      "osm_knows": false,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "source": {
+        "url": "https://nhandan.vn/ha-noi-thi-diem-cam-o-to-re-phai-tu-duong-truong-chinh-vao-pho-khuong-thuong-gio-cao-diem-post1009536.html",
+        "tier": "B",
+        "notice_no": null,
+        "published": "2026-12-11"
       }
     }
   ]

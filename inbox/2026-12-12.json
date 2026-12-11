@@ -1,0 +1,85 @@
+{
+  "agent": "muse",
+  "articles_read": 133,
+  "run_date": "2026-12-12",
+  "records": [
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "TP.HCM",
+      "daily_hours": "06:00-09:00,16:00-19:00",
+      "end": null,
+      "from_cross": null,
+      "note": "PENDING tu 9/12 den ngay hieu luc 12/12; nay co them 2 nguon B (tuoitre + dantri 11/12) ngoai thanhnien 8/12 nen du dieu kien HARD neu match/Valhalla dat. Hai Ba Trung cam dung/do tren 3 phut la quy dinh do xe, khong co loai ban ghi trong overlay.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Cũng từ ngày 12.12.2026, TP.HCM cũng triển khai một số phương án tổ chức giao thông khác ở khu vực trung tâm:",
+            "Đường Kỳ Đồng: Cấm ô tô rẽ trái vào đường Trần Quốc Thảo từ 6 giờ - 9 giờ và từ 16 giờ - 19 giờ."
+          ],
+          "published": "2026-12-08",
+          "tier": "B",
+          "url": "https://thanhnien.vn/tu-ngay-12122026-duong-hai-ba-trung-o-tphcm-cam-dung-va-do-xe-tren-3-phut-185261208145041957.htm"
+        },
+        {
+          "evidence": [
+            "Từ ngày 12-12, đường Hai Bà Trưng (đoạn từ vòng xoay Công trường Mê Linh đến Mạc Thị Bưởi) sẽ cấm dừng và đỗ xe kết hợp biển phụ \"biểu thị thời gian\" trên 3 phút trên cả hai hướng lưu thông, thay vì chỉ cấm đỗ xe như hiện nay.",
+            "Ngoài ra, trên đường Kỳ Đồng, ô tô sẽ bị cấm rẽ trái vào đường Trần Quốc Thảo trong khung giờ từ 6h đến 9h và từ 16h đến 19h."
+          ],
+          "published": "2026-12-11",
+          "tier": "B",
+          "url": "https://tuoitre.vn/duong-hai-ba-trung-o-trung-tam-tphcm-cam-dung-va-do-xe-tren-3-phut-tu-ngay-mai-12-12-100261211125024652.htm"
+        },
+        {
+          "evidence": [
+            "Việc thực hiện bắt đầu từ ngày 12/12.",
+            "Trên đường Kỳ Đồng, ô tô bị cấm rẽ trái vào đường Trần Quốc Thảo trong hai khung giờ 6-9h và 16-19h."
+          ],
+          "published": "2026-12-11",
+          "tier": "B",
+          "url": "https://dantri.com.vn/thoi-su/mot-doan-duong-trung-tam-tphcm-cam-dung-xe-qua-3-phut-tu-ngay-mai-20261211080032406.htm"
+        }
+      ],
+      "start": "2026-12-12",
+      "street": "Kỳ Đồng",
+      "to_cross": null,
+      "turn": "từ Kỳ Đồng rẽ trái sang Trần Quốc Thảo bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": "06:00-09:00,16:00-19:30",
+      "end": "2027-03-12",
+      "from_cross": null,
+      "note": "Thi diem 12/12/2026-12/3/2027 tai nut giao Khương Thượng - Trường Chinh, phường Kim Liên. Chi 1 nguon whitelist (nhandan.vn hang B); baoxaydung.vn co bai cung noi dung (thay qua baomoi) nhung khong tim duoc URL truc tiep, cac nguon con lai (bnews, vietnam.vn, baophapluat, congdankhuyenhoc, dangcongsan) ngoai whitelist nen toi da SOFT.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Theo phương án, cấm xe ô-tô rẽ phải từ đường Trường Chinh vào phố Khương Thượng trong các khung giờ cao điểm sáng từ 6 giờ đến 9 giờ, chiều từ 16 giờ đến 19 giờ 30 phút hằng ngày.",
+            "Thời gian thực hiện thí điểm từ ngày 12/12/2026 đến ngày 12/3/2027."
+          ],
+          "published": "2026-12-11",
+          "tier": "B",
+          "url": "https://nhandan.vn/ha-noi-thi-diem-cam-o-to-re-phai-tu-duong-truong-chinh-vao-pho-khuong-thuong-gio-cao-diem-post1009536.html"
+        }
+      ],
+      "start": "2026-12-12",
+      "street": "Trường Chinh",
+      "to_cross": null,
+      "turn": "từ Trường Chinh rẽ phải sang Khương Thượng bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": "Kim Liên"
+    }
+  ]
+}
