@@ -1,0 +1,46 @@
+{
+  "agent": "muse",
+  "articles_read": 82,
+  "run_date": "2026-12-13",
+  "records": [
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": "06:00-09:00,16:00-19:30",
+      "end": "2027-03-12",
+      "from_cross": null,
+      "note": "Ban ghi da len SOFT 12/12 voi 1 nguon B (nhandan.vn). Nay bo sung nguon B thu hai vovgiaothong.vn (ban tin 12/12) de xet nang HARD. hanoimoi.vn co bai cung noi dung nhung evidence.py khong tai duoc (fetch_failed, nhu cac ngay truoc).",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Theo phương án, cấm xe ô-tô rẽ phải từ đường Trường Chinh vào phố Khương Thượng trong các khung giờ cao điểm sáng từ 6 giờ đến 9 giờ, chiều từ 16 giờ đến 19 giờ 30 phút hằng ngày.",
+            "Thời gian thực hiện thí điểm từ ngày 12/12/2026 đến ngày 12/3/2027."
+          ],
+          "published": "2026-12-11",
+          "tier": "B",
+          "url": "https://nhandan.vn/ha-noi-thi-diem-cam-o-to-re-phai-tu-duong-truong-chinh-vao-pho-khuong-thuong-gio-cao-diem-post1009536.html"
+        },
+        {
+          "evidence": [
+            "Sở Xây dựng Hà Nội thông báo thí điểm điều chỉnh tổ chức giao thông tại nút giao Trường Chinh – Khương Thượng, phường Kim Liên, từ hôm nay (12/12) đến hết ngày 12/3/2027.",
+            "Ô tô bị cấm rẽ phải từ đường Trường Chinh vào phố Khương Thượng trong hai khung giờ cao điểm hằng ngày: buổi sáng từ 6h đến 9h và buổi chiều từ 16h đến 19h30."
+          ],
+          "published": "2026-12-12",
+          "tier": "B",
+          "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-ngay-12-12-thi-diem-cam-o-to-re-phai-tu-truong-chinh-vao-khuong-thuong-gio-cao-diem-d57543.html"
+        }
+      ],
+      "start": "2026-12-12",
+      "street": "Trường Chinh",
+      "to_cross": null,
+      "turn": "từ Trường Chinh rẽ phải sang Khương Thượng bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": "Kim Liên"
+    }
+  ]
+}
