@@ -1,0 +1,484 @@
+{
+  "run_date": "2026-12-15",
+  "today": "2026-12-15",
+  "results": [
+    {
+      "record": {
+        "city": "TP.HCM",
+        "ward_or_district": null,
+        "type": "ONEWAY",
+        "street": "Cách Mạng Tháng Tám",
+        "from_cross": "Tú Xương",
+        "to_cross": "Võ Thị Sáu",
+        "allowed_direction": "từ Tú Xương đến Võ Thị Sáu",
+        "turn": null,
+        "vehicles": [
+          "all"
+        ],
+        "start": "2026-12-19",
+        "end": null,
+        "daily_hours": null,
+        "notice_no": null,
+        "backlog": false,
+        "note": "Ga ST3/ST03 Dan Chu, metro so 2, hieu luc 19/12/2026 (PENDING, dang ngay 19/12 bang match.py --today 2026-12-19 tren verified-2026-12-15). Khong bai nao ghi so thong bao hay ngay ket thuc (baomoi ngoai whitelist noi giai doan 1.1 du kien 90 ngay - khong dung) nen notice_no/end null.",
+        "sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19-12, tại nút giao ngã sáu Dân Chủ sẽ được rào chắn để thi công nhà ga, đồng thời bố trí một làn đường dành riêng cho xe hai bánh từ đường Cách Mạng Tháng Tám rẽ trái vào đường 3 Tháng 2. Riêng ô tô sẽ bị cấm đi theo hướng này.",
+              "Cụ thể, đường Cách Mạng Tháng Tám (đoạn từ đường Tú Xương đến Võ Thị Sáu) sẽ tổ chức một chiều theo hướng từ đường Tú Xương đến Võ Thị Sáu."
+            ]
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19/12, nút giao ngã sáu Dân Chủ bắt đầu được rào chắn. Hướng từ đường Cách Mạng Tháng Tám rẽ trái về đường 3 Tháng 2 chỉ bố trí một làn đường rộng 5m cho xe 2 bánh, cấm ô tô lưu thông.",
+              "Đường Cách Mạng Tháng Tám cho các loại xe lưu thông một chiều đoạn từ Tú Xương đến Võ Thị Sáu."
+            ]
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Tối 14/12, Sở Xây dựng TP.HCM thông báo, từ ngày 19/12, ngành chức năng tổ chức giao thông trên các đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng được điều chỉnh để thi công nhà ga ST03 (ga Dân Chủ), thuộc dự án xây dựng tuyến Metro số 2 (Bến Thành - Tham Lương).",
+              "Đường Cách Mạng Tháng Tám, đoạn từ Tú Xương đến Võ Thị Sáu đi theo hướng từ Tú Xương đến Võ Thị Sáu."
+            ]
+          }
+        ]
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "allowed_direction_dest": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "no_intersection:Võ Thị Sáu",
+      "level": "REJECT",
+      "level_reason": "no_intersection:Võ Thị Sáu"
+    },
+    {
+      "record": {
+        "city": "TP.HCM",
+        "ward_or_district": null,
+        "type": "ONEWAY",
+        "street": "Võ Thị Sáu",
+        "from_cross": "Cách Mạng Tháng Tám",
+        "to_cross": "Nguyễn Thông",
+        "allowed_direction": "từ Cách Mạng Tháng Tám đến Nguyễn Thông",
+        "turn": null,
+        "vehicles": [
+          "all"
+        ],
+        "start": "2026-12-19",
+        "end": null,
+        "daily_hours": null,
+        "notice_no": null,
+        "backlog": false,
+        "note": "Ga ST3/ST03 Dan Chu, metro so 2, hieu luc 19/12/2026 (PENDING, dang ngay 19/12 bang match.py --today 2026-12-19 tren verified-2026-12-15). Khong bai nao ghi so thong bao hay ngay ket thuc (baomoi ngoai whitelist noi giai doan 1.1 du kien 90 ngay - khong dung) nen notice_no/end null.",
+        "sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19-12, tại nút giao ngã sáu Dân Chủ sẽ được rào chắn để thi công nhà ga, đồng thời bố trí một làn đường dành riêng cho xe hai bánh từ đường Cách Mạng Tháng Tám rẽ trái vào đường 3 Tháng 2. Riêng ô tô sẽ bị cấm đi theo hướng này.",
+              "Đường Võ Thị Sáu (đoạn từ đường Cách Mạng Tháng Tám đến Nguyễn Thông) sẽ tổ chức một chiều theo hướng từ đường Cách Mạng Tháng Tám đến Nguyễn Thông."
+            ]
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19/12, nút giao ngã sáu Dân Chủ bắt đầu được rào chắn. Hướng từ đường Cách Mạng Tháng Tám rẽ trái về đường 3 Tháng 2 chỉ bố trí một làn đường rộng 5m cho xe 2 bánh, cấm ô tô lưu thông.",
+              "Đường Võ Thị Sáu lưu thông một chiều đoạn từ Cách Mạng Tháng Tám đến Nguyễn Thông."
+            ]
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Tối 14/12, Sở Xây dựng TP.HCM thông báo, từ ngày 19/12, ngành chức năng tổ chức giao thông trên các đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng được điều chỉnh để thi công nhà ga ST03 (ga Dân Chủ), thuộc dự án xây dựng tuyến Metro số 2 (Bến Thành - Tham Lương).",
+              "Đường Võ Thị Sáu, đoạn từ Cách Mạng Tháng Tám đến Nguyễn Thông đi theo hướng từ Cách Mạng Tháng Tám đến Nguyễn Thông."
+            ]
+          }
+        ]
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "allowed_direction_dest": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "no_intersection:Cách Mạng Tháng Tám",
+      "level": "REJECT",
+      "level_reason": "no_intersection:Cách Mạng Tháng Tám"
+    },
+    {
+      "record": {
+        "city": "TP.HCM",
+        "ward_or_district": null,
+        "type": "ONEWAY",
+        "street": "Nguyễn Thông",
+        "from_cross": "Võ Thị Sáu",
+        "to_cross": "Lý Chính Thắng",
+        "allowed_direction": "từ Võ Thị Sáu đến Lý Chính Thắng",
+        "turn": null,
+        "vehicles": [
+          "all"
+        ],
+        "start": "2026-12-19",
+        "end": null,
+        "daily_hours": null,
+        "notice_no": null,
+        "backlog": false,
+        "note": "Ga ST3/ST03 Dan Chu, metro so 2, hieu luc 19/12/2026 (PENDING, dang ngay 19/12 bang match.py --today 2026-12-19 tren verified-2026-12-15). Khong bai nao ghi so thong bao hay ngay ket thuc (baomoi ngoai whitelist noi giai doan 1.1 du kien 90 ngay - khong dung) nen notice_no/end null.",
+        "sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19-12, tại nút giao ngã sáu Dân Chủ sẽ được rào chắn để thi công nhà ga, đồng thời bố trí một làn đường dành riêng cho xe hai bánh từ đường Cách Mạng Tháng Tám rẽ trái vào đường 3 Tháng 2. Riêng ô tô sẽ bị cấm đi theo hướng này.",
+              "Đường Nguyễn Thông (đoạn từ đường Võ Thị Sáu đến Lý Chính Thắng) thành một chiều theo hướng từ đường Võ Thị Sáu đến Lý Chính Thắng."
+            ]
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19/12, nút giao ngã sáu Dân Chủ bắt đầu được rào chắn. Hướng từ đường Cách Mạng Tháng Tám rẽ trái về đường 3 Tháng 2 chỉ bố trí một làn đường rộng 5m cho xe 2 bánh, cấm ô tô lưu thông.",
+              "Đường Nguyễn Thông lưu thông một chiều đoạn từ Võ Thị Sáu đến Lý Chính Thắng."
+            ]
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Tối 14/12, Sở Xây dựng TP.HCM thông báo, từ ngày 19/12, ngành chức năng tổ chức giao thông trên các đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng được điều chỉnh để thi công nhà ga ST03 (ga Dân Chủ), thuộc dự án xây dựng tuyến Metro số 2 (Bến Thành - Tham Lương).",
+              "Đường Nguyễn Thông, đoạn từ Võ Thị Sáu đến Lý Chính Thắng đi theo hướng từ Võ Thị Sáu đến Lý Chính Thắng."
+            ]
+          }
+        ]
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "allowed_direction_dest": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "geometry_raw": [
+          [
+            10.7789053,
+            106.6830576
+          ],
+          [
+            10.7789334,
+            106.6830098
+          ],
+          [
+            10.7789461,
+            106.6829877
+          ],
+          [
+            10.7789872,
+            106.6829163
+          ],
+          [
+            10.7793768,
+            106.6822392
+          ],
+          [
+            10.7794251,
+            106.6821552
+          ]
+        ],
+        "length_m": 114.3,
+        "way_nodes": [
+          411926052,
+          6702164754,
+          12923547872,
+          13943884058,
+          8841272238,
+          6573748228
+        ],
+        "osm_blocked_tags": false,
+        "osm_highway_values": [
+          "tertiary"
+        ]
+      },
+      "match_error": null,
+      "level": "PENDING",
+      "level_reason": "future_start"
+    },
+    {
+      "record": {
+        "city": "TP.HCM",
+        "ward_or_district": null,
+        "type": "ONEWAY",
+        "street": "Lý Chính Thắng",
+        "from_cross": "Nguyễn Thông",
+        "to_cross": "Cách Mạng Tháng Tám",
+        "allowed_direction": "từ Nguyễn Thông đến Cách Mạng Tháng Tám",
+        "turn": null,
+        "vehicles": [
+          "all"
+        ],
+        "start": "2026-12-19",
+        "end": null,
+        "daily_hours": null,
+        "notice_no": null,
+        "backlog": false,
+        "note": "Ga ST3/ST03 Dan Chu, metro so 2, hieu luc 19/12/2026 (PENDING, dang ngay 19/12 bang match.py --today 2026-12-19 tren verified-2026-12-15). Khong bai nao ghi so thong bao hay ngay ket thuc (baomoi ngoai whitelist noi giai doan 1.1 du kien 90 ngay - khong dung) nen notice_no/end null.",
+        "sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19-12, tại nút giao ngã sáu Dân Chủ sẽ được rào chắn để thi công nhà ga, đồng thời bố trí một làn đường dành riêng cho xe hai bánh từ đường Cách Mạng Tháng Tám rẽ trái vào đường 3 Tháng 2. Riêng ô tô sẽ bị cấm đi theo hướng này.",
+              "Còn đường Lý Chính Thắng (đoạn từ đường Nguyễn Thông đến Cách Mạng Tháng Tám) cũng thành một chiều theo hướng từ đường Nguyễn Thông đến Cách Mạng Tháng Tám."
+            ]
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19/12, nút giao ngã sáu Dân Chủ bắt đầu được rào chắn. Hướng từ đường Cách Mạng Tháng Tám rẽ trái về đường 3 Tháng 2 chỉ bố trí một làn đường rộng 5m cho xe 2 bánh, cấm ô tô lưu thông.",
+              "Đường Lý Chính Thắng lưu thông một chiều đoạn từ Nguyễn Thông đến Cách Mạng Tháng Tám."
+            ]
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Tối 14/12, Sở Xây dựng TP.HCM thông báo, từ ngày 19/12, ngành chức năng tổ chức giao thông trên các đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng được điều chỉnh để thi công nhà ga ST03 (ga Dân Chủ), thuộc dự án xây dựng tuyến Metro số 2 (Bến Thành - Tham Lương).",
+              "Đường Lý Chính Thắng, đoạn từ Nguyễn Thông đến Cách Mạng Tháng Tám đi theo hướng từ Nguyễn Thông đến Cách Mạng Tháng Tám."
+            ]
+          }
+        ]
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "allowed_direction_dest": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "no_intersection:Cách Mạng Tháng Tám",
+      "level": "REJECT",
+      "level_reason": "no_intersection:Cách Mạng Tháng Tám"
+    },
+    {
+      "record": {
+        "city": "TP.HCM",
+        "ward_or_district": null,
+        "type": "TURN_BAN",
+        "street": "Cách Mạng Tháng Tám",
+        "from_cross": null,
+        "to_cross": null,
+        "allowed_direction": null,
+        "turn": "từ Cách Mạng Tháng Tám rẽ trái sang 3 Tháng 2 bị cấm",
+        "vehicles": [
+          "car"
+        ],
+        "start": "2026-12-19",
+        "end": null,
+        "daily_hours": null,
+        "notice_no": null,
+        "backlog": false,
+        "note": "Ga ST3/ST03 Dan Chu, metro so 2, hieu luc 19/12/2026 (PENDING, dang ngay 19/12 bang match.py --today 2026-12-19 tren verified-2026-12-15). Khong bai nao ghi so thong bao hay ngay ket thuc (baomoi ngoai whitelist noi giai doan 1.1 du kien 90 ngay - khong dung) nen notice_no/end null. Cam o to re trai CMT8 -> 3 Thang 2 tai nga sau Dan Chu; xe hai banh di lan rieng 5m.",
+        "sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19-12, tại nút giao ngã sáu Dân Chủ sẽ được rào chắn để thi công nhà ga, đồng thời bố trí một làn đường dành riêng cho xe hai bánh từ đường Cách Mạng Tháng Tám rẽ trái vào đường 3 Tháng 2. Riêng ô tô sẽ bị cấm đi theo hướng này."
+            ]
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Theo đó, từ ngày 19/12, nút giao ngã sáu Dân Chủ bắt đầu được rào chắn. Hướng từ đường Cách Mạng Tháng Tám rẽ trái về đường 3 Tháng 2 chỉ bố trí một làn đường rộng 5m cho xe 2 bánh, cấm ô tô lưu thông."
+            ]
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B",
+            "published": "2026-12-14",
+            "evidence": [
+              "Một làn đường rộng 5 m dành riêng cho xe hai bánh (cấm ô tô) được bố trí cho hướng từ đường Cách Mạng Tháng Tám rẽ trái đi đường 3 Tháng 2.",
+              "Tối 14/12, Sở Xây dựng TP.HCM thông báo, từ ngày 19/12, ngành chức năng tổ chức giao thông trên các đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng được điều chỉnh để thi công nhà ga ST03 (ga Dân Chủ), thuộc dự án xây dựng tuyến Metro số 2 (Bến Thành - Tham Lương)."
+            ]
+          }
+        ]
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://dantri.com.vn/thoi-su/rao-chan-nga-sau-dan-chu-tu-1912-de-xay-ga-metro-so-2-tphcm-20261214194205075.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/dieu-chinh-giao-thong-loat-tuyen-duong-khu-nga-sau-dan-chu-de-thi-cong-metro-2-post1358462.vov",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "turn": {
+          "from": [
+            [
+              10.777665405534043,
+              106.68192685841784
+            ],
+            [
+              10.7779006,
+              106.6814325
+            ]
+          ],
+          "via": [
+            10.7779006,
+            106.6814325
+          ],
+          "to": [
+            [
+              10.7779006,
+              106.6814325
+            ],
+            [
+              10.777495664877497,
+              106.68107988714546
+            ]
+          ],
+          "kind": "no_left_turn"
+        },
+        "check_from": [
+          10.7772277,
+          106.6827295
+        ],
+        "check_to": [
+          10.7756132,
+          106.6800136
+        ],
+        "via_node": 4646769645,
+        "via_approx": true,
+        "turn_angle_deg": -73.7
+      },
+      "match_error": null,
+      "level": "PENDING",
+      "level_reason": "future_start"
+    }
+  ]
+}
