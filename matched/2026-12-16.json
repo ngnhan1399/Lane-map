@@ -1,0 +1,89 @@
+{
+  "run_date": "2026-12-16",
+  "today": "2026-12-16",
+  "results": [
+    {
+      "record": {
+        "city": "Hải Phòng",
+        "ward_or_district": null,
+        "type": "ROAD_CLOSED",
+        "street": "Nguyễn Trãi",
+        "from_cross": "Ngã 6 Lạc Viên",
+        "to_cross": "Máy Tơ",
+        "allowed_direction": null,
+        "turn": null,
+        "vehicles": [
+          "all"
+        ],
+        "start": "2026-12-18",
+        "end": null,
+        "daily_hours": null,
+        "notice_no": null,
+        "backlog": false,
+        "note": "Thi cong cau Nguyen Trai, hieu luc 18/12/2026, khong ghi ngay ket thuc/so thong bao. Hai Phong chua co bbox trong match.py (chi TP.HCM + Ha Noi) nen du kien REJECT street_not_found, ghi log cho chu du an chot mo rong thanh pho (cung lop Phuc Tang).",
+        "sources": [
+          {
+            "url": "https://laodong.vn/xa-hoi/tu-1812-hai-phong-dieu-chinh-giao-thong-phuc-vu-thi-cong-cau-nguyen-trai-1817714.ldo",
+            "tier": "B",
+            "published": "2026-12-15",
+            "evidence": [
+              "Ngày 15.12, Sở Xây dựng thông báo điều chỉnh tổ chức giao thông tạm thời phục vụ thi công Dự án cầu Nguyễn Trãi.",
+              "Từ 0h ngày 18.12, thành phố cấm các phương tiện lưu thông trên đường Nguyễn Trãi, đoạn từ nút giao Ngã 6 Lạc Viên đến đường Máy Tơ."
+            ]
+          }
+        ]
+      },
+      "evidence": {
+        "valid_sources": [],
+        "field_checks": {},
+        "reject_reason": "evidence_not_found"
+      },
+      "match": null,
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "evidence_not_found"
+    },
+    {
+      "record": {
+        "city": "Hải Phòng",
+        "ward_or_district": null,
+        "type": "ONEWAY",
+        "street": "Lê Lai",
+        "from_cross": "Ngã 6 Lạc Viên",
+        "to_cross": "Máy Tơ",
+        "allowed_direction": "từ Ngã 6 Lạc Viên đến Máy Tơ",
+        "turn": null,
+        "vehicles": [
+          "all"
+        ],
+        "start": "2026-12-18",
+        "end": null,
+        "daily_hours": "06:00-08:00,16:30-18:30",
+        "notice_no": null,
+        "backlog": false,
+        "note": "Cam chieu May To -> Nga 6 Lac Vien gio cao diem; chieu duoc phep suy nguoc lai. Hai Phong chua co bbox nen du kien REJECT street_not_found.",
+        "sources": [
+          {
+            "url": "https://laodong.vn/xa-hoi/tu-1812-hai-phong-dieu-chinh-giao-thong-phuc-vu-thi-cong-cau-nguyen-trai-1817714.ldo",
+            "tier": "B",
+            "published": "2026-12-15",
+            "evidence": [
+              "Ngày 15.12, Sở Xây dựng thông báo điều chỉnh tổ chức giao thông tạm thời phục vụ thi công Dự án cầu Nguyễn Trãi.",
+              "Đối với đường Lê Lai, đoạn từ đường Máy Tơ đến Ngã 6 Lạc Viên, các phương tiện bị cấm lưu thông theo chiều từ đường Máy Tơ đến nút giao Ngã 6 Lạc Viên vào giờ cao điểm buổi sáng (từ 6h đến 8h) và buổi chiều (từ 16h30 đến 18h30).",
+              "Từ 0h ngày 18.12, thành phố cấm các phương tiện lưu thông trên đường Nguyễn Trãi, đoạn từ nút giao Ngã 6 Lạc Viên đến đường Máy Tơ."
+            ]
+          }
+        ]
+      },
+      "evidence": {
+        "valid_sources": [],
+        "field_checks": {},
+        "reject_reason": "evidence_not_found"
+      },
+      "match": null,
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "evidence_not_found"
+    }
+  ]
+}
