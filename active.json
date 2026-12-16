@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T05:10:30+07:00",
-  "osm_date": "2026-12-14",
+  "generated_at": "2026-12-17T05:06:36+07:00",
+  "osm_date": "2026-12-15",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
     {
@@ -6149,6 +6149,154 @@
         "tier": "B",
         "notice_no": null,
         "published": "2026-12-11"
+      }
+    },
+    {
+      "id": "hanoi-turn-ban-truong-chinh-ton-that-tung",
+      "city": "Hà Nội",
+      "type": "TURN_BAN",
+      "level": "SOFT",
+      "vehicles": [
+        "all"
+      ],
+      "start": "2026-12-16",
+      "end": null,
+      "daily_hours": null,
+      "street": "Trường Chinh",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          21.0003809,
+          105.8295194
+        ],
+        [
+          21.0004782,
+          105.8292499
+        ],
+        [
+          21.0005756,
+          105.8289804
+        ],
+        [
+          21.000314,
+          105.8289095
+        ],
+        [
+          21.0000525,
+          105.8288387
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            21.00038085163491,
+            105.82951937048485
+          ],
+          [
+            21.0005756,
+            105.8289804
+          ]
+        ],
+        "via": [
+          21.0005756,
+          105.8289804
+        ],
+        "to": [
+          [
+            21.0005756,
+            105.8289804
+          ],
+          [
+            21.00005248004458,
+            105.82883867602612
+          ]
+        ],
+        "kind": "no_left_turn"
+      },
+      "osm_knows": true,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "source": {
+        "url": "https://vtv.vn/csgt-ha-noi-huong-dan-nguoi-dan-di-chuyen-qua-nut-giao-truong-chinh-ton-that-tung-100261216135352238.htm",
+        "tier": "B",
+        "notice_no": null,
+        "published": "2026-12-16"
+      }
+    },
+    {
+      "id": "hanoi-turn-ban-truong-chinh-le-trong-tan",
+      "city": "Hà Nội",
+      "type": "TURN_BAN",
+      "level": "SOFT",
+      "vehicles": [
+        "all"
+      ],
+      "start": "2026-12-16",
+      "end": null,
+      "daily_hours": null,
+      "street": "Trường Chinh",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          21.0006187,
+          105.8288573
+        ],
+        [
+          21.0007144,
+          105.8285872
+        ],
+        [
+          21.0008102,
+          105.828317
+        ],
+        [
+          21.0005539,
+          105.8282267
+        ],
+        [
+          21.0002977,
+          105.8281365
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            21.000618675122688,
+            105.82885730302709
+          ],
+          [
+            21.0008102,
+            105.828317
+          ]
+        ],
+        "via": [
+          21.0008102,
+          105.828317
+        ],
+        "to": [
+          [
+            21.0008102,
+            105.828317
+          ],
+          [
+            21.000297674960745,
+            105.82813647927233
+          ]
+        ],
+        "kind": "no_left_turn"
+      },
+      "osm_knows": true,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "source": {
+        "url": "https://vtv.vn/csgt-ha-noi-huong-dan-nguoi-dan-di-chuyen-qua-nut-giao-truong-chinh-ton-that-tung-100261216135352238.htm",
+        "tier": "B",
+        "notice_no": null,
+        "published": "2026-12-16"
       }
     }
   ]

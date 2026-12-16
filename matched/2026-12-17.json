@@ -1,0 +1,220 @@
+{
+  "run_date": "2026-12-17",
+  "today": "2026-12-17",
+  "results": [
+    {
+      "record": {
+        "city": "Hà Nội",
+        "ward_or_district": null,
+        "type": "TURN_BAN",
+        "street": "Trường Chinh",
+        "from_cross": null,
+        "to_cross": null,
+        "allowed_direction": null,
+        "turn": "từ Trường Chinh rẽ trái sang Tôn Thất Tùng bị cấm",
+        "vehicles": [
+          "all"
+        ],
+        "start": "2026-12-16",
+        "end": null,
+        "daily_hours": null,
+        "notice_no": null,
+        "backlog": true,
+        "note": "Backlog: phuong an hien hanh tai nut Truong Chinh - Ton That Tung - Le Trong Tan, bai VTV 16/12 khong ghi ngay hieu luc goc nen start lay theo ngay dang bai (tien le Mai Thi Luu 26/11). Huong Ngã Tu So di Ngã Tu Vong cam re trai vao Ton That Tung. Chi 1 nguon B nen toi da SOFT.",
+        "sources": [
+          {
+            "url": "https://vtv.vn/csgt-ha-noi-huong-dan-nguoi-dan-di-chuyen-qua-nut-giao-truong-chinh-ton-that-tung-100261216135352238.htm",
+            "tier": "B",
+            "published": "2026-12-16",
+            "evidence": [
+              "Theo phương án tổ chức giao thông hiện hành, phương tiện lưu thông trên đường Trường Chinh theo hướng Ngã Tư Sở đi Ngã Tư Vọng không được rẽ trái vào đường Tôn Thất Tùng."
+            ]
+          }
+        ]
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vtv.vn/csgt-ha-noi-huong-dan-nguoi-dan-di-chuyen-qua-nut-giao-truong-chinh-ton-that-tung-100261216135352238.htm",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": true,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "turn": {
+          "from": [
+            [
+              21.00038085163491,
+              105.82951937048485
+            ],
+            [
+              21.0005756,
+              105.8289804
+            ]
+          ],
+          "via": [
+            21.0005756,
+            105.8289804
+          ],
+          "to": [
+            [
+              21.0005756,
+              105.8289804
+            ],
+            [
+              21.00005248004458,
+              105.82883867602612
+            ]
+          ],
+          "kind": "no_left_turn"
+        },
+        "check_from": [
+          21.0002909,
+          105.82979
+        ],
+        "check_to": [
+          20.999587,
+          105.8287126
+        ],
+        "via_node": 98027697,
+        "via_approx": false,
+        "turn_angle_deg": -97.0
+      },
+      "match_error": null,
+      "level": "SOFT",
+      "level_reason": null,
+      "valhalla_banned": {
+        "motor_scooter": {
+          "straight_through": false,
+          "coverage": 0.667,
+          "route_km": 1.127
+        },
+        "auto": {
+          "straight_through": false,
+          "coverage": 0.667,
+          "route_km": 1.127
+        },
+        "osm_knows": true
+      },
+      "osm_knows": true
+    },
+    {
+      "record": {
+        "city": "Hà Nội",
+        "ward_or_district": null,
+        "type": "TURN_BAN",
+        "street": "Trường Chinh",
+        "from_cross": null,
+        "to_cross": null,
+        "allowed_direction": null,
+        "turn": "từ Trường Chinh rẽ trái sang Lê Trọng Tấn bị cấm",
+        "vehicles": [
+          "all"
+        ],
+        "start": "2026-12-16",
+        "end": null,
+        "daily_hours": null,
+        "notice_no": null,
+        "backlog": true,
+        "note": "Backlog: cung nut Truong Chinh - Ton That Tung - Le Trong Tan, huong Ngã Tu Vong di Ngã Tu So cam re trai vao Le Trong Tan. Start lay theo ngay dang bai VTV 16/12. Chi 1 nguon B nen toi da SOFT.",
+        "sources": [
+          {
+            "url": "https://vtv.vn/csgt-ha-noi-huong-dan-nguoi-dan-di-chuyen-qua-nut-giao-truong-chinh-ton-that-tung-100261216135352238.htm",
+            "tier": "B",
+            "published": "2026-12-16",
+            "evidence": [
+              "Tương tự, với các phương tiện đi trên đường Trường Chinh theo hướng Ngã Tư Vọng đi Ngã Tư Sở, hành vi rẽ trái vào đường Lê Trọng Tấn bị cấm."
+            ]
+          }
+        ]
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vtv.vn/csgt-ha-noi-huong-dan-nguoi-dan-di-chuyen-qua-nut-giao-truong-chinh-ton-that-tung-100261216135352238.htm",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": true,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "turn": {
+          "from": [
+            [
+              21.000618675122688,
+              105.82885730302709
+            ],
+            [
+              21.0008102,
+              105.828317
+            ]
+          ],
+          "via": [
+            21.0008102,
+            105.828317
+          ],
+          "to": [
+            [
+              21.0008102,
+              105.828317
+            ],
+            [
+              21.000297674960745,
+              105.82813647927233
+            ]
+          ],
+          "kind": "no_left_turn"
+        },
+        "check_from": [
+          21.0004617,
+          105.8292945
+        ],
+        "check_to": [
+          20.999858,
+          105.8279922
+        ],
+        "via_node": 6617292919,
+        "via_approx": false,
+        "turn_angle_deg": -91.9
+      },
+      "match_error": null,
+      "level": "SOFT",
+      "level_reason": null,
+      "valhalla_banned": {
+        "motor_scooter": {
+          "straight_through": false,
+          "coverage": 0.717,
+          "route_km": 1.123
+        },
+        "auto": {
+          "straight_through": false,
+          "coverage": 0.717,
+          "route_km": 1.123
+        },
+        "osm_knows": true
+      },
+      "osm_knows": true
+    }
+  ]
+}

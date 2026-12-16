@@ -1,0 +1,61 @@
+{
+  "run_date": "2026-12-17",
+  "agent": "muse",
+  "articles_read": 83,
+  "records": [
+    {
+      "city": "Hà Nội",
+      "ward_or_district": null,
+      "type": "TURN_BAN",
+      "street": "Trường Chinh",
+      "from_cross": null,
+      "to_cross": null,
+      "allowed_direction": null,
+      "turn": "từ Trường Chinh rẽ trái sang Tôn Thất Tùng bị cấm",
+      "vehicles": ["all"],
+      "start": "2026-12-16",
+      "end": null,
+      "daily_hours": null,
+      "notice_no": null,
+      "backlog": true,
+      "note": "Backlog: phuong an hien hanh tai nut Truong Chinh - Ton That Tung - Le Trong Tan, bai VTV 16/12 khong ghi ngay hieu luc goc nen start lay theo ngay dang bai (tien le Mai Thi Luu 26/11). Huong Ngã Tu So di Ngã Tu Vong cam re trai vao Ton That Tung. Chi 1 nguon B nen toi da SOFT.",
+      "sources": [
+        {
+          "url": "https://vtv.vn/csgt-ha-noi-huong-dan-nguoi-dan-di-chuyen-qua-nut-giao-truong-chinh-ton-that-tung-100261216135352238.htm",
+          "tier": "B",
+          "published": "2026-12-16",
+          "evidence": [
+            "Theo phương án tổ chức giao thông hiện hành, phương tiện lưu thông trên đường Trường Chinh theo hướng Ngã Tư Sở đi Ngã Tư Vọng không được rẽ trái vào đường Tôn Thất Tùng."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Hà Nội",
+      "ward_or_district": null,
+      "type": "TURN_BAN",
+      "street": "Trường Chinh",
+      "from_cross": null,
+      "to_cross": null,
+      "allowed_direction": null,
+      "turn": "từ Trường Chinh rẽ trái sang Lê Trọng Tấn bị cấm",
+      "vehicles": ["all"],
+      "start": "2026-12-16",
+      "end": null,
+      "daily_hours": null,
+      "notice_no": null,
+      "backlog": true,
+      "note": "Backlog: cung nut Truong Chinh - Ton That Tung - Le Trong Tan, huong Ngã Tu Vong di Ngã Tu So cam re trai vao Le Trong Tan. Start lay theo ngay dang bai VTV 16/12. Chi 1 nguon B nen toi da SOFT.",
+      "sources": [
+        {
+          "url": "https://vtv.vn/csgt-ha-noi-huong-dan-nguoi-dan-di-chuyen-qua-nut-giao-truong-chinh-ton-that-tung-100261216135352238.htm",
+          "tier": "B",
+          "published": "2026-12-16",
+          "evidence": [
+            "Tương tự, với các phương tiện đi trên đường Trường Chinh theo hướng Ngã Tư Vọng đi Ngã Tư Sở, hành vi rẽ trái vào đường Lê Trọng Tấn bị cấm."
+          ]
+        }
+      ]
+    }
+  ]
+}
