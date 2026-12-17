@@ -1,0 +1,70 @@
+{
+  "run_date": "2026-12-18",
+  "agent": "muse",
+  "articles_read": 108,
+  "records": [
+    {
+      "city": "Hà Nội",
+      "ward_or_district": "xã Thanh Trì",
+      "type": "ROAD_CLOSED",
+      "street": "Tứ Hiệp",
+      "from_cross": null,
+      "to_cross": null,
+      "allowed_direction": null,
+      "turn": null,
+      "vehicles": ["all"],
+      "start": "2026-01-16",
+      "end": "2026-12-31",
+      "daily_hours": null,
+      "notice_no": "80",
+      "backlog": true,
+      "note": "Backlog phat hien 18/12: ham chui Tu Hiep (Dong Tri) cam toan bo phuong tien, Thong bao so 80 ngay 16/1/2026 gia han phan luong den het 31/12/2026 (tienphong.vn hang B, dang 13/12/2026). start lay theo ngay thong bao gia han; dong cua thuc te da keo dai truoc do. Bai khong neu duong cat dau/cuoi cua ham (chi noi ham noi duong Tu Hiep voi cac thon Dong Tri, Yen My, Duyen Ha va qua cao toc Phap Van - Cau Gie) nen from_cross/to_cross de null, khong doan. Chi 1 nguon B nen toi da SOFT neu gan duoc ban do.",
+      "sources": [
+        {
+          "url": "https://tienphong.vn/ha-noi-ly-giai-rao-chan-ham-chui-dong-tri-suot-3-nam-post1902681.tpo",
+          "tier": "B",
+          "published": "2026-12-13",
+          "evidence": [
+            "Gần nhất, Thông báo số 80 ngày 16/1 gia hạn phân luồng đến hết ngày 31/12, cấm toàn bộ phương tiện qua hầm chui Tứ Hiệp và đường gom cao tốc đoạn Km 183+510 đến Km 184+775; xe máy, xe thô sơ được hướng dẫn lưu thông theo đường gom, đường ven khu dân cư qua các hầm chui lân cận.",
+            "Quá trình triển khai, nhà thầu phải kéo dài hầm chui Tứ Hiệp hiện trạng (nối đường Tứ Hiệp với các thôn Đồng Trì, Yên Mỹ, Duyên Hà), đồng thời xây dựng hệ thống mố, trụ cầu vượt trực thông và các nhánh nút giao qua cao tốc Pháp Vân - Cầu Giẽ."
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Hải Phòng",
+      "ward_or_district": null,
+      "type": "ROAD_CLOSED",
+      "street": "Bùi Viện",
+      "from_cross": "Lê Hồng Phong",
+      "to_cross": "Quốc lộ 10",
+      "allowed_direction": null,
+      "turn": null,
+      "vehicles": ["all"],
+      "start": "2026-12-17",
+      "end": "2027-01-17",
+      "daily_hours": null,
+      "notice_no": null,
+      "backlog": false,
+      "note": "Cam moi phuong tien qua nut giao Bui Vien - Le Hong Phong theo huong Dinh Vu di Quoc lo 10, 0h 17/12/2026 den het 17/1/2027, phuc vu thi cong ham chui. Nay co 2 nguon B (thanhnien.vn + vovgiaothong.vn) nhung Hai Phong chua co bbox trong match.py (chi TP.HCM + Ha Noi) va lenh cam la qua nut giao theo mot huong, khong phai dong ca doan Bui Vien Le Hong Phong -> Quoc lo 10 (lo trinh thay the van di Bui Vien - Nguyen Truong To - Quoc lo 10) nen mo hinh doan chua dung; lap de ghi REJECT va cho chu du an chot mo rong thanh pho + mo hinh nut giao. So thong bao khong ghi trong 2 bai whitelist nen notice_no null.",
+      "sources": [
+        {
+          "url": "https://thanhnien.vn/to-chuc-lai-luu-thong-tai-nut-giao-quan-trong-bac-nhat-ohai-phong-185261217123934682.htm",
+          "tier": "B",
+          "published": "2026-12-17",
+          "evidence": [
+            "Theo đó, từ 0 giờ ngày 17.12 đến hết ngày 17.1.2027, cấm tất cả phương tiện lưu thông qua nút giao giữa đường Bùi Viện và đường Lê Hồng Phong theo hướng từ khu vực Đình Vũ đi QL10 được hướng dẫn đi theo các tuyến thay thế."
+          ]
+        },
+        {
+          "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-ngay-16-12-ha-noi-phan-luong-nham-giam-un-tac-cua-ngo-dip-tet-d57666.html",
+          "tier": "B",
+          "published": "2026-12-16",
+          "evidence": [
+            "Từ 0h ngày 17/12/2026 đến hết ngày 17/1/2027, Sở Xây dựng Hải Phòng cấm mọi phương tiện qua nút giao Bùi Viện - Lê Hồng Phong theo hướng Đình Vũ đi Quốc lộ 10 phục vụ thi công hầm chui trị giá hơn 700 tỉ đồng."
+          ]
+        }
+      ]
+    }
+  ]
+}
