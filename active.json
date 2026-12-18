@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T05:10:22+07:00",
-  "osm_date": "2026-12-16",
+  "generated_at": "2026-12-19T05:10:51+07:00",
+  "osm_date": "2026-12-17",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
     {
@@ -6297,6 +6297,140 @@
         "tier": "B",
         "notice_no": null,
         "published": "2026-12-16"
+      }
+    },
+    {
+      "id": "hcm-oneway-nguyen-thong-vo-thi-sau-ly-chinh-thang",
+      "city": "TP.HCM",
+      "type": "ONEWAY",
+      "level": "HARD",
+      "vehicles": [
+        "all"
+      ],
+      "start": "2026-12-19",
+      "end": null,
+      "daily_hours": null,
+      "street": "Nguyễn Thông",
+      "from_cross": "Võ Thị Sáu",
+      "to_cross": "Lý Chính Thắng",
+      "geometry": [
+        [
+          10.7789053,
+          106.6830576
+        ],
+        [
+          10.7789334,
+          106.6830098
+        ],
+        [
+          10.7789461,
+          106.6829877
+        ],
+        [
+          10.7789872,
+          106.6829163
+        ],
+        [
+          10.7791171,
+          106.6826906
+        ],
+        [
+          10.7792469,
+          106.6824649
+        ],
+        [
+          10.7793768,
+          106.6822392
+        ],
+        [
+          10.7794251,
+          106.6821552
+        ]
+      ],
+      "banned": "backward",
+      "turn": null,
+      "osm_knows": true,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "source": {
+        "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+        "tier": "B",
+        "notice_no": null,
+        "published": "2026-12-14"
+      }
+    },
+    {
+      "id": "hcm-turn-ban-cach-mang-thang-tam-3-thang-2",
+      "city": "TP.HCM",
+      "type": "TURN_BAN",
+      "level": "HARD",
+      "vehicles": [
+        "car"
+      ],
+      "start": "2026-12-19",
+      "end": null,
+      "daily_hours": null,
+      "street": "Cách Mạng Tháng Tám",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          10.7776654,
+          106.6819269
+        ],
+        [
+          10.777783,
+          106.6816797
+        ],
+        [
+          10.7779006,
+          106.6814325
+        ],
+        [
+          10.7776981,
+          106.6812562
+        ],
+        [
+          10.7774957,
+          106.6810799
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            10.777665405534043,
+            106.68192685841784
+          ],
+          [
+            10.7779006,
+            106.6814325
+          ]
+        ],
+        "via": [
+          10.7779006,
+          106.6814325
+        ],
+        "to": [
+          [
+            10.7779006,
+            106.6814325
+          ],
+          [
+            10.777495664877497,
+            106.68107988714546
+          ]
+        ],
+        "kind": "no_left_turn"
+      },
+      "osm_knows": false,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "source": {
+        "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm",
+        "tier": "B",
+        "notice_no": null,
+        "published": "2026-12-14"
       }
     }
   ]
