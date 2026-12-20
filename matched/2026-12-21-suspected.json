@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-21",
+ "source": "suspected-finished.json (generated 2026-12-19T20:40:19+00:00)",
+ "checked": 145,
+ "confirmed_ways": 22,
+ "results": [
+  {
+   "way_id": 1566860114,
+   "record_id": "hanoi-new-road-open-vanh-dai-4-song-hanh-w1566860114",
+   "level": "HARD",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/duong-song-hanh-vanh-dai-4-o-ha-noi-thong-xe-di-lai-the-nao-100261009205228302.htm",
+     "tier": "B",
+     "published": "2026-10-09"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1571540831,
+   "record_id": "hanoi-new-road-open-vanh-dai-2-5-w1571540831",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://laodong.vn/ban-doc/so-tien-do-cac-doan-vanh-dai-25-o-ha-noi-1810894.ldo",
+     "tier": "B",
+     "published": "2026-12-04"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1180696090,
+   "record_id": "hcm-new-road-open-n4-2-w1180696090",
+   "level": "HARD",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://baoxaydung.vn/tphcm-tang-toc-hoan-thien-hai-nut-giao-lon-o-cua-ngo-phia-dong-192261212075625795.htm",
+     "tier": "B",
+     "published": "2026-12-12"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1182385575,
+   "record_id": "hcm-new-road-open-n3-1-w1182385575",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://baoxaydung.vn/tphcm-tang-toc-hoan-thien-hai-nut-giao-lon-o-cua-ngo-phia-dong-192261212075625795.htm",
+     "tier": "B",
+     "published": "2026-12-12"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1567515603,
+   "record_id": "hcm-new-road-open-duong-tinh-823d-w1567515603",
+   "level": "HARD",
+   "paved_since_before": true,
+   "sources": [
+    {
+     "url": "https://tienphong.vn/loi-the-hong-tam-cua-vinhomes-green-city-khi-tay-ninh-chot-vi-tri-trung-tam-hanh-chinh-chinh-tri-moi-post1824645.tpo",
+     "tier": "B",
+     "published": "2026-03-04"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180518,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180518",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180528,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180528",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180533,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180533",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180521,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180521",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180512,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180512",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180532,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180532",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180514,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180514",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180519,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180519",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180530,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180530",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180527,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180527",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1238180522,
+   "record_id": "hcm-new-road-open-san-bay-long-thanh-t1-w1238180522",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/chieu-nay-se-don-chuyen-bay-ky-thuat-xuong-san-bay-long-thanh-20251215070226062.htm",
+     "tier": "B",
+     "published": "2025-12-15"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1558999311,
+   "record_id": "hcm-new-road-open-vanh-dai-3-dong-nai-w1558999311",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://laodong.vn/xa-hoi/du-an-vanh-dai-3-tphcm-qua-dong-nai-hoan-thanh-toan-bo-trong-quy-i-nam-2027-1816599.ldo",
+     "tier": "B",
+     "published": "2026-12-14"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1558999312,
+   "record_id": "hcm-new-road-open-vanh-dai-3-dong-nai-w1558999312",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://laodong.vn/xa-hoi/du-an-vanh-dai-3-tphcm-qua-dong-nai-hoan-thanh-toan-bo-trong-quy-i-nam-2027-1816599.ldo",
+     "tier": "B",
+     "published": "2026-12-14"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1558999313,
+   "record_id": "hcm-new-road-open-vanh-dai-3-dong-nai-w1558999313",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://laodong.vn/xa-hoi/du-an-vanh-dai-3-tphcm-qua-dong-nai-hoan-thanh-toan-bo-trong-quy-i-nam-2027-1816599.ldo",
+     "tier": "B",
+     "published": "2026-12-14"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1558999315,
+   "record_id": "hcm-new-road-open-vanh-dai-3-dong-nai-w1558999315",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://laodong.vn/xa-hoi/du-an-vanh-dai-3-tphcm-qua-dong-nai-hoan-thanh-toan-bo-trong-quy-i-nam-2027-1816599.ldo",
+     "tier": "B",
+     "published": "2026-12-14"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1558999316,
+   "record_id": "hcm-new-road-open-vanh-dai-3-dong-nai-w1558999316",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://laodong.vn/xa-hoi/du-an-vanh-dai-3-tphcm-qua-dong-nai-hoan-thanh-toan-bo-trong-quy-i-nam-2027-1816599.ldo",
+     "tier": "B",
+     "published": "2026-12-14"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  },
+  {
+   "way_id": 1558999318,
+   "record_id": "hcm-new-road-open-vanh-dai-3-dong-nai-w1558999318",
+   "level": "SOFT",
+   "paved_since_before": false,
+   "sources": [
+    {
+     "url": "https://laodong.vn/xa-hoi/du-an-vanh-dai-3-tphcm-qua-dong-nai-hoan-thanh-toan-bo-trong-quy-i-nam-2027-1816599.ldo",
+     "tier": "B",
+     "published": "2026-12-14"
+    }
+   ],
+   "osm": "highway=construction trong pbf 2026-12-19 -> osm_knows=false"
+  }
+ ]
+}
