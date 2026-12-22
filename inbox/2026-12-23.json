@@ -1,0 +1,150 @@
+{
+  "run_date": "2026-12-23",
+  "agent": "muse",
+  "articles_read": 80,
+  "records": [
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "TB 1995/TB-SXD, diem quay dau giua tru DR32-DR33 dong hoan toan (ca hai huong). Mo hinh TURN_BAN hien tai can nut giao 2 duong; diem mo dai phan cach giua 2 tru DR khong co duong giao cat - du kien REJECT ambiguous nhu Co Linh TB 1738, can chu du an chot mo hinh via-diem.",
+      "notice_no": "1995/TB-SXD",
+      "sources": [
+        {
+          "url": "https://laodong.vn/ban-doc/ha-noi-dieu-chinh-3-diem-quay-dau-xe-tren-duong-nguyen-trai-tu-2212-1821263.ldo",
+          "tier": "B",
+          "published": "2026-12-22",
+          "evidence": [
+            "Từ ngày 22.12.2026, Hà Nội điều chỉnh phương án quay đầu xe tại 3 vị trí trên đường Nguyễn Trãi, đoạn từ nút giao đường Vành đai 2,5 đến Ngã Tư Sở, nhằm hạn chế xung đột giao thông, giảm ùn tắc và bảo đảm an toàn cho người tham gia giao thông.",
+            "Cụ thể, điểm quay đầu nằm giữa hai trụ đường sắt đô thị DR32-DR33 sẽ bị đóng hoàn toàn, các phương tiện không được phép quay đầu tại vị trí này."
+          ]
+        },
+        {
+          "url": "https://baoxaydung.vn/ha-noi-dieu-chinh-cac-diem-quay-dau-xe-tren-duong-nguyen-trai-de-giam-un-tac-192261222185734779.htm",
+          "tier": "B",
+          "published": "2026-12-22",
+          "evidence": [
+            "Phương án điều chỉnh tổ chức giao thông trên đường Nguyễn Trãi sẽ được triển khai từ ngày hôm nay (22/12).",
+            "Cụ thể, cơ quan chức năng sẽ đóng điểm quay đầu xe nằm giữa hai trụ đường sắt đô thị DR32-DR33."
+          ]
+        },
+        {
+          "url": "https://vtv.vn/ha-noi-dieu-chinh-giao-thong-duong-nguyen-trai-tai-xe-can-chu-y-cac-diem-quay-dau-10026122219182139.htm",
+          "tier": "B",
+          "published": "2026-12-22",
+          "evidence": [
+            "Ngày 22/12, để bảo đảm an toàn, giảm ùn tắc giao thông, Sở Xây dựng Hà Nội thực hiện điều chỉnh tổ chức giao thông trên đường Nguyễn Trãi (đoạn từ đường 2,5 đến Ngã Tư Sở). Cụ thể, đóng điểm quay đầu giữa 2 trụ đường sắt đô thị DR32-DR33."
+          ]
+        }
+      ],
+      "start": "2026-12-22",
+      "street": "Nguyễn Trãi",
+      "to_cross": null,
+      "turn": "từ Nguyễn Trãi quay đầu sang Nguyễn Trãi bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "TB 1995/TB-SXD, diem quay dau giua tru DR31-DR32 cam quay dau theo huong di Ha Dong. Mo hinh via-diem chua co - du kien REJECT ambiguous.",
+      "notice_no": "1995/TB-SXD",
+      "sources": [
+        {
+          "url": "https://laodong.vn/ban-doc/ha-noi-dieu-chinh-3-diem-quay-dau-xe-tren-duong-nguyen-trai-tu-2212-1821263.ldo",
+          "tier": "B",
+          "published": "2026-12-22",
+          "evidence": [
+            "Từ ngày 22.12.2026, Hà Nội điều chỉnh phương án quay đầu xe tại 3 vị trí trên đường Nguyễn Trãi, đoạn từ nút giao đường Vành đai 2,5 đến Ngã Tư Sở, nhằm hạn chế xung đột giao thông, giảm ùn tắc và bảo đảm an toàn cho người tham gia giao thông.",
+            "Tại điểm quay đầu giữa hai trụ DR31-DR32, phương tiện bị cấm quay đầu theo hướng đi Hà Đông, nhưng vẫn được phép quay đầu theo hướng Ngã Tư Sở."
+          ]
+        },
+        {
+          "url": "https://baoxaydung.vn/ha-noi-dieu-chinh-cac-diem-quay-dau-xe-tren-duong-nguyen-trai-de-giam-un-tac-192261222185734779.htm",
+          "tier": "B",
+          "published": "2026-12-22",
+          "evidence": [
+            "Phương án điều chỉnh tổ chức giao thông trên đường Nguyễn Trãi sẽ được triển khai từ ngày hôm nay (22/12).",
+            "Tại điểm quay đầu giữa hai trụ đường sắt đô thị DR31-DR32, các phương tiện bị cấm quay đầu theo hướng đi Hà Đông, đồng thời được phép quay đầu theo hướng về Ngã Tư Sở."
+          ]
+        },
+        {
+          "url": "https://vtv.vn/ha-noi-dieu-chinh-giao-thong-duong-nguyen-trai-tai-xe-can-chu-y-cac-diem-quay-dau-10026122219182139.htm",
+          "tier": "B",
+          "published": "2026-12-22",
+          "evidence": [
+            "Ngày 22/12, để bảo đảm an toàn, giảm ùn tắc giao thông, Sở Xây dựng Hà Nội thực hiện điều chỉnh tổ chức giao thông trên đường Nguyễn Trãi (đoạn từ đường 2,5 đến Ngã Tư Sở).",
+            "Tại điểm quay đầu giữa 2 trụ đường sắt đô thị DR31-DR32 cấm các phương tiện quay đầu để đi về hướng Hà Đông, đồng thời cho phép các phương tiện quay đầu để đi về hướng ngã tư Sở."
+          ]
+        }
+      ],
+      "start": "2026-12-22",
+      "street": "Nguyễn Trãi",
+      "to_cross": null,
+      "turn": "từ Nguyễn Trãi quay đầu sang Nguyễn Trãi bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "TB 1995/TB-SXD, diem quay dau giua tru DR26-DR27 o to cam quay dau theo huong Nga Tu So. Mo hinh via-diem chua co - du kien REJECT ambiguous.",
+      "notice_no": "1995/TB-SXD",
+      "sources": [
+        {
+          "url": "https://laodong.vn/ban-doc/ha-noi-dieu-chinh-3-diem-quay-dau-xe-tren-duong-nguyen-trai-tu-2212-1821263.ldo",
+          "tier": "B",
+          "published": "2026-12-22",
+          "evidence": [
+            "Từ ngày 22.12.2026, Hà Nội điều chỉnh phương án quay đầu xe tại 3 vị trí trên đường Nguyễn Trãi, đoạn từ nút giao đường Vành đai 2,5 đến Ngã Tư Sở, nhằm hạn chế xung đột giao thông, giảm ùn tắc và bảo đảm an toàn cho người tham gia giao thông.",
+            "Ngược lại, tại điểm quay đầu giữa hai trụ DR26-DR27, các phương tiện được phép quay đầu theo hướng Hà Đông. Riêng ôtô bị cấm quay đầu theo hướng Ngã Tư Sở."
+          ]
+        },
+        {
+          "url": "https://baoxaydung.vn/ha-noi-dieu-chinh-cac-diem-quay-dau-xe-tren-duong-nguyen-trai-de-giam-un-tac-192261222185734779.htm",
+          "tier": "B",
+          "published": "2026-12-22",
+          "evidence": [
+            "Phương án điều chỉnh tổ chức giao thông trên đường Nguyễn Trãi sẽ được triển khai từ ngày hôm nay (22/12).",
+            "Trong khi đó, tại điểm quay đầu giữa hai trụ đường sắt đô thị DR26-DR27, các phương tiện được phép quay đầu theo hướng đi Hà Đông. Riêng ô tô bị cấm quay đầu theo hướng về Ngã Tư Sở."
+          ]
+        },
+        {
+          "url": "https://vtv.vn/ha-noi-dieu-chinh-giao-thong-duong-nguyen-trai-tai-xe-can-chu-y-cac-diem-quay-dau-10026122219182139.htm",
+          "tier": "B",
+          "published": "2026-12-22",
+          "evidence": [
+            "Ngày 22/12, để bảo đảm an toàn, giảm ùn tắc giao thông, Sở Xây dựng Hà Nội thực hiện điều chỉnh tổ chức giao thông trên đường Nguyễn Trãi (đoạn từ đường 2,5 đến Ngã Tư Sở).",
+            "Tại điểm quay đầu giữa 2 trụ đường sắt đô thị DR26-DR27 cho phép các phương tiện quay đầu để đi về hướng Hà Đông và cấm xe ô tô quay đầu để đi về hướng ngã tư Sở."
+          ]
+        }
+      ],
+      "start": "2026-12-22",
+      "street": "Nguyễn Trãi",
+      "to_cross": null,
+      "turn": "từ Nguyễn Trãi quay đầu sang Nguyễn Trãi bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": null
+    }
+  ]
+}
