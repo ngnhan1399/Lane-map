@@ -1,0 +1,76 @@
+{
+  "run_date": "2026-12-24",
+  "today": "2026-12-24",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Hà Nội",
+        "daily_hours": "05:00-22:00",
+        "end": "2027-01-25",
+        "from_cross": "Cầu vượt Cổ Linh",
+        "note": "TB 2016/TB-SXD: thi diem han che xe container/xe tai >=13 tan + xe khach >16 cho tren Co Linh doan nut giao cau vuot Co Linh -> nut giao cao toc Ha Noi - Hai Phong, chi duoc hoat dong 22h hom truoc den truoc 5h hom sau (daily_hours ghi khung CAM 05:00-22:00), 24/12/2026-25/1/2027. Rao chan 1.250m ngõ 216-541 tu 25/12 chi thu hep mat duong con ~9m moi ben, khong lap ROAD_CLOSED. Ten to_cross theo bai bao 'cao toc Ha Noi - Hai Phong' (gach thuong); OSM doan giao Co Linh ghi 'Duong cao toc Ha Noi – Hai Phong' (gach en) - cung ho alias nhu Truong Dinh TB 1714.",
+        "notice_no": "2016/TB-SXD",
+        "sources": [
+          {
+            "url": "https://tienphong.vn/ha-noi-rao-chan-125-km-duong-co-linh-han-che-xe-tai-lon-va-xe-khach-ban-ngay-post1905637.tpo",
+            "tier": "B",
+            "published": "2026-12-23",
+            "evidence": [
+              "Đáng chú ý, Hà Nội thí điểm hạn chế xe container, xe tải có khối lượng toàn bộ theo thiết kế từ 13 tấn trở lên và xe khách trên 16 chỗ trên đoạn từ nút giao cầu vượt Cổ Linh đến nút giao cao tốc Hà Nội - Hải Phòng.",
+              "Các phương tiện này chỉ được phép lưu thông trong khung giờ từ 22h hôm trước đến trước 5h sáng hôm sau.",
+              "Thời gian thí điểm bắt đầu từ ngày 24/12/2026 đến hết ngày 25/1/2027."
+            ]
+          },
+          {
+            "url": "http://nhandan.vn/ha-noi-tu-ngay-2512-rao-chan-1250m-duong-co-linh-phuc-vu-thi-cong-duong-tren-cao-post1012556.html",
+            "tier": "B",
+            "published": "2026-12-23",
+            "evidence": [
+              "Theo phương án được Sở Xây dựng Hà Nội chấp thuận tại Thông báo số 2016/TB-SXD, phạm vi rào chắn dài khoảng 1.250m, bao gồm dải phân cách giữa và một phần mặt đường bên trái, bên phải đường Cổ Linh.",
+              "Đáng chú ý, Hà Nội thí điểm hạn chế xe container, xe tải có khối lượng toàn bộ theo thiết kế từ 13 tấn trở lên và xe khách trên 16 chỗ trên đường Cổ Linh, đoạn từ nút giao cầu vượt Cổ Linh đến nút giao đường cao tốc Hà Nội-Hải Phòng.",
+              "Các phương tiện này chỉ được phép hoạt động từ 22 giờ ngày hôm trước đến trước 5 giờ ngày hôm sau.",
+              "Thời gian thí điểm đến hết ngày 25/1/2027."
+            ]
+          }
+        ],
+        "start": "2026-12-24",
+        "street": "Cổ Linh",
+        "to_cross": "cao tốc Hà Nội - Hải Phòng",
+        "turn": null,
+        "type": "VEHICLE_BAN",
+        "vehicles": [
+          "truck",
+          "coach"
+        ],
+        "ward_or_district": "phường Long Biên"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://tienphong.vn/ha-noi-rao-chan-125-km-duong-co-linh-han-che-xe-tai-lon-va-xe-khach-ban-ngay-post1905637.tpo",
+            "tier": "B"
+          },
+          {
+            "url": "http://nhandan.vn/ha-noi-tu-ngay-2512-rao-chan-1250m-duong-co-linh-phuc-vu-thi-cong-duong-tren-cao-post1012556.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "ambiguous",
+      "level": "REJECT",
+      "level_reason": "ambiguous"
+    }
+  ]
+}
