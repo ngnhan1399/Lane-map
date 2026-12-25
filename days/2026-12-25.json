@@ -6438,6 +6438,90 @@
         "notice_no": null,
         "published": "2026-12-14"
       }
+    },
+    {
+      "id": "hanoi-oneway-nguyen-huy-tu-tran-khanh-du-tran-thanh-tong",
+      "city": "Hà Nội",
+      "type": "ONEWAY",
+      "level": "HARD",
+      "vehicles": [
+        "car"
+      ],
+      "start": "2026-12-05",
+      "end": "2027-06-30",
+      "daily_hours": null,
+      "street": "Nguyễn Huy Tự",
+      "from_cross": "Trần Khánh Dư",
+      "to_cross": "Trần Thánh Tông",
+      "geometry": [
+        [
+          21.0140733,
+          105.8627915
+        ],
+        [
+          21.0140648,
+          105.8627216
+        ],
+        [
+          21.0140147,
+          105.8624562
+        ],
+        [
+          21.0139646,
+          105.8621907
+        ],
+        [
+          21.0139145,
+          105.8619253
+        ],
+        [
+          21.0138643,
+          105.8616598
+        ],
+        [
+          21.0138142,
+          105.8613944
+        ],
+        [
+          21.0137641,
+          105.8611289
+        ],
+        [
+          21.013714,
+          105.8608635
+        ],
+        [
+          21.0136822,
+          105.8606721
+        ],
+        [
+          21.0136505,
+          105.8604807
+        ],
+        [
+          21.0136187,
+          105.8602893
+        ],
+        [
+          21.0135956,
+          105.8601202
+        ],
+        [
+          21.0135821,
+          105.8599559
+        ]
+      ],
+      "banned": "backward",
+      "turn": null,
+      "osm_knows": false,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "source": {
+        "url": "https://nhandan.vn/ha-noi-dieu-chinh-to-chuc-giao-thong-nhieu-tuyen-duong-phuc-vu-thi-cong-cau-tran-hung-dao-post1006788.html",
+        "tier": "B",
+        "notice_no": "1791/TB-SXD",
+        "published": "2026-12-01"
+      }
     }
   ]
 }
