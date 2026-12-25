@@ -1,0 +1,37 @@
+[
+  {
+    "id": "hanoi-new-road-open-vanh-dai-4-song-hanh-w1457057529",
+    "reason": "wrong_position_south_of_dai_lo_thang_long_access_no_owner_order",
+    "retired_date": "2026-12-25"
+  },
+  {
+    "id": "hanoi-new-road-open-vanh-dai-2-w1178123701",
+    "reason": "highway_proposed_not_proven_open_owner_order",
+    "retired_date": "2026-12-25"
+  },
+  {
+    "id": "hanoi-new-road-open-vanh-dai-2-w1176087578",
+    "reason": "highway_proposed_not_proven_open_owner_order",
+    "retired_date": "2026-12-25"
+  },
+  {
+    "id": "hanoi-new-road-open-vanh-dai-2-5-w1110572071",
+    "reason": "no_confirmation_open_24kv_owner_order",
+    "retired_date": "2026-12-25"
+  },
+  {
+    "id": "hanoi-new-road-open-vanh-dai-2-5-w1110572072",
+    "reason": "no_confirmation_open_24kv_owner_order",
+    "retired_date": "2026-12-25"
+  },
+  {
+    "id": "hanoi-new-road-open-vanh-dai-2-5-w1571540826",
+    "reason": "no_confirmation_open_still_under_construction",
+    "retired_date": "2026-12-25"
+  },
+  {
+    "id": "hanoi-new-road-open-vanh-dai-2-5-w1571540827",
+    "reason": "no_confirmation_open_still_under_construction",
+    "retired_date": "2026-12-25"
+  }
+]
