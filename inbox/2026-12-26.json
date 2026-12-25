@@ -1,0 +1,185 @@
+{
+  "agent": "muse",
+  "articles_read": 69,
+  "records": [
+    {
+      "allowed_direction": "từ Trần Hưng Đạo đến Lý Thường Kiệt",
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": null,
+      "end": "2027-05-31",
+      "from_cross": "Lý Thường Kiệt",
+      "note": "TB 2035/TB-SXD 25/12/2026: Quan Su chuyen hai chieu -> mot chieu moi phuong tien Tran Hung Dao -> Ly Thuong Kiet, 25/12/2026-31/5/2027. Ban ghi cu TB 1686 cung chieu nhung chi car; cap nhat vehicles=all, sources TB 2035, last_seen. Khong tao id moi.",
+      "notice_no": "2035/TB-SXD",
+      "sources": [
+        {
+          "evidence": [
+            "Theo phương án điều chỉnh, trong thời gian rào chắn, thi công dự án, đường Quán Sứ, đoạn từ đường Lý Thường Kiệt đến đường Trần Hưng Đạo, sẽ được tổ chức giao thông một chiều cho các phương tiện lưu thông theo hướng từ đường Trần Hưng Đạo đi đường Lý Thường Kiệt.",
+            "Thời gian thực hiện phương án bắt đầu từ ngày 25/12/2026 đến ngày 31/5/2027.",
+            "Sở Xây dựng Hà Nội vừa ban hành Thông báo số 2035/TB-SXD ngày 25/12/2026 về việc điều chỉnh phương án tổ chức giao thông trên đường Quán Sứ, đoạn từ đường Lý Thường Kiệt đến đường Trần Hưng Đạo, nhằm phục vụ công tác rào chắn, thi công nhà ga S12, đường chuyển làn và Gara thuộc dự án tuyến đường sắt đô thị thí điểm thành phố Hà Nội, đoạn Nhổn-Ga Hà Nội."
+          ],
+          "published": "2026-12-25",
+          "tier": "B",
+          "url": "https://nhandan.vn/ha-noi-dieu-chinh-to-chuc-giao-thong-duong-quan-su-tu-ngay-2512-post1013164.html"
+        },
+        {
+          "evidence": [
+            "Theo đó, phố Quán Sứ, đoạn từ đường Lý Thường Kiệt và đường Trần Hưng Đạo, được điều chỉnh từ lưu thông hai chiều sang lưu thông một chiều theo hướng từ Trần Hưng Đạo đi Lý Thường Kiệt.",
+            "Các phương tiện không được lưu thông theo chiều ngược lại trên đoạn đường này.",
+            "Thời gian áp dụng phương án điều chỉnh từ ngày 25/12/2026 đến ngày 31/5/2027."
+          ],
+          "published": "2026-12-25",
+          "tier": "B",
+          "url": "https://vovgiaothong.vn/newsaudio/tu-hom-nay-to-chuc-giao-thong-mot-chieu-tren-pho-quan-su-d58086.html"
+        }
+      ],
+      "start": "2026-12-25",
+      "street": "Quán Sứ",
+      "to_cross": "Trần Hưng Đạo",
+      "turn": null,
+      "type": "ONEWAY",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "Cửa Nam"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "Hà Nội",
+      "daily_hours": null,
+      "end": "2027-12-25",
+      "from_cross": null,
+      "note": "TB 2040/TB-SXD: rao chan QL1A Km193+535 (Hong Van) den Km194+590 (Thuong Phuc) 26/12/2026-25/12/2027, xe di duong tranh. Doan ghi theo Km, khong ten duong cat o hai dau; mo hinh Km chua co (pending). Ten duong theo bai Tuoi Tre (quoc lo 1) de loi cung bai; Nhan Dan ghi Quoc lo 1A nhung khong ngay hieu luc.",
+      "notice_no": "2040/TB-SXD",
+      "sources": [
+        {
+          "evidence": [
+            "Từ ngày 26/12/2026 đến 25/12/2027, Sở Xây dựng Hà Nội tổ chức rào chắn hơn 1 km quốc lộ 1A đoạn qua hai xã Hồng Vân và Thượng Phúc để thi công nút giao Olympic; các phương tiện sẽ lưu thông qua đường tránh hai chiều với tốc độ tối đa 40 km/h.",
+            "Phạm vi rào chắn kéo dài từ Km193+535 (xã Hồng Vân) đến Km194+590 (xã Thượng Phúc)."
+          ],
+          "published": "2026-12-25",
+          "tier": "B",
+          "url": "https://tienphong.vn/ha-noi-rao-chan-hon-1-km-quoc-lo-1a-trong-mot-nam-de-thi-cong-nut-giao-olympic-post1906356.tpo"
+        },
+        {
+          "evidence": [
+            "Theo Thông báo số 2040/TB-SXD ngày 25/12 của Sở Xây dựng Hà Nội, đoạn Quốc lộ 1A rào chắn dài 1.055 m, từ Km193+535 (xã Hồng Vân) đến Km194+590 (xã Thượng Phúc).",
+            "Hướng Hà Nội đi Cầu Giẽ, các phương tiện từ Quốc lộ 1A vào đường tránh tại Km193+535, trở lại Quốc lộ 1A tại Km194+590."
+          ],
+          "published": "2026-12-25",
+          "tier": "B",
+          "url": "https://vovgiaothong.vn/newsaudio/ha-noi-rao-chan-hon-1-km-quoc-lo-1a-de-thicong-nut-giao-olympic-d58106.html"
+        }
+      ],
+      "start": "2026-12-26",
+      "street": "Quốc lộ 1A",
+      "to_cross": null,
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "Hồng Vân - Thượng Phúc"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Bắc Ninh",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "Quet sau Bac Ninh: dong DT.280 Km12+020-Km13+500 hoan toan phuc vu san bay Gia Binh. Chi thay vietnamplus.vn ngoai whitelist, khong ngay hieu luc ro trong bai, doan theo Km. Ghi pending bao dia phuong/nguon.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Đoạn từ Km12+020 đến Km13+500 sẽ đóng hoàn toàn.",
+            "Theo phương án được phê duyệt, phạm vi đóng đường trên tuyến ĐT.280 kéo dài từ Km11+850 đến Km13+500 và từ Km13+500 đến Km14+620."
+          ],
+          "published": "2026-12-06",
+          "tier": null,
+          "url": "https://www.vietnamplus.vn/phan-luong-tuyen-duong-tinh-280-phuc-vu-du-an-cang-hang-khong-quoc-te-gia-binh-post1117276.vnp"
+        }
+      ],
+      "start": null,
+      "street": "Đường tỉnh 280",
+      "to_cross": null,
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "Gia Bình - Lương Tài"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": false,
+      "city": "Tây Ninh",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "Quet sau Tay Ninh: 24/12 khoi cong mo rong cau Huu Nghi Tan Nam-Meun Chey + thong xe khai thac lien van qua cua khau. Cau hien huu, khong phai duong moi; khong doan from/to trong OSM VN. Khong lap NEW_ROAD_OPEN.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Dịp này, cặp cửa khẩu quốc tế Tân Nam - Meun Chey cũng chính thức thông xe, khai thác liên vận.",
+            "Cửa khẩu quốc tế Tân Nam thuộc địa bàn ấp Tân Nam, xã Tân Biên, tỉnh Tây Ninh, đối diện cửa khẩu quốc tế Meun Chey thuộc ấp Tboung Vat, xã Krabau, huyện Kamchay Mear, tỉnh Prey Veng của Campuchia."
+          ],
+          "published": "2026-12-24",
+          "tier": "B",
+          "url": "https://tuoitre.vn/mo-rong-cau-thong-xe-qua-cap-cua-khau-quoc-te-tan-nam-meun-chey-100261224145251626.htm"
+        },
+        {
+          "evidence": [
+            "Ngày 24/12, tại Cửa khẩu quốc tế Tân Nam (xã Tân Biên, tỉnh Tây Ninh), UBND tỉnh Tây Ninh phối hợp với các bộ, ngành và cơ quan chức năng Việt Nam, Campuchia tổ chức lễ khởi công dự án nâng cấp, mở rộng cầu Hữu nghị Tân Nam - Meun Chey, kết hợp thông xe, khai thác liên vận qua cặp cửa khẩu quốc tế Tân Nam - Meun Chey."
+          ],
+          "published": "2026-12-24",
+          "tier": "B",
+          "url": "https://tienphong.vn/tay-ninh-mo-rong-cau-8-lan-xe-noi-voi-campuchia-post1906019.tpo"
+        }
+      ],
+      "start": "2026-12-24",
+      "street": "Cầu Hữu Nghị",
+      "to_cross": null,
+      "turn": null,
+      "type": "NEW_ROAD_OPEN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "Tân Biên"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Đồng Tháp",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "Quet sau Dong Thap: khanh thanh cau thien nguyen Thuy loi 1 19/12, 24m tai trong 2,5 tan, 1 nguon B, khong ten duong hai dau cau. Khong lap.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Ngày 19/12, UBND xã Tân Dương, tỉnh Đồng Tháp tổ chức lễ khánh thành, đưa vào sử dụng cầu thiện nguyện Thủy lợi 1 bắc qua kênh Thủy lợi, thuộc ấp An Thạnh.",
+            "Cầu Thủy lợi 1 dài 24m, rộng gần 4m, tải trọng 2,5 tấn, do Đội xây dựng cầu từ thiện Sa Đéc thi công."
+          ],
+          "published": "2026-12-19",
+          "tier": "B",
+          "url": "https://baoxaydung.vn/dong-thap-khanh-thanh-cau-thien-nguyen-thuy-loi-1-192261219115809578.htm"
+        }
+      ],
+      "start": "2026-12-19",
+      "street": "Cầu Thủy lợi 1",
+      "to_cross": null,
+      "turn": null,
+      "type": "NEW_ROAD_OPEN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "Tân Dương"
+    }
+  ],
+  "run_date": "2026-12-26"
+}

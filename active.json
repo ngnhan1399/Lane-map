@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T15:44:06+07:00",
-  "osm_date": "2026-12-23",
+  "generated_at": "2026-12-26T05:09:54+07:00",
+  "osm_date": "2026-12-24",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
     {
@@ -710,7 +710,7 @@
       "turn": null,
       "osm_knows": true,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-26",
       "source": {
         "url": "https://nhandan.vn/tu-ngay-1911-dieu-chinh-to-chuc-giao-thong-tren-duong-tran-hung-dao-va-quan-su-post1003610.html",
         "tier": "B",
@@ -738,9 +738,9 @@
       "type": "ONEWAY",
       "level": "HARD",
       "vehicles": [
-        "car"
+        "all"
       ],
-      "start": "2026-11-19",
+      "start": "2026-12-25",
       "end": "2027-05-31",
       "daily_hours": null,
       "street": "Quán Sứ",
@@ -796,25 +796,25 @@
       "turn": null,
       "osm_knows": true,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-26",
       "source": {
-        "url": "https://nhandan.vn/tu-ngay-1911-dieu-chinh-to-chuc-giao-thong-tren-duong-tran-hung-dao-va-quan-su-post1003610.html",
+        "url": "https://nhandan.vn/ha-noi-dieu-chinh-to-chuc-giao-thong-duong-quan-su-tu-ngay-2512-post1013164.html",
         "tier": "B",
-        "notice_no": "1686/TB-SXD",
-        "published": "2026-11-18"
+        "notice_no": "2035/TB-SXD",
+        "published": "2026-12-25"
       },
       "sources": [
         {
-          "url": "https://nhandan.vn/tu-ngay-1911-dieu-chinh-to-chuc-giao-thong-tren-duong-tran-hung-dao-va-quan-su-post1003610.html",
+          "url": "https://nhandan.vn/ha-noi-dieu-chinh-to-chuc-giao-thong-duong-quan-su-tu-ngay-2512-post1013164.html",
           "tier": "B",
-          "notice_no": "1686/TB-SXD",
-          "published": "2026-11-18"
+          "notice_no": "2035/TB-SXD",
+          "published": "2026-12-25"
         },
         {
-          "url": "https://vtv.vn/the-thao/thi-cong-ga-s12-giao-thong-duong-tran-hung-dao-quan-su-thay-doi-the-nao-100261118204133331.htm",
+          "url": "https://vovgiaothong.vn/newsaudio/tu-hom-nay-to-chuc-giao-thong-mot-chieu-tren-pho-quan-su-d58086.html",
           "tier": "B",
-          "notice_no": "1686/TB-SXD",
-          "published": "2026-11-19"
+          "notice_no": "2035/TB-SXD",
+          "published": "2026-12-25"
         }
       ]
     },
@@ -1142,7 +1142,7 @@
       "turn": null,
       "osm_knows": true,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-26",
       "source": {
         "url": "https://www.sggp.org.vn/tphcm-dieu-chinh-giao-thong-mot-so-tuyen-duong-de-han-che-un-tac-post874946.html",
         "tier": "B",
@@ -1239,7 +1239,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-26",
       "source": {
         "url": "https://www.sggp.org.vn/tphcm-dieu-chinh-giao-thong-mot-so-tuyen-duong-de-han-che-un-tac-post874946.html",
         "tier": "B",
