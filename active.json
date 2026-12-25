@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T14:10:26+07:00",
+  "generated_at": "2026-12-25T14:43:43+07:00",
   "osm_date": "2026-12-23",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
@@ -464,54 +464,54 @@
       "to_cross": null,
       "geometry": [
         [
-          10.7932566,
-          106.6529856
+          10.793299,
+          106.652907
         ],
         [
-          10.79317,
-          106.6531461
+          10.7932124,
+          106.6530675
         ],
         [
-          10.7930834,
-          106.6533066
+          10.7931258,
+          106.653228
         ],
         [
-          10.7929969,
-          106.6534671
+          10.7930392,
+          106.6533885
         ],
         [
-          10.7928669,
-          106.6537078
+          10.7929093,
+          106.6536292
         ],
         [
-          10.792737,
-          106.6539485
+          10.7927794,
+          106.6538699
         ]
       ],
       "banned": null,
       "turn": {
         "from": [
           [
-            10.793256637965012,
-            106.65298564423264
+            10.793298994693048,
+            106.65290704812804
           ],
           [
-            10.792996850000002,
-            106.6534671
+            10.7930392,
+            106.6533885
           ]
         ],
         "via": [
-          10.792996850000002,
-          106.6534671
+          10.7930392,
+          106.6533885
         ],
         "to": [
           [
-            10.792996850000002,
-            106.6534671
+            10.7930392,
+            106.6533885
           ],
           [
-            10.792737038814895,
-            106.65394854201777
+            10.79277939216311,
+            106.65386994403924
           ]
         ],
         "kind": "no_straight_on"
@@ -562,54 +562,54 @@
       "to_cross": null,
       "geometry": [
         [
-          10.792737,
-          106.6539485
+          10.7926946,
+          106.6540271
         ],
         [
-          10.7928669,
-          106.6537078
+          10.7928246,
+          106.6537864
         ],
         [
-          10.7929969,
-          106.6534671
+          10.7929545,
+          106.6535457
         ],
         [
-          10.7930834,
-          106.6533066
+          10.7930411,
+          106.6533852
         ],
         [
-          10.79317,
-          106.6531461
+          10.7931276,
+          106.6532247
         ],
         [
-          10.7932566,
-          106.6529856
+          10.7932142,
+          106.6530642
         ]
       ],
       "banned": null,
       "turn": {
         "from": [
           [
-            10.792737018238373,
-            106.65394853051912
+            10.792694627640978,
+            106.65402710777593
           ],
           [
-            10.792996850000002,
-            106.6534671
+            10.7929545,
+            106.6535457
           ]
         ],
         "via": [
-          10.792996850000002,
-          106.6534671
+          10.7929545,
+          106.6535457
         ],
         "to": [
           [
-            10.792996850000002,
-            106.6534671
+            10.7929545,
+            106.6535457
           ],
           [
-            10.793256610837457,
-            106.652985629121
+            10.793214206301657,
+            106.6530641988429
           ]
         ],
         "kind": "no_straight_on"
@@ -2943,6 +2943,18 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-11-19"
+        },
+        {
+          "url": "https://vov.vn/chinh-tri/doan-dai-bieu-quoc-hoi-thanh-pho-ha-noi-giam-sat-du-an-duong-vanh-dai-4-post1351980.vov",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-11-21"
+        },
+        {
+          "url": "https://tienphong.vn/ha-tang-lien-vung-mo-rong-khong-gian-kinh-te-phia-nam-ha-noi-post1897722.tpo",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-11-27"
         }
       ]
     },
@@ -3167,6 +3179,12 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-11-13"
+        },
+        {
+          "url": "https://dantri.com.vn/bat-dong-san/ba-tuyen-vanh-dai-ha-noi-tang-toc-thi-cong-truoc-them-apec-2027-20261128113807138.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-11-28"
         }
       ]
     },
@@ -3223,6 +3241,12 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-11-26"
+        },
+        {
+          "url": "https://hanoimoi.vn/ha-noi-khoi-thong-diem-nghen-khai-mo-nguon-luc-phat-trien-1763462.html",
+          "tier": "B",
+          "notice_no": null,
+          "published": null
         }
       ]
     },
@@ -3279,6 +3303,12 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-11-26"
+        },
+        {
+          "url": "https://hanoimoi.vn/ha-noi-khoi-thong-diem-nghen-khai-mo-nguon-luc-phat-trien-1763462.html",
+          "tier": "B",
+          "notice_no": null,
+          "published": null
         }
       ]
     },
@@ -4356,50 +4386,50 @@
       "to_cross": null,
       "geometry": [
         [
-          10.7776654,
-          106.6819269
+          10.7781981,
+          106.6815775
         ],
         [
-          10.777783,
-          106.6816797
+          10.7780187,
+          106.6813967
         ],
         [
-          10.7779006,
-          106.6814325
+          10.7778393,
+          106.6812158
         ],
         [
-          10.7776981,
-          106.6812562
+          10.7775945,
+          106.681106
         ],
         [
-          10.7774957,
-          106.6810799
+          10.7773496,
+          106.6809961
         ]
       ],
       "banned": null,
       "turn": {
         "from": [
           [
-            10.777665405534043,
-            106.68192685841784
+            10.778198075161583,
+            106.68157752212261
           ],
           [
-            10.7779006,
-            106.6814325
+            10.7778393,
+            106.6812158
           ]
         ],
         "via": [
-          10.7779006,
-          106.6814325
+          10.7778393,
+          106.6812158
         ],
         "to": [
           [
-            10.7779006,
-            106.6814325
+            10.7778393,
+            106.6812158
           ],
           [
-            10.777495664877497,
-            106.68107988714546
+            10.77734963785231,
+            106.68099613649602
           ]
         ],
         "kind": "no_left_turn"
@@ -4509,6 +4539,18 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-10-09"
+        },
+        {
+          "url": "https://logistics.gov.vn/ha-noi-tang-toc-ket-noi-mo-rong-khong-gian-logistics-lien-vung/",
+          "tier": "A",
+          "notice_no": null,
+          "published": "2026-11-25"
+        },
+        {
+          "url": "https://vtv.vn/ha-noi-phan-luong-phuc-vu-thong-xe-doan-tuyen-tu-de-huu-hong-den-dai-lo-thang-long-100261010143706342.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
         }
       ]
     },
@@ -4565,6 +4607,12 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-12-04"
+        },
+        {
+          "url": "https://baoxaydung.vn/ha-noi-ngay-dau-thong-xe-ky-thuat-4-doan-vanh-dai-25-192261010190227274.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
         }
       ]
     },
@@ -4649,6 +4697,12 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-12-12"
+        },
+        {
+          "url": "https://thanhnien.vn/cau-n4-mo-huong-moi-giao-thong-tai-nut-giao-an-phu-thay-doi-ra-sao-185260824165538043.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-08-25"
         }
       ]
     },
@@ -4717,286 +4771,6 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-12-12"
-        }
-      ]
-    },
-    {
-      "id": "hcm-new-road-open-duong-tinh-823d-w1567515603",
-      "city": "TP.HCM",
-      "type": "NEW_ROAD_OPEN",
-      "level": "HARD",
-      "vehicles": [
-        "all"
-      ],
-      "start": "2025-04-19",
-      "end": null,
-      "daily_hours": null,
-      "street": "Đường tỉnh 823D",
-      "from_cross": "Quốc lộ N2",
-      "to_cross": "Đức Hòa",
-      "geometry": [
-        [
-          10.877923,
-          106.399897
-        ],
-        [
-          10.877905,
-          106.40002
-        ],
-        [
-          10.877839875,
-          106.400285875
-        ],
-        [
-          10.87777475,
-          106.40055175
-        ],
-        [
-          10.877709625,
-          106.400817625
-        ],
-        [
-          10.877644499999999,
-          106.4010835
-        ],
-        [
-          10.877579375,
-          106.401349375
-        ],
-        [
-          10.877514249999999,
-          106.40161524999999
-        ],
-        [
-          10.877449125,
-          106.401881125
-        ],
-        [
-          10.877384,
-          106.402147
-        ],
-        [
-          10.877320666666666,
-          106.402366
-        ],
-        [
-          10.877257333333333,
-          106.402585
-        ],
-        [
-          10.877194,
-          106.402804
-        ],
-        [
-          10.877111,
-          106.40301566666668
-        ],
-        [
-          10.877028,
-          106.40322733333333
-        ],
-        [
-          10.876945,
-          106.403439
-        ],
-        [
-          10.876844333333333,
-          106.40364066666667
-        ],
-        [
-          10.876743666666666,
-          106.40384233333333
-        ],
-        [
-          10.876643,
-          106.404044
-        ],
-        [
-          10.876524666666667,
-          106.404236
-        ],
-        [
-          10.876406333333334,
-          106.404428
-        ],
-        [
-          10.876288,
-          106.40462
-        ],
-        [
-          10.876137743589744,
-          106.40484664102564
-        ],
-        [
-          10.875987487179488,
-          106.40507328205128
-        ],
-        [
-          10.875837230769232,
-          106.40529992307692
-        ],
-        [
-          10.875686974358976,
-          106.40552656410256
-        ],
-        [
-          10.875536717948718,
-          106.4057532051282
-        ],
-        [
-          10.875386461538461,
-          106.40597984615384
-        ],
-        [
-          10.875236205128205,
-          106.40620648717949
-        ],
-        [
-          10.875085948717949,
-          106.40643312820512
-        ],
-        [
-          10.874935692307693,
-          106.40665976923077
-        ],
-        [
-          10.874785435897437,
-          106.4068864102564
-        ],
-        [
-          10.87463517948718,
-          106.40711305128205
-        ],
-        [
-          10.874484923076924,
-          106.40733969230769
-        ],
-        [
-          10.874334666666668,
-          106.40756633333334
-        ],
-        [
-          10.874184410256412,
-          106.40779297435897
-        ],
-        [
-          10.874034153846154,
-          106.40801961538462
-        ],
-        [
-          10.873883897435897,
-          106.40824625641025
-        ],
-        [
-          10.873733641025641,
-          106.4084728974359
-        ],
-        [
-          10.873583384615385,
-          106.40869953846153
-        ],
-        [
-          10.873433128205129,
-          106.40892617948718
-        ],
-        [
-          10.873282871794872,
-          106.40915282051282
-        ],
-        [
-          10.873132615384616,
-          106.40937946153846
-        ],
-        [
-          10.87298235897436,
-          106.4096061025641
-        ],
-        [
-          10.872832102564104,
-          106.40983274358975
-        ],
-        [
-          10.872681846153847,
-          106.41005938461538
-        ],
-        [
-          10.87253158974359,
-          106.41028602564103
-        ],
-        [
-          10.872381333333333,
-          106.41051266666666
-        ],
-        [
-          10.872231076923077,
-          106.41073930769231
-        ],
-        [
-          10.87208082051282,
-          106.41096594871794
-        ],
-        [
-          10.871930564102565,
-          106.41119258974359
-        ],
-        [
-          10.871780307692308,
-          106.41141923076923
-        ],
-        [
-          10.871630051282052,
-          106.41164587179487
-        ],
-        [
-          10.871479794871796,
-          106.41187251282051
-        ],
-        [
-          10.87132953846154,
-          106.41209915384616
-        ],
-        [
-          10.871179282051283,
-          106.41232579487179
-        ],
-        [
-          10.871029025641025,
-          106.41255243589744
-        ],
-        [
-          10.87087876923077,
-          106.41277907692307
-        ],
-        [
-          10.870728512820513,
-          106.41300571794872
-        ],
-        [
-          10.870578256410257,
-          106.41323235897435
-        ],
-        [
-          10.870428,
-          106.413459
-        ]
-      ],
-      "banned": null,
-      "turn": null,
-      "osm_knows": false,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "source": {
-        "url": "https://tienphong.vn/loi-the-hong-tam-cua-vinhomes-green-city-khi-tay-ninh-chot-vi-tri-trung-tam-hanh-chinh-chinh-tri-moi-post1824645.tpo",
-        "tier": "B",
-        "notice_no": null,
-        "published": "2026-03-04"
-      },
-      "sources": [
-        {
-          "url": "https://tienphong.vn/loi-the-hong-tam-cua-vinhomes-green-city-khi-tay-ninh-chot-vi-tri-trung-tam-hanh-chinh-chinh-tri-moi-post1824645.tpo",
-          "tier": "B",
-          "notice_no": null,
-          "published": "2026-03-04"
         }
       ]
     },
@@ -6793,6 +6567,18 @@
           "tier": "B",
           "notice_no": null,
           "published": "2025-08-19"
+        },
+        {
+          "url": "https://vnexpress.net/7-cong-trinh-giao-thong-lon-thong-xe-ngay-19-8-4928517.html",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2025-08-19"
+        },
+        {
+          "url": "https://baoxaydung.vn/xe-duoc-chay-toi-da-80km-h-tren-cao-toc-hoa-lien-tuy-loan-192260721162836273.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-07-22"
         }
       ]
     },
@@ -6949,6 +6735,18 @@
           "tier": "B",
           "notice_no": null,
           "published": "2025-08-19"
+        },
+        {
+          "url": "https://vnexpress.net/7-cong-trinh-giao-thong-lon-thong-xe-ngay-19-8-4928517.html",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2025-08-19"
+        },
+        {
+          "url": "https://baoxaydung.vn/xe-duoc-chay-toi-da-80km-h-tren-cao-toc-hoa-lien-tuy-loan-192260721162836273.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-07-22"
         }
       ]
     },
@@ -7123,256 +6921,22 @@
       "last_seen": "2026-12-25",
       "source": {
         "url": "https://vov.gov.vn/da-nang-thong-xe-duong-vanh-dai-phia-tay-noi-quoc-lo-14-voi-duong-ho-chi-minh-dtnew-809095?keyDevice=true",
-        "tier": "B",
+        "tier": "A",
         "notice_no": null,
         "published": "2024-05-13"
       },
       "sources": [
         {
           "url": "https://vov.gov.vn/da-nang-thong-xe-duong-vanh-dai-phia-tay-noi-quoc-lo-14-voi-duong-ho-chi-minh-dtnew-809095?keyDevice=true",
+          "tier": "A",
+          "notice_no": null,
+          "published": "2024-05-13"
+        },
+        {
+          "url": "https://tuoitre.vn/da-nang-thong-xe-duong-vanh-dai-phia-tay-dai-20km-20240513100653863.htm",
           "tier": "B",
           "notice_no": null,
           "published": "2024-05-13"
-        }
-      ]
-    },
-    {
-      "id": "hanoi-new-road-open-vanh-dai-2-5-w1110572071",
-      "city": "Hà Nội",
-      "type": "NEW_ROAD_OPEN",
-      "level": "SOFT",
-      "vehicles": [
-        "all"
-      ],
-      "start": "2026-10-10",
-      "end": null,
-      "daily_hours": null,
-      "street": "Đường Vành đai 2.5",
-      "from_cross": "Vũ Phạm Hàm",
-      "to_cross": "Trần Duy Hưng",
-      "geometry": [
-        [
-          21.014174,
-          105.795544
-        ],
-        [
-          21.014076,
-          105.795644
-        ],
-        [
-          21.013978,
-          105.795744
-        ],
-        [
-          21.0137847,
-          105.7959424
-        ],
-        [
-          21.0135913,
-          105.7961408
-        ],
-        [
-          21.013398,
-          105.7963392
-        ],
-        [
-          21.0132047,
-          105.7965376
-        ],
-        [
-          21.0130113,
-          105.7967359
-        ],
-        [
-          21.012818,
-          105.7969343
-        ],
-        [
-          21.0126247,
-          105.7971327
-        ],
-        [
-          21.0124313,
-          105.7973311
-        ],
-        [
-          21.012238,
-          105.7975295
-        ],
-        [
-          21.0120447,
-          105.7977279
-        ],
-        [
-          21.0118513,
-          105.7979263
-        ],
-        [
-          21.011658,
-          105.7981247
-        ],
-        [
-          21.0114647,
-          105.7983231
-        ],
-        [
-          21.0112713,
-          105.7985214
-        ],
-        [
-          21.011078,
-          105.7987198
-        ],
-        [
-          21.0108847,
-          105.7989182
-        ],
-        [
-          21.0106913,
-          105.7991166
-        ],
-        [
-          21.010498,
-          105.799315
-        ]
-      ],
-      "banned": null,
-      "turn": null,
-      "osm_knows": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-25",
-      "source": {
-        "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
-        "tier": "B",
-        "notice_no": null,
-        "published": "2026-11-12"
-      },
-      "sources": [
-        {
-          "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
-          "tier": "B",
-          "notice_no": null,
-          "published": "2026-11-12"
-        }
-      ]
-    },
-    {
-      "id": "hanoi-new-road-open-vanh-dai-2-5-w1110572072",
-      "city": "Hà Nội",
-      "type": "NEW_ROAD_OPEN",
-      "level": "SOFT",
-      "vehicles": [
-        "all"
-      ],
-      "start": "2026-10-10",
-      "end": null,
-      "daily_hours": null,
-      "street": "Đường Vành đai 2.5",
-      "from_cross": "Vũ Phạm Hàm",
-      "to_cross": "Trần Duy Hưng",
-      "geometry": [
-        [
-          21.01059,
-          105.799423
-        ],
-        [
-          21.0106895,
-          105.7993215
-        ],
-        [
-          21.010789,
-          105.79922
-        ],
-        [
-          21.0109818,
-          105.799023
-        ],
-        [
-          21.0111746,
-          105.798826
-        ],
-        [
-          21.0113673,
-          105.798629
-        ],
-        [
-          21.0115601,
-          105.798432
-        ],
-        [
-          21.0117529,
-          105.798235
-        ],
-        [
-          21.0119457,
-          105.798038
-        ],
-        [
-          21.0121384,
-          105.797841
-        ],
-        [
-          21.0123312,
-          105.797644
-        ],
-        [
-          21.012524,
-          105.797447
-        ],
-        [
-          21.0127168,
-          105.79725
-        ],
-        [
-          21.0129096,
-          105.797053
-        ],
-        [
-          21.0131023,
-          105.796856
-        ],
-        [
-          21.0132951,
-          105.796659
-        ],
-        [
-          21.0134879,
-          105.796462
-        ],
-        [
-          21.0136807,
-          105.796265
-        ],
-        [
-          21.0138734,
-          105.796068
-        ],
-        [
-          21.0140662,
-          105.795871
-        ],
-        [
-          21.014259,
-          105.795674
-        ]
-      ],
-      "banned": null,
-      "turn": null,
-      "osm_knows": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-25",
-      "source": {
-        "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
-        "tier": "B",
-        "notice_no": null,
-        "published": "2026-11-12"
-      },
-      "sources": [
-        {
-          "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
-          "tier": "B",
-          "notice_no": null,
-          "published": "2026-11-12"
         }
       ]
     },
@@ -7485,6 +7049,12 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-11-10"
+        },
+        {
+          "url": "https://baoxaydung.vn/ha-noi-ngay-dau-thong-xe-ky-thuat-4-doan-vanh-dai-25-192261010190227274.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
         }
       ]
     },
@@ -7597,186 +7167,12 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-11-10"
-        }
-      ]
-    },
-    {
-      "id": "hanoi-new-road-open-vanh-dai-2-5-w1571540826",
-      "city": "Hà Nội",
-      "type": "NEW_ROAD_OPEN",
-      "level": "SOFT",
-      "vehicles": [
-        "all"
-      ],
-      "start": "2026-10-10",
-      "end": null,
-      "daily_hours": null,
-      "street": "Đường Vành đai 2.5",
-      "from_cross": "Ngụy Như Kon Tum",
-      "to_cross": "Nguyễn Trãi",
-      "geometry": [
-        [
-          21.003785,
-          105.806989
-        ],
-        [
-          21.0036515,
-          105.8072242
-        ],
-        [
-          21.003518,
-          105.8074594
-        ],
-        [
-          21.0033845,
-          105.8076946
-        ],
-        [
-          21.003251,
-          105.8079298
-        ],
-        [
-          21.0031175,
-          105.808165
-        ],
-        [
-          21.002984,
-          105.8084002
-        ],
-        [
-          21.0028505,
-          105.8086354
-        ],
-        [
-          21.002717,
-          105.8088706
-        ],
-        [
-          21.0025835,
-          105.8091058
-        ],
-        [
-          21.00245,
-          105.809341
-        ],
-        [
-          21.002326,
-          105.8095175
-        ],
-        [
-          21.002202,
-          105.809694
-        ]
-      ],
-      "banned": null,
-      "turn": null,
-      "osm_knows": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-25",
-      "source": {
-        "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
-        "tier": "B",
-        "notice_no": null,
-        "published": "2026-11-12"
-      },
-      "sources": [
+        },
         {
-          "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
+          "url": "https://baoxaydung.vn/ha-noi-ngay-dau-thong-xe-ky-thuat-4-doan-vanh-dai-25-192261010190227274.htm",
           "tier": "B",
           "notice_no": null,
-          "published": "2026-11-12"
-        }
-      ]
-    },
-    {
-      "id": "hanoi-new-road-open-vanh-dai-2-5-w1571540827",
-      "city": "Hà Nội",
-      "type": "NEW_ROAD_OPEN",
-      "level": "SOFT",
-      "vehicles": [
-        "all"
-      ],
-      "start": "2026-10-10",
-      "end": null,
-      "daily_hours": null,
-      "street": "Đường Vành đai 2.5",
-      "from_cross": "Ngụy Như Kon Tum",
-      "to_cross": "Nguyễn Trãi",
-      "geometry": [
-        [
-          21.002216,
-          105.809888
-        ],
-        [
-          21.0023323,
-          105.8097273
-        ],
-        [
-          21.0024487,
-          105.8095667
-        ],
-        [
-          21.002565,
-          105.809406
-        ],
-        [
-          21.0027005,
-          105.8091616
-        ],
-        [
-          21.002836,
-          105.8089172
-        ],
-        [
-          21.0029715,
-          105.8086728
-        ],
-        [
-          21.003107,
-          105.8084284
-        ],
-        [
-          21.0032425,
-          105.808184
-        ],
-        [
-          21.003378,
-          105.8079396
-        ],
-        [
-          21.0035135,
-          105.8076952
-        ],
-        [
-          21.003649,
-          105.8074508
-        ],
-        [
-          21.0037845,
-          105.8072064
-        ],
-        [
-          21.00392,
-          105.806962
-        ]
-      ],
-      "banned": null,
-      "turn": null,
-      "osm_knows": false,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-25",
-      "source": {
-        "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
-        "tier": "B",
-        "notice_no": null,
-        "published": "2026-11-12"
-      },
-      "sources": [
-        {
-          "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
-          "tier": "B",
-          "notice_no": null,
-          "published": "2026-11-12"
+          "published": "2026-10-10"
         }
       ]
     },
@@ -7837,6 +7233,12 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-11-10"
+        },
+        {
+          "url": "https://baoxaydung.vn/ha-noi-ngay-dau-thong-xe-ky-thuat-4-doan-vanh-dai-25-192261010190227274.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
         }
       ]
     },
@@ -8410,50 +7812,50 @@
       "to_cross": "cầu Thạch Bích",
       "geometry": [
         [
-          15.1395205,
-          108.7845698
+          15.1394797,
+          108.7844798
         ],
         [
-          15.1393372,
-          108.7843682
+          15.1393473,
+          108.7842363
         ],
         [
-          15.139154,
-          108.7841665
+          15.139215,
+          108.7839927
         ],
         [
-          15.1389204,
-          108.7843064
+          15.1389814,
+          108.7841325
         ],
         [
-          15.1386868,
-          108.7844463
+          15.1387477,
+          108.7842723
         ]
       ],
       "banned": null,
       "turn": {
         "from": [
           [
-            15.139520502020048,
-            108.78456982351618
+            15.139479658457871,
+            108.78447983696711
           ],
           [
-            15.13915395,
-            108.7841665
+            15.139215,
+            108.7839927
           ]
         ],
         "via": [
-          15.13915395,
-          108.7841665
+          15.139215,
+          108.7839927
         ],
         "to": [
           [
-            15.13915395,
-            108.7841665
+            15.139215,
+            108.7839927
           ],
           [
-            15.138686832253963,
-            108.78444631347514
+            15.138747747803782,
+            108.78427227937702
           ]
         ],
         "kind": "no_left_turn"
@@ -8465,14 +7867,20 @@
         "url": "https://truongquangtrong.quangngai.gov.vn/gioi-thieu/tin-chi-dao-dieu-hanh/dieu-chinh-to-chuc-giao-thong-tren-cau-thach-bich-va-khu-vuc-hai-dau-cau-tu-ngay-30-10-2026.html",
         "tier": "A",
         "notice_no": null,
-        "published": null
+        "published": "2026-10-30"
       },
       "sources": [
         {
           "url": "https://truongquangtrong.quangngai.gov.vn/gioi-thieu/tin-chi-dao-dieu-hanh/dieu-chinh-to-chuc-giao-thong-tren-cau-thach-bich-va-khu-vuc-hai-dau-cau-tu-ngay-30-10-2026.html",
           "tier": "A",
           "notice_no": null,
-          "published": null
+          "published": "2026-10-30"
+        },
+        {
+          "url": "https://baoxaydung.vn/print/quang-ngai-dieu-chinh-to-chuc-giao-thong-khu-vuc-cau-thach-bich-192261030144902537.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-30"
         }
       ]
     },
@@ -8492,50 +7900,50 @@
       "to_cross": "cầu Thạch Bích",
       "geometry": [
         [
-          15.1316563,
-          108.7879364
+          15.1316889,
+          108.7880214
         ],
         [
-          15.1318497,
-          108.7881243
+          15.1318269,
+          108.7882615
         ],
         [
-          15.1320431,
-          108.7883122
+          15.1319649,
+          108.7885017
         ],
         [
-          15.132275,
-          108.7881694
+          15.1321965,
+          108.7883584
         ],
         [
-          15.1325068,
-          108.7880265
+          15.1324281,
+          108.788215
         ]
       ],
       "banned": null,
       "turn": {
         "from": [
           [
-            15.131656260334301,
-            108.78793635394425
+            15.131688920511065,
+            108.78802138125407
           ],
           [
-            15.13204315,
-            108.78831224999999
+            15.1319649,
+            108.7885017
           ]
         ],
         "via": [
-          15.13204315,
-          108.78831224999999
+          15.1319649,
+          108.7885017
         ],
         "to": [
           [
-            15.13204315,
-            108.78831224999999
+            15.1319649,
+            108.7885017
           ],
           [
-            15.132506801940936,
-            108.78802645626466
+            15.13242810606277,
+            108.78821503953179
           ]
         ],
         "kind": "no_left_turn"
@@ -8547,14 +7955,20 @@
         "url": "https://truongquangtrong.quangngai.gov.vn/gioi-thieu/tin-chi-dao-dieu-hanh/dieu-chinh-to-chuc-giao-thong-tren-cau-thach-bich-va-khu-vuc-hai-dau-cau-tu-ngay-30-10-2026.html",
         "tier": "A",
         "notice_no": null,
-        "published": null
+        "published": "2026-10-30"
       },
       "sources": [
         {
           "url": "https://truongquangtrong.quangngai.gov.vn/gioi-thieu/tin-chi-dao-dieu-hanh/dieu-chinh-to-chuc-giao-thong-tren-cau-thach-bich-va-khu-vuc-hai-dau-cau-tu-ngay-30-10-2026.html",
           "tier": "A",
           "notice_no": null,
-          "published": null
+          "published": "2026-10-30"
+        },
+        {
+          "url": "https://baoxaydung.vn/print/quang-ngai-dieu-chinh-to-chuc-giao-thong-khu-vuc-cau-thach-bich-192261030144902537.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-30"
         }
       ]
     },

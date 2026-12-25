@@ -5,7 +5,7 @@ Muse trích từ thông báo chính thức và báo lớn, kiểm bằng chứng
 
 ## Cập nhật lần cuối
 
-- 2026-12-25: quét backlog toàn quốc 34 tỉnh/thành; áp luật mới của chủ dự án (lệnh cấm HARD lên main đúng ngày hiệu lực, NEW_ROAD_OPEN qua cổng hằng tuần, lệnh cấm không ngày kết thúc không tự gỡ). Tuần chạy bóng đầu tiên đã xong từ 2026-11-26.
+- 2026-12-25: quét backlog toàn quốc 34 tỉnh/thành; áp luật mới của chủ dự án (lệnh cấm HARD lên main đúng ngày hiệu lực, NEW_ROAD_OPEN qua cổng hằng tuần, lệnh cấm không ngày kết thúc không tự gỡ); sửa via TURN_BAN đúng node OSM chung + cổng tự kiểm via/sources/published trước đăng; gỡ Vành đai 2,5 Vũ Phạm Hàm–Trần Duy Hưng và Ngụy Như Kon Tum–Nguyễn Trãi chưa xác nhận lưu thông; bảng quét sâu 34 tỉnh ở province-scan.md. Tuần chạy bóng đầu tiên đã xong từ 2026-11-26.
 
 ## Tệp Lane / VPS đọc
 
@@ -29,6 +29,7 @@ https://raw.githubusercontent.com/ngnhan1399/Lane-map/main/active.json
 | `matched/YYYY-MM-DD.json` | `shadow` | Kết quả kiểm bằng chứng + gắn bản đồ, kèm lý do loại |
 | `logs/YYYY-MM-DD.md` | `shadow` | Nhật ký ngày |
 | `pending.md` | `main` + `shadow` | Danh sách chờ chủ dự án quyết, mỗi mục một dòng |
+| `province-scan.md` | `main` + `shadow` | Bảng tỉnh/thành và ngày quét sâu gần nhất (34 tỉnh/thành) |
 
 ## Khuôn bản ghi (tóm tắt)
 
