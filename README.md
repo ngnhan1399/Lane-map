@@ -5,6 +5,7 @@ Muse trích từ thông báo chính thức và báo lớn, kiểm bằng chứng
 
 ## Cập nhật lần cuối
 
+- 2026-12-26: Quán Sứ (Hà Nội) TB 2035/TB-SXD một chiều mọi phương tiện Trần Hưng Đạo → Lý Thường Kiệt từ 25/12/2026, cập nhật bản ghi HARD trên main + shadow; QL1A nút giao Olympic rào chắn theo Km từ 26/12 chưa đăng chờ mô hình đoạn Km (pending.md); quét sâu Nghệ An, Bắc Ninh, Tây Ninh, Đồng Tháp không bản ghi mới; OSM 2026-12-24.
 - 2026-12-25: quét backlog toàn quốc 34 tỉnh/thành; áp luật mới của chủ dự án (lệnh cấm HARD lên main đúng ngày hiệu lực, NEW_ROAD_OPEN qua cổng hằng tuần, lệnh cấm không ngày kết thúc không tự gỡ); sửa via TURN_BAN đúng node OSM chung + cổng tự kiểm via/sources/published trước đăng; gỡ Vành đai 2,5 Vũ Phạm Hàm–Trần Duy Hưng và Ngụy Như Kon Tum–Nguyễn Trãi chưa xác nhận lưu thông; bảng quét sâu 34 tỉnh ở province-scan.md; khôi phục turn/geometry Dân Chủ, sửa làn cuối Lê Lai, thêm cổng tự kiểm vòng xoay/chiều làn và 5 HARD Bảy Hiền/Phan Đăng Lưu/Nguyễn Thị Minh Khai chủ dự án đưa lại main a6ed63b và đồng bộ shadow; HARD đang hiệu lực nghi sai nét vẽ giữ main + pending, gỡ ghi retired.json kèm lý do. Tuần chạy bóng đầu tiên đã xong từ 2026-11-26.
 
 ## Tệp Lane / VPS đọc
