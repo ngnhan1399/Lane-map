@@ -117,7 +117,7 @@
       "id": "hcm-oneway-nguyen-thi-minh-khai-cao-thang-huyen-tran-cong-chua",
       "city": "TP.HCM",
       "type": "ONEWAY",
-      "level": "HARD",
+      "level": "SOFT",
       "vehicles": [
         "all"
       ],
@@ -449,7 +449,7 @@
       "id": "hcm-turn-ban-truong-chinh-cach-mang-thang-tam",
       "city": "TP.HCM",
       "type": "TURN_BAN",
-      "level": "HARD",
+      "level": "SOFT",
       "vehicles": [
         "all"
       ],
@@ -547,7 +547,7 @@
       "id": "hcm-turn-ban-cach-mang-thang-tam-truong-chinh",
       "city": "TP.HCM",
       "type": "TURN_BAN",
-      "level": "HARD",
+      "level": "SOFT",
       "vehicles": [
         "all"
       ],
@@ -651,7 +651,7 @@
       "id": "hcm-turn-ban-cach-mang-thang-tam-ly-thuong-kiet",
       "city": "TP.HCM",
       "type": "TURN_BAN",
-      "level": "HARD",
+      "level": "SOFT",
       "vehicles": [
         "all"
       ],
@@ -4383,50 +4383,50 @@
       "to_cross": null,
       "geometry": [
         [
-          10.7781981,
-          106.6815775
+          10.7776654,
+          106.6819269
         ],
         [
-          10.7780187,
-          106.6813967
+          10.777783,
+          106.6816797
         ],
         [
-          10.7778393,
-          106.6812158
+          10.7779006,
+          106.6814325
         ],
         [
-          10.7775945,
-          106.681106
+          10.7776981,
+          106.6812562
         ],
         [
-          10.7773496,
-          106.6809961
+          10.7774957,
+          106.6810799
         ]
       ],
       "banned": null,
       "turn": {
         "from": [
           [
-            10.778198075161583,
-            106.68157752212261
+            10.777665405534043,
+            106.68192685841784
           ],
           [
-            10.7778393,
-            106.6812158
+            10.7779006,
+            106.6814325
           ]
         ],
         "via": [
-          10.7778393,
-          106.6812158
+          10.7779006,
+          106.6814325
         ],
         "to": [
           [
-            10.7778393,
-            106.6812158
+            10.7779006,
+            106.6814325
           ],
           [
-            10.77734963785231,
-            106.68099613649602
+            10.777495664877497,
+            106.68107988714546
           ]
         ],
         "kind": "no_left_turn"
@@ -7905,7 +7905,7 @@
       "id": "hcm-turn-ban-phan-dang-luu-phan-dinh-phung",
       "city": "TP.HCM",
       "type": "TURN_BAN",
-      "level": "HARD",
+      "level": "SOFT",
       "vehicles": [
         "car"
       ],
@@ -8149,12 +8149,8 @@
           106.6961578
         ],
         [
-          20.8618165,
-          106.6960715
-        ],
-        [
-          20.8616979,
-          106.6959852
+          20.861804,
+          106.695841
         ]
       ],
       "banned": "forward",
