@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T15:21:21+07:00",
+  "generated_at": "2026-12-25T15:33:01+07:00",
   "osm_date": "2026-12-23",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
@@ -7341,6 +7341,656 @@
           "tier": "B",
           "notice_no": "1791/TB-SXD",
           "published": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "hcm-turn-ban-truong-chinh-cach-mang-thang-tam",
+      "city": "TP.HCM",
+      "type": "TURN_BAN",
+      "level": "HARD",
+      "vehicles": [
+        "all"
+      ],
+      "start": "2026-10-10",
+      "end": null,
+      "daily_hours": null,
+      "street": "Trường Chinh",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          10.793299,
+          106.652907
+        ],
+        [
+          10.7932124,
+          106.6530675
+        ],
+        [
+          10.7931258,
+          106.653228
+        ],
+        [
+          10.7930392,
+          106.6533885
+        ],
+        [
+          10.7929093,
+          106.6536292
+        ],
+        [
+          10.7927794,
+          106.6538699
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            10.793298994693048,
+            106.65290704812804
+          ],
+          [
+            10.7930392,
+            106.6533885
+          ]
+        ],
+        "via": [
+          10.7930392,
+          106.6533885
+        ],
+        "to": [
+          [
+            10.7930392,
+            106.6533885
+          ],
+          [
+            10.79277939216311,
+            106.65386994403924
+          ]
+        ],
+        "kind": "no_straight_on"
+      },
+      "osm_knows": true,
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "source": {
+        "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+        "tier": "A",
+        "notice_no": null,
+        "published": "2026-09-16"
+      },
+      "sources": [
+        {
+          "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+          "tier": "A",
+          "notice_no": null,
+          "published": "2026-09-16"
+        },
+        {
+          "url": "https://tuoitre.vn/nguoi-dan-tphcm-lung-tung-qua-nga-tu-bay-hien-trong-ngay-dau-phan-luong-lam-metro-so-2-100261010090110709.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
+        },
+        {
+          "url": "https://vovgiaothong.vn/newsaudio/tphcm-giao-thong-trong-ngay-dau-phan-luong-moi-hang-loat-tuyen-duong-d55938.html",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "id": "hcm-turn-ban-cach-mang-thang-tam-truong-chinh",
+      "city": "TP.HCM",
+      "type": "TURN_BAN",
+      "level": "HARD",
+      "vehicles": [
+        "all"
+      ],
+      "start": "2026-10-10",
+      "end": null,
+      "daily_hours": null,
+      "street": "Cách Mạng Tháng Tám",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          10.7926946,
+          106.6540271
+        ],
+        [
+          10.7928246,
+          106.6537864
+        ],
+        [
+          10.7929545,
+          106.6535457
+        ],
+        [
+          10.7930411,
+          106.6533852
+        ],
+        [
+          10.7931276,
+          106.6532247
+        ],
+        [
+          10.7932142,
+          106.6530642
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            10.792694627640978,
+            106.65402710777593
+          ],
+          [
+            10.7929545,
+            106.6535457
+          ]
+        ],
+        "via": [
+          10.7929545,
+          106.6535457
+        ],
+        "to": [
+          [
+            10.7929545,
+            106.6535457
+          ],
+          [
+            10.793214206301657,
+            106.6530641988429
+          ]
+        ],
+        "kind": "no_straight_on"
+      },
+      "osm_knows": true,
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "source": {
+        "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+        "tier": "A",
+        "notice_no": null,
+        "published": "2026-09-16"
+      },
+      "sources": [
+        {
+          "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+          "tier": "A",
+          "notice_no": null,
+          "published": "2026-09-16"
+        },
+        {
+          "url": "https://tuoitre.vn/duong-nguyen-thi-minh-khai-doan-nao-di-1-chieu-nga-tu-bay-hien-luu-thong-the-nao-sau-dieu-chinh-10026101216024088.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-13"
+        },
+        {
+          "url": "https://tuoitre.vn/nguoi-dan-tphcm-lung-tung-qua-nga-tu-bay-hien-trong-ngay-dau-phan-luong-lam-metro-so-2-100261010090110709.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
+        },
+        {
+          "url": "https://vovgiaothong.vn/newsaudio/tphcm-giao-thong-trong-ngay-dau-phan-luong-moi-hang-loat-tuyen-duong-d55938.html",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "id": "hcm-turn-ban-cach-mang-thang-tam-ly-thuong-kiet",
+      "city": "TP.HCM",
+      "type": "TURN_BAN",
+      "level": "HARD",
+      "vehicles": [
+        "all"
+      ],
+      "start": "2026-10-10",
+      "end": null,
+      "daily_hours": null,
+      "street": "Cách Mạng Tháng Tám",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          10.7926946,
+          106.6540271
+        ],
+        [
+          10.7928246,
+          106.6537864
+        ],
+        [
+          10.7929545,
+          106.6535457
+        ],
+        [
+          10.7927379,
+          106.6533846
+        ],
+        [
+          10.7925213,
+          106.6532235
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            10.792694627640978,
+            106.65402710777593
+          ],
+          [
+            10.7929545,
+            106.6535457
+          ]
+        ],
+        "via": [
+          10.7929545,
+          106.6535457
+        ],
+        "to": [
+          [
+            10.7929545,
+            106.6535457
+          ],
+          [
+            10.792521274046928,
+            106.65322349222009
+          ]
+        ],
+        "kind": "no_left_turn"
+      },
+      "osm_knows": true,
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "source": {
+        "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+        "tier": "A",
+        "notice_no": null,
+        "published": "2026-09-16"
+      },
+      "sources": [
+        {
+          "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+          "tier": "A",
+          "notice_no": null,
+          "published": "2026-09-16"
+        },
+        {
+          "url": "https://tuoitre.vn/duong-nguyen-thi-minh-khai-doan-nao-di-1-chieu-nga-tu-bay-hien-luu-thong-the-nao-sau-dieu-chinh-10026101216024088.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-13"
+        },
+        {
+          "url": "https://tuoitre.vn/nguoi-dan-tphcm-lung-tung-qua-nga-tu-bay-hien-trong-ngay-dau-phan-luong-lam-metro-so-2-100261010090110709.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
+        },
+        {
+          "url": "https://vovgiaothong.vn/newsaudio/tphcm-giao-thong-trong-ngay-dau-phan-luong-moi-hang-loat-tuyen-duong-d55938.html",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "id": "hcm-turn-ban-phan-dang-luu-phan-dinh-phung",
+      "city": "TP.HCM",
+      "type": "TURN_BAN",
+      "level": "HARD",
+      "vehicles": [
+        "car"
+      ],
+      "start": "2026-11-15",
+      "end": null,
+      "daily_hours": "16:00-19:00",
+      "street": "Phan Đăng Lưu",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          10.799618,
+          106.680734
+        ],
+        [
+          10.799366,
+          106.68044
+        ],
+        [
+          10.799281,
+          106.680237
+        ],
+        [
+          10.799188,
+          106.680277
+        ],
+        [
+          10.798518,
+          106.680581
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            10.799618,
+            106.680734
+          ],
+          [
+            10.799366,
+            106.68044
+          ],
+          [
+            10.799281,
+            106.680237
+          ]
+        ],
+        "via": [
+          10.799281,
+          106.680237
+        ],
+        "to": [
+          [
+            10.799281,
+            106.680237
+          ],
+          [
+            10.799188,
+            106.680277
+          ],
+          [
+            10.798518,
+            106.680581
+          ]
+        ],
+        "kind": "no_left_turn"
+      },
+      "osm_knows": true,
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-25",
+      "source": {
+        "url": "https://tuoitre.vn/tphcm-ap-dung-loat-dieu-chinh-giao-thong-tai-nga-tu-phu-nhuan-tu-15-11-100261110165454755.htm",
+        "tier": "B",
+        "notice_no": null,
+        "published": "2026-11-10"
+      },
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/tphcm-ap-dung-loat-dieu-chinh-giao-thong-tai-nga-tu-phu-nhuan-tu-15-11-100261110165454755.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-11-10"
+        },
+        {
+          "url": "https://dantri.com.vn/thoi-su/thu-hep-pham-vi-cam-o-to-theo-khung-gio-tren-duong-phan-dinh-phung-o-tphcm-20261110193405706.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "hcm-oneway-nguyen-thi-minh-khai-cao-thang-huyen-tran-cong-chua",
+      "city": "TP.HCM",
+      "type": "ONEWAY",
+      "level": "HARD",
+      "vehicles": [
+        "all"
+      ],
+      "start": "2026-10-10",
+      "end": null,
+      "daily_hours": null,
+      "street": "Nguyễn Thị Minh Khai",
+      "from_cross": "Cao Thắng",
+      "to_cross": "Huyền Trân Công Chúa",
+      "geometry": [
+        [
+          10.768152,
+          106.684325
+        ],
+        [
+          10.768333,
+          106.684495
+        ],
+        [
+          10.768376,
+          106.684536
+        ],
+        [
+          10.768409,
+          106.684567
+        ],
+        [
+          10.76878,
+          106.684916
+        ],
+        [
+          10.769801,
+          106.685877
+        ],
+        [
+          10.769976,
+          106.686042
+        ],
+        [
+          10.77003,
+          106.686093
+        ],
+        [
+          10.770145,
+          106.686201
+        ],
+        [
+          10.770386,
+          106.686428
+        ],
+        [
+          10.770438,
+          106.686477
+        ],
+        [
+          10.770479,
+          106.686516
+        ],
+        [
+          10.770781,
+          106.6868
+        ],
+        [
+          10.771153,
+          106.68715
+        ],
+        [
+          10.771184,
+          106.687179
+        ],
+        [
+          10.771257,
+          106.68721
+        ],
+        [
+          10.771323,
+          106.687272
+        ],
+        [
+          10.771396,
+          106.687341
+        ],
+        [
+          10.771592,
+          106.687524
+        ],
+        [
+          10.771922,
+          106.687835
+        ],
+        [
+          10.772257,
+          106.688149
+        ],
+        [
+          10.772416,
+          106.688298
+        ],
+        [
+          10.772531,
+          106.688406
+        ],
+        [
+          10.772694,
+          106.688559
+        ],
+        [
+          10.772726,
+          106.68859
+        ],
+        [
+          10.773352,
+          106.689176
+        ],
+        [
+          10.773393,
+          106.689216
+        ],
+        [
+          10.773456,
+          106.689258
+        ],
+        [
+          10.773629,
+          106.689274
+        ],
+        [
+          10.7737,
+          106.689308
+        ],
+        [
+          10.773715,
+          106.689463
+        ],
+        [
+          10.773734,
+          106.689514
+        ],
+        [
+          10.773766,
+          106.689562
+        ],
+        [
+          10.773985,
+          106.689762
+        ],
+        [
+          10.774008,
+          106.689783
+        ],
+        [
+          10.774187,
+          106.689953
+        ],
+        [
+          10.774737,
+          106.690478
+        ],
+        [
+          10.774771,
+          106.690507
+        ],
+        [
+          10.774832,
+          106.690563
+        ],
+        [
+          10.774914,
+          106.69064
+        ],
+        [
+          10.775277,
+          106.690996
+        ],
+        [
+          10.775414,
+          106.691128
+        ],
+        [
+          10.775835,
+          106.691501
+        ],
+        [
+          10.775887,
+          106.691552
+        ],
+        [
+          10.775991,
+          106.691653
+        ],
+        [
+          10.776075,
+          106.691731
+        ],
+        [
+          10.776436,
+          106.692067
+        ],
+        [
+          10.77652,
+          106.692145
+        ],
+        [
+          10.776726,
+          106.692337
+        ],
+        [
+          10.777023,
+          106.692614
+        ],
+        [
+          10.777484,
+          106.693042
+        ]
+      ],
+      "banned": "backward",
+      "turn": null,
+      "osm_knows": true,
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "source": {
+        "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+        "tier": "A",
+        "notice_no": null,
+        "published": "2026-09-16"
+      },
+      "sources": [
+        {
+          "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
+          "tier": "A",
+          "notice_no": null,
+          "published": "2026-09-16"
+        },
+        {
+          "url": "https://thanhnien.vn/duong-nguyen-thi-minh-khai-o-tphcm-doi-chieu-xe-may-van-di-nguoc-chieu-doi-dau-o-to-185261113095352741.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-11-13"
+        },
+        {
+          "url": "https://vovgiaothong.vn/newsaudio/tphcm-giao-thong-trong-ngay-dau-phan-luong-moi-hang-loat-tuyen-duong-d55938.html",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-10-10"
         }
       ]
     }
