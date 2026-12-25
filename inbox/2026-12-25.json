@@ -1,7 +1,7 @@
 {
   "run_date": "2026-12-25",
   "agent": "muse",
-  "articles_read": 41,
+  "articles_read": 77,
   "records": [
     {
       "allowed_direction": "từ Trần Khánh Dư đến Trần Thánh Tông",
@@ -43,6 +43,920 @@
         "car"
       ],
       "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Hải Phòng",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Ngã 6 Lạc Viên",
+      "note": "TB 862/TB-SXD, cầu Nguyễn Trãi. Đầu Ngã 6 Lạc Viên là Vòng xuyến Ngô Quyền trong OSM (alias đã kiểm hình học). Bài không nêu ngày kết thúc.",
+      "notice_no": "862/TB-SXD",
+      "sources": [
+        {
+          "evidence": [
+            "Sở Xây dựng Hải Phòng vừa ban hành Thông báo số 862/TB-SXD về việc điều chỉnh tổ chức giao thông tạm thời phục vụ thi công các hạng mục thuộc Dự án đầu tư xây dựng cầu Nguyễn Trãi và chỉnh trang đô thị vùng phụ cận.",
+            "Theo đó, kể từ 0 giờ 00 phút ngày 18/12/2026, phương án tổ chức giao thông tạm thời được thực hiện như sau:",
+            "Đường Nguyễn Trãi: Cấm các phương tiện lưu thông trên đoạn từ nút giao Ngã 6 Lạc Viên đến đường Máy Tơ.",
+            "Đường Lê Lai: Cấm các phương tiện lưu thông theo chiều từ đường Máy Tơ đến nút giao Ngã 6 Lạc Viên vào giờ cao điểm buổi sáng từ 6 giờ đến 8 giờ và buổi chiều từ 16 giờ 30 phút đến 18 giờ 30 phút."
+          ],
+          "published": "2026-12-18",
+          "tier": "A",
+          "url": "https://haiphong.gov.vn/cong-dan/tu-ngay-18-12-2026-dieu-chinh-to-chuc-giao-thong-phuc-vu-thi-cong-du-an-xay-dung-cau-nguyen-trai-1036736"
+        }
+      ],
+      "start": "2026-12-18",
+      "street": "Đường Nguyễn Trãi",
+      "to_cross": "Máy Tơ",
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": "từ Ngã 6 Lạc Viên đến Máy Tơ",
+      "backlog": true,
+      "city": "Hải Phòng",
+      "daily_hours": "06:00-08:00,16:30-18:30",
+      "end": null,
+      "from_cross": "Máy Tơ",
+      "note": "TB 862/TB-SXD. Cấm một chiều Máy Tơ -> Ngã 6 Lạc Viên giờ cao điểm; allowed_direction ghi chiều ngược lại theo khuôn VEHICLE_BAN một hướng. Bài không nêu ngày kết thúc.",
+      "notice_no": "862/TB-SXD",
+      "sources": [
+        {
+          "evidence": [
+            "Sở Xây dựng Hải Phòng vừa ban hành Thông báo số 862/TB-SXD về việc điều chỉnh tổ chức giao thông tạm thời phục vụ thi công các hạng mục thuộc Dự án đầu tư xây dựng cầu Nguyễn Trãi và chỉnh trang đô thị vùng phụ cận.",
+            "Theo đó, kể từ 0 giờ 00 phút ngày 18/12/2026, phương án tổ chức giao thông tạm thời được thực hiện như sau:",
+            "Đường Nguyễn Trãi: Cấm các phương tiện lưu thông trên đoạn từ nút giao Ngã 6 Lạc Viên đến đường Máy Tơ.",
+            "Đường Lê Lai: Cấm các phương tiện lưu thông theo chiều từ đường Máy Tơ đến nút giao Ngã 6 Lạc Viên vào giờ cao điểm buổi sáng từ 6 giờ đến 8 giờ và buổi chiều từ 16 giờ 30 phút đến 18 giờ 30 phút."
+          ],
+          "published": "2026-12-18",
+          "tier": "A",
+          "url": "https://haiphong.gov.vn/cong-dan/tu-ngay-18-12-2026-dieu-chinh-to-chuc-giao-thong-phuc-vu-thi-cong-du-an-xay-dung-cau-nguyen-trai-1036736"
+        }
+      ],
+      "start": "2026-12-18",
+      "street": "Đường Lê Lai",
+      "to_cross": "Ngã 6 Lạc Viên",
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Hải Phòng",
+      "daily_hours": "06:30-08:00,16:30-18:30",
+      "end": null,
+      "from_cross": "Thiên Lôi",
+      "note": "Ngã năm Phúc Tăng. Nguồn duy nhất baohaiphong.vn ngoài whitelist hạng B — đề xuất bổ sung tên miền baohaiphong.vn.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Từ ngày 10/12, ô tô sẽ bị cấm rẽ trái, quay đầu tại ngã năm Thiên Lôi - Nguyễn Văn Linh (ngã năm Phúc Tăng) trong hai khung giờ cao điểm.",
+            "Theo đó cơ quan quản lý đường bộ yêu cầu bổ sung biển cấm ô tô rẽ trái và quay đầu trên cả hai chiều đường Nguyễn Văn Linh. Thời gian cấm từ 6 giờ 30 đến 8 giờ và từ 16 giờ 30 đến 18 giờ 30 hằng ngày. Việc lắp đặt biển báo dự kiến hoàn thành trước ngày 10/12/2026."
+          ],
+          "published": null,
+          "tier": null,
+          "url": "https://baohaiphong.vn/print/559811.html"
+        }
+      ],
+      "start": "2026-12-10",
+      "street": "Đường Nguyễn Văn Linh",
+      "to_cross": null,
+      "turn": "rẽ trái và quay đầu tại ngã năm Phúc Tăng",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Hải Phòng",
+      "daily_hours": null,
+      "end": "2027-01-17",
+      "from_cross": "khu vực Đình Vũ",
+      "note": "Cấm qua nút giao Bùi Viện–Lê Hồng Phong hướng Đình Vũ -> Quốc lộ 10; mô hình đoạn thẳng có thể không biểu diễn đúng cấm qua nút.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Hải Phòng - Sở Xây dựng vừa thông báo phân luồng giao thông phục vụ thi công dự án nút giao thông đường Bùi Viện - Lê Hồng Phong.",
+            "Theo đó, từ 0h ngày 17.12.2026 đến hết ngày 17.1.2027, cấm tất cả phương tiện lưu thông qua nút giao giữa đường Bùi Viện và đường Lê Hồng Phong theo hướng từ khu vực Đình Vũ đi Quốc lộ 10."
+          ],
+          "published": "2026-12-15",
+          "tier": "B",
+          "url": "https://laodong.vn/giao-thong/hai-phong-phan-luong-giao-thong-phuc-vu-thi-cong-nut-giao-hon-700-ti-dong-1817373.ldo"
+        }
+      ],
+      "start": "2026-12-17",
+      "street": "Đường Bùi Viện",
+      "to_cross": "Quốc lộ 10",
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Điện Biên",
+      "daily_hours": null,
+      "end": "2026-12-31",
+      "from_cross": "Km194+529",
+      "note": "Phường Điện Biên Phủ, nút giao Phạm Văn Đồng. Đầu đoạn ghi theo Km, không có tên đường cắt.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Ngày 5.12, thông tin từ UBND tỉnh Điện Biên, Sở Xây dựng tỉnh vừa có thông báo về việc phân luồng tổ chức giao thông tạm thời tại nút giao Quốc lộ 12 với đường Phạm Văn Đồng (thuộc địa bàn phường Điện Biên Phủ).",
+            "Theo thông báo, từ 8h00 ngày 5.12.2026 đến hết ngày 31.12.2026, cơ quan chức năng cấm tất cả xe thô sơ, xe máy, xe ô tô và các phương tiện cơ giới khác đi qua đoạn tuyến từ Km194+529 đến Km194+616 trên Quốc lộ 12 (khu vực nút giao với đường Phạm Văn Đồng), ngoại trừ xe ô tô, máy móc, thiết bị của đơn vị thi công dự án."
+          ],
+          "published": "2026-12-05",
+          "tier": "B",
+          "url": "https://laodong.vn/xa-hoi/dien-bien-phan-luong-giao-thong-de-sua-chua-quoc-lo-12-1812067.ldo"
+        }
+      ],
+      "start": "2026-12-05",
+      "street": "Quốc lộ 12",
+      "to_cross": "Km194+616",
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "phường Điện Biên Phủ"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Quảng Ninh",
+      "daily_hours": null,
+      "end": "2026-12-31",
+      "from_cross": "Km13+00",
+      "note": "Đầu đoạn ghi theo Km, không có tên đường cắt.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Từ 0 giờ 00 phút ngày 28/11 đến hết ngày 31/12/2026, tất cả các loại xe ô tô tạm thời bị cấm lưu thông qua đoạn tuyến Km13+00 - Km31+00, đường 342 (ĐT.342) để phục vụ công tác thi công sửa chữa mặt đường.",
+            "Nhằm bảo đảm an toàn giao thông trong thời gian triển khai công trình sửa chữa ĐT.342, Sở Xây dựng đã thống nhất phương án cấm đường và tổ chức phân luồng giao thông đối với các phương tiện ô tô di chuyển giữa khu vực Thống Nhất, Hoành Bồ với các xã Kỳ Thượng, Lương Minh, Ba Chẽ."
+          ],
+          "published": null,
+          "tier": "A",
+          "url": "https://quangninh.gov.vn/Trang/ChiTietTinTuc.aspx?nid=171103"
+        }
+      ],
+      "start": "2026-11-28",
+      "street": "ĐT.342",
+      "to_cross": "Km31+00",
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Thái Nguyên",
+      "daily_hours": null,
+      "end": "2026-12-31",
+      "from_cross": "Bắc Kạn",
+      "note": "Thi công cầu Gia Bảy, phường Phan Đình Phùng.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "UBND phường Phan Đình Phùng vừa ban hành Quyết định chấp thuận phương án phân luồng, tổ chức giao thông phục vụ thi công đường dẫn và nút giao giữa đường Bắc Kạn với đường Bắc Sơn, thuộc Dự án xây dựng mới cầu Gia Bảy.",
+            "Theo đó, từ 00 giờ ngày 8/11 đến 24 giờ ngày 31/12/2026, cấm người và các phương tiện lưu thông qua đường Bắc Kạn, đường Bắc Sơn tại khu vực nút giao giữa hai tuyến đường, trong phạm vi thi công dự án.",
+            "Trên đường Bắc Sơn, tổ chức rào chắn đoạn từ nút giao với đường Bắc Kạn đến nút giao với đường Minh Cầu kéo dài; các phương tiện được hướng dẫn lưu thông theo đoạn đường Bắc Sơn từ nút giao Minh Cầu đến ngã tư giao với đường Lương Ngọc Quyến."
+          ],
+          "published": "2026-11-05",
+          "tier": "A",
+          "url": "https://thainguyen.gov.vn/bql-dau-tu-xay-dung-ctgt-va-nn-tinh-thai-nguyen/phan-luong-giao-thong-phuc-vu-thi-cong-cau-gia-bay-tu-ngay-8-11-304910"
+        }
+      ],
+      "start": "2026-11-08",
+      "street": "Đường Bắc Sơn",
+      "to_cross": "Minh Cầu kéo dài",
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "phường Phan Đình Phùng"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Thái Nguyên",
+      "daily_hours": null,
+      "end": "2026-12-31",
+      "from_cross": null,
+      "note": "Bài không cho hai đầu đoạn Bắc Kạn bị cấm.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Theo đó, từ 00 giờ ngày 8/11 đến 24 giờ ngày 31/12/2026, cấm người và các phương tiện lưu thông qua đường Bắc Kạn, đường Bắc Sơn tại khu vực nút giao giữa hai tuyến đường, trong phạm vi thi công dự án.",
+            "Để bảo đảm giao thông, tại đường Bắc Kạn, đơn vị chức năng tổ chức rào chắn, lắp đặt biển cấm và biển chỉ dẫn tại các nút giao, hướng dẫn phương tiện di chuyển theo đường Lương Ngọc Quyến, đường Hoàng Văn Thụ."
+          ],
+          "published": "2026-11-05",
+          "tier": "A",
+          "url": "https://thainguyen.gov.vn/bql-dau-tu-xay-dung-ctgt-va-nn-tinh-thai-nguyen/phan-luong-giao-thong-phuc-vu-thi-cong-cau-gia-bay-tu-ngay-8-11-304910"
+        }
+      ],
+      "start": "2026-11-08",
+      "street": "Đường Bắc Kạn",
+      "to_cross": null,
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "phường Phan Đình Phùng"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Lào Cai",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Quốc lộ 32",
+      "note": "Tuyến 43,5 km qua Gia Hội, Phong Dụ Thượng, Phong Dụ Hạ, Đông Cuông. Bài dùng khánh thành/đưa vào khai thác.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Sáng 25/12/2026, tại xã Gia Hội, UBND tỉnh Lào Cai tổ chức Lễ khánh thành công trình đường nối Quốc lộ 32 với cao tốc Nội Bài - Lào Cai (IC15).",
+            "Dự án có tổng chiều dài 43,5 km, tổng mức đầu tư 664,46 tỷ đồng, đi qua địa bàn 4 xã Gia Hội, Phong Dụ Thượng, Phong Dụ Hạ và Đông Cuông.",
+            "Trong không khí trang trọng, phấn khởi, các đồng chí lãnh đạo tỉnh đã thực hiện nghi thức cắt băng khánh thành công trình đường nối Quốc lộ 32 với cao tốc Nội Bài - Lào Cai (IC15), đánh dấu việc hoàn thành và đưa vào khai thác tuyến giao thông quan trọng, đáp ứng niềm mong đợi của Nhân dân các địa phương có tuyến đường đi qua."
+          ],
+          "published": "2026-12-25",
+          "tier": "A",
+          "url": "http://giahoi.laocai.gov.vn/kinh-te-van-hoa-xa-hoi/khanh-thanh-cong-trinh-duong-noi-quoc-lo-32-voi-cao-toc-noi-bai-lao-cai-ic15-1642722"
+        }
+      ],
+      "start": "2026-12-25",
+      "street": "Đường nối Quốc lộ 32 với cao tốc Nội Bài - Lào Cai (IC15)",
+      "to_cross": "cao tốc Nội Bài - Lào Cai (IC15)",
+      "turn": null,
+      "type": "NEW_ROAD_OPEN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Lào Cai",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Km131+900",
+      "note": "Điểm sạt lở Pom Khén, xã Minh Lương; cấm tại một điểm Km.",
+      "notice_no": "550/TB-SXD",
+      "sources": [
+        {
+          "evidence": [
+            "Theo Thông báo số 550/TB-SXD do Phó Giám đốc Sở Xây dựng tỉnh Lào Cai Trần Xuân Hiện ký ban hành, từ đêm 24 đến sáng 25/11, mưa lớn kéo dài đã gây sạt lở taluy dương tại Km131+900 Quốc lộ 279, khu vực Pom Khén, thôn 2 Minh Hạ, xã Minh Lương.",
+            "Trước tình hình trên, nhằm bảo đảm an toàn tính mạng, tài sản của nhân dân và các phương tiện tham gia giao thông, Sở Xây dựng tỉnh Lào Cai quyết định cấm hoàn toàn người và phương tiện lưu thông qua vị trí sạt lở tại Km131+900 Quốc lộ 279. Thời gian thực hiện bắt đầu từ 17 giờ ngày 26/11/2026 và kéo dài cho đến khi có thông báo mới."
+          ],
+          "published": null,
+          "tier": "A",
+          "url": "https://drvn.gov.vn/tin-tuc/hoat-dong-nganh-duong-bo/phan-luong-giao-thong-do-sat-lo-quoc-lo-279.html"
+        }
+      ],
+      "start": "2026-11-26",
+      "street": "Quốc lộ 279",
+      "to_cross": "Km131+900",
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "xã Minh Lương"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Phú Thọ",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Km25+090",
+      "note": "Xã Dũng Tiến. Nguồn hạng B không nêu ngày bắt đầu hiệu lực.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Sở Xây dựng Phú Thọ tạm cấm toàn bộ phương tiện lưu thông qua đoạn Km25+090 - Km25+120 tuyến C (xã Dũng Tiến) cho đến khi có thông báo mới."
+          ],
+          "published": "2026-12-16",
+          "tier": "B",
+          "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-ngay-16-12-ha-noi-phan-luong-nham-giam-un-tac-cua-ngo-dip-tet-d57666.html"
+        }
+      ],
+      "start": null,
+      "street": "Tuyến C",
+      "to_cross": "Km25+120",
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "xã Dũng Tiến"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Đà Nẵng",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "Cấm theo khu vực bao giới hạn bởi Lê Thanh Nghị, Cách Mạng Tháng Tám, Núi Thành, 2 Tháng 9, Đò Xu, Xô Viết Nghệ Tĩnh, Xuân Thủy, Nguyễn Phước Lan, Thăng Long; xe tải trên 2,5 tấn và ô tô khách từ 16 chỗ cấm 24/24. Không có đoạn from/to đơn lẻ — mô hình vùng.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Thời gian bắt đầu thực hiện phân luồng từ 9 giờ ngày 31-10-2026.",
+            "Đối với phương án phân luồng, điều tiết giao thông trong khu vực xây dựng, phạm vi hạn chế được giới hạn bởi các tuyến đường Lê Thanh Nghị, Cách Mạng Tháng Tám, Núi Thành, 2 Tháng 9, Đò Xu, Xô Viết Nghệ Tĩnh, Xuân Thủy, Nguyễn Phước Lan, Thăng Long...",
+            "Trong phạm vi các tuyến đường bao hạn chế, xe tải có tải trọng đến 2,5 tấn bị cấm lưu thông vào khung giờ cao điểm theo quy định hiện trạng; xe tải có tải trọng trên 2,5 tấn bị cấm lưu thông 24/24 giờ. Ô tô khách từ 16 chỗ trở lên cũng bị cấm lưu thông 24/24 giờ trong khu vực hạn chế.",
+            "Đối với xe kéo rơ-moóc, xe sơ mi rơ-moóc và xe tải phục vụ chợ đầu mối, cấm lưu thông trong khung giờ từ 4 giờ đến 23 giờ trên tuyến Nguyễn Hữu Thọ - Xô Viết Nghệ Tĩnh - Lê Thanh Nghị và chiều ngược lại."
+          ],
+          "published": "2026-10-29",
+          "tier": "A",
+          "url": "https://danang.gov.vn/vi/w/phan-luong-giao-thong-phuc-vu-thi-cong-cum-nut-giao-thong-le-thanh-nghi-cach-mang-thang-tam-thang-long-duong-dan-len-cau-hoa-xuan"
+        }
+      ],
+      "start": "2026-10-31",
+      "street": "Lê Thanh Nghị",
+      "to_cross": null,
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "truck",
+        "coach"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Đà Nẵng",
+      "daily_hours": "04:00-23:00",
+      "end": null,
+      "from_cross": null,
+      "note": "Xe kéo rơ-moóc, sơ mi rơ-moóc và xe tải phục vụ chợ đầu mối cấm 04:00-23:00 trên tuyến Nguyễn Hữu Thọ - Xô Viết Nghệ Tĩnh - Lê Thanh Nghị và chiều ngược lại; chưa tách đoạn theo từng đường.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Thời gian bắt đầu thực hiện phân luồng từ 9 giờ ngày 31-10-2026.",
+            "Đối với phương án phân luồng, điều tiết giao thông trong khu vực xây dựng, phạm vi hạn chế được giới hạn bởi các tuyến đường Lê Thanh Nghị, Cách Mạng Tháng Tám, Núi Thành, 2 Tháng 9, Đò Xu, Xô Viết Nghệ Tĩnh, Xuân Thủy, Nguyễn Phước Lan, Thăng Long...",
+            "Trong phạm vi các tuyến đường bao hạn chế, xe tải có tải trọng đến 2,5 tấn bị cấm lưu thông vào khung giờ cao điểm theo quy định hiện trạng; xe tải có tải trọng trên 2,5 tấn bị cấm lưu thông 24/24 giờ. Ô tô khách từ 16 chỗ trở lên cũng bị cấm lưu thông 24/24 giờ trong khu vực hạn chế.",
+            "Đối với xe kéo rơ-moóc, xe sơ mi rơ-moóc và xe tải phục vụ chợ đầu mối, cấm lưu thông trong khung giờ từ 4 giờ đến 23 giờ trên tuyến Nguyễn Hữu Thọ - Xô Viết Nghệ Tĩnh - Lê Thanh Nghị và chiều ngược lại."
+          ],
+          "published": "2026-10-29",
+          "tier": "A",
+          "url": "https://danang.gov.vn/vi/w/phan-luong-giao-thong-phuc-vu-thi-cong-cum-nut-giao-thong-le-thanh-nghi-cach-mang-thang-tam-thang-long-duong-dan-len-cau-hoa-xuan"
+        }
+      ],
+      "start": "2026-10-31",
+      "street": "Nguyễn Hữu Thọ",
+      "to_cross": null,
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "truck"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Đà Nẵng",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "Nút giao QL14B với cao tốc Đà Nẵng - Quảng Ngãi / Hòa Liên - Túy Loan; chỉ một làn cầu vượt + một làn phải cao tốc, bài dùng đưa vào khai thác.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Một phần công trình đã được đưa vào khai thác từ ngày 20/10/2026, gồm một làn cầu vượt theo hướng Quốc lộ 14B và một làn bên phải tuyến cao tốc Hòa Liên - Túy Loan.",
+            "Theo kế hoạch, dự án phấn đấu thông xe kỹ thuật vào ngày 29/3/2027 và hoàn thành, đưa vào khai thác trong tháng 6/2027."
+          ],
+          "published": "2026-12-15",
+          "tier": "B",
+          "url": "https://vtv.vn/thu-tuong-le-minh-hung-kiem-tra-tien-do-du-an-nut-giao-quoc-lo-14b-voi-cao-toc-da-nang-quang-ngai-100261215155147059.htm"
+        }
+      ],
+      "start": "2026-10-20",
+      "street": "cầu vượt Quốc lộ 14B",
+      "to_cross": null,
+      "turn": null,
+      "type": "NEW_ROAD_OPEN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Quảng Trị",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Quốc lộ 1 tại xã Quảng Ninh",
+      "note": "Mặt cầu OSM man_made=bridge không thẻ highway; đường dẫn còn highway=construction.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Sáng 24/11/2026, tỉnh Quảng Trị tổ chức Lễ thông xe kỹ thuật công trình Cầu Nhật Lệ 3 và đường hai đầu cầu.",
+            "Công trình có tổng chiều dài hơn 2,8 km, điểm đầu giao Quốc lộ 1 tại xã Quảng Ninh, điểm cuối giao đường Võ Nguyên Giáp tại phường Đồng Hới."
+          ],
+          "published": null,
+          "tier": "A",
+          "url": "https://www.quangtri.gov.vn/tin-tuc/thong-xe-ky-thuat-cong-trinh-cau-nhat-le-3-va-duong-hai-dau-cau"
+        }
+      ],
+      "start": "2026-11-24",
+      "street": "Cầu Nhật Lệ 3 và đường hai đầu cầu",
+      "to_cross": "đường Võ Nguyên Giáp tại phường Đồng Hới",
+      "turn": null,
+      "type": "NEW_ROAD_OPEN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "xã Quảng Ninh; phường Đồng Hới"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Lâm Đồng",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "đường Trúc Lâm Yên Tử",
+      "note": "Đà Lạt, vành đai khoảng 7,5 km. Bài dùng khánh thành/đưa vào khai thác.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Sáng 19/12, trong không khí hướng tới khai mạc Festival Hoa Đà Lạt lần thứ XI – năm 2026, Sở Xây dựng tỉnh Lâm Đồng tổ chức Lễ khánh thành Dự án xây dựng đường vành đai Đà Lạt. Công trình hoàn thành, đưa vào khai thác giúp người dân và du khách có thêm hướng lưu thông, giúp giảm tải giao thông khu vực trung tâm Đà Lạt.",
+            "Tuyến đi qua địa bàn 2 phường Xuân Hương Đà Lạt và phường Cam Ly Đà Lạt. Điểm đầu kết nối với đường Trúc Lâm Yên Tử, điểm cuối kết nối với đường Hoàng Văn Thụ và đường Nguyễn Đình Quân."
+          ],
+          "published": "2026-12-19",
+          "tier": "A",
+          "url": "https://lamdong.gov.vn/tin-noi-bat/dua-vao-khai-thac-duong-vanh-dai-da-lat-them-huong-luu-thong-tranh-trung-tam-1103699"
+        }
+      ],
+      "start": "2026-12-19",
+      "street": "đường vành đai Đà Lạt",
+      "to_cross": "đường Hoàng Văn Thụ và đường Nguyễn Đình Quân",
+      "turn": null,
+      "type": "NEW_ROAD_OPEN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Lâm Đồng",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "Km1717+513 Quốc lộ 1, xã Hàm Kiệm. Bài không nêu ngày thông xe chính xác.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Ngày 6.12, ghi nhận tại Km1717+513 Quốc lộ 1, đoạn qua xã Hàm Kiệm (tỉnh Lâm Đồng), cầu vượt nút giao Ba Bàu đã cho ô tô lưu thông hai chiều.",
+            "Dù có biển cấm xe máy lưu thông lên cầu vượt, ghi nhận vẫn có nhiều xe máy đi lên cầu."
+          ],
+          "published": "2026-12-06",
+          "tier": "B",
+          "url": "https://laodong.vn/giao-thong/dien-mao-cau-vuot-tai-nut-giao-ba-bau-sau-khi-thong-xe-ky-thuat-1812166.ldo"
+        }
+      ],
+      "start": null,
+      "street": "cầu vượt nút giao Ba Bàu",
+      "to_cross": null,
+      "turn": null,
+      "type": "NEW_ROAD_OPEN",
+      "vehicles": [
+        "car"
+      ],
+      "ward_or_district": "xã Hàm Kiệm"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Lâm Đồng",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Km136+800",
+      "note": "Xã Phúc Thọ Lâm Hà. Đầu đoạn ghi theo Km.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Để đảm bảo an toàn, Sở Xây dựng thông báo cấm các phương tiện lưu thông qua đoạn sụt lún (đoạn Km136+800 - Km136+900 của quốc lộ 28) từ 18h ngày 30/10.",
+            "Dự kiến, việc mở đường tạm hoàn thành trước ngày 31/12."
+          ],
+          "published": "2026-12-19",
+          "tier": "B",
+          "url": "https://dantri.com.vn/thoi-su/mo-duong-tam-qua-diem-sat-lo-tren-tuyen-noi-da-lat-gia-nghia-20261219200018263.htm"
+        }
+      ],
+      "start": "2026-10-30",
+      "street": "quốc lộ 28",
+      "to_cross": "Km136+900",
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "xã Phúc Thọ Lâm Hà"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Khánh Hòa",
+      "daily_hours": "18:00-05:00",
+      "end": null,
+      "from_cross": null,
+      "note": "Đèo Khánh Lê, cấm đêm 18:00-05:00. Bài không nêu Km đoạn cấm và ngày bắt đầu hiệu lực.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Ông Nguyễn Văn Vinh, Phó Giám đốc Sở Xây dựng tỉnh Khánh Hòa, cho biết để bảo đảm an toàn cho người dân, quốc lộ 27C, đoạn qua đèo Khánh Lê, hiện vẫn cấm phương tiện lưu thông vào ban đêm (từ 18h đến 5h hôm sau).",
+            "Quốc lộ 27C dài hơn 120km, nối Nha Trang (Khánh Hòa) với Đà Lạt (Lâm Đồng)."
+          ],
+          "published": "2026-12-23",
+          "tier": "B",
+          "url": "https://dantri.com.vn/thoi-su/hien-truong-tang-da-nang-hang-tan-roi-xuong-duong-deo-du-troi-khong-mua-20261223214730173.htm"
+        }
+      ],
+      "start": null,
+      "street": "quốc lộ 27C đoạn qua đèo Khánh Lê",
+      "to_cross": null,
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "xã Nam Khánh Vĩnh"
+    },
+    {
+      "allowed_direction": "từ đường Hồ Chí Minh đến đường tránh Huế",
+      "backlog": true,
+      "city": "Huế",
+      "daily_hours": "19:00-05:00",
+      "end": null,
+      "from_cross": "đường Hồ Chí Minh",
+      "note": "Xe sơ mi rơ moóc/xe kéo rơ moóc một chiều ban đêm; có ngoại lệ cấp phép ban ngày đoạn cầu Tuần-cầu Bình Điền.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Theo quy định mới chính thức có hiệu lực từ ngày 15-8, các loại xe sơ mi rơ moóc và xe kéo rơ moóc chỉ được chạy một chiều trên quốc lộ 49 theo hướng từ đường Hồ Chí Minh xuống đường tránh Huế trong khung giờ ban đêm (từ 19h hôm trước đến 5h sáng hôm sau)."
+          ],
+          "published": "2026-08-12",
+          "tier": "B",
+          "url": "https://tuoitre.vn/hue-phan-luong-luu-thong-xe-romooc-de-sua-chua-quoc-lo-49-100260812125952612.htm"
+        }
+      ],
+      "start": "2026-08-15",
+      "street": "quốc lộ 49",
+      "to_cross": "đường tránh Huế",
+      "turn": null,
+      "type": "ONEWAY",
+      "vehicles": [
+        "truck",
+        "coach"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Thanh Hóa",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Km24+987",
+      "note": "Cầu Bái Sim, xã Thanh Kỳ; đường tạm chỉ cho xe tải trọng từ 3,5 tấn trở xuống.",
+      "notice_no": "458/TB-SXD",
+      "sources": [
+        {
+          "evidence": [
+            "Theo phương án của Sở Xây dựng Thanh Hóa, tạm dừng lưu thông đối với người và phương tiện qua cầu Km24+987 trên tuyến Nghi Sơn - Bãi Trành.",
+            "Thời gian thực hiện phân luồng tạm thời từ ngày 9/11/2026 cho đến khi có thông báo mới.",
+            "Do đây là tuyến tránh phục vụ giao thông trong thời gian thi công, ngành chức năng chỉ cho phép các phương tiện có tải trọng từ 3,5 tấn trở xuống lưu thông."
+          ],
+          "published": "2026-11-20",
+          "tier": "B",
+          "url": "https://baoxaydung.vn/thanh-hoa-dap-duong-tam-qua-cau-bai-sim-xe-duoi-35-tan-duoc-luu-thong-192261120152520778.htm"
+        }
+      ],
+      "start": "2026-11-09",
+      "street": "tuyến Nghi Sơn - Bãi Trành (cầu Bái Sim)",
+      "to_cross": "Km24+987",
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "xã Thanh Kỳ"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Quảng Ngãi",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "Bài không nêu hai đầu cầu theo tên đường và ngày mở lại.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Từ 14 giờ ngày 18/10/2026, cầu Trà Khúc 1 (cũ) chính thức dừng lưu thông; đồng thời, các phương tiện bị cấm lưu thông trên một số tuyến đường thuộc phạm vi dự án Cầu Trà Khúc 1 nhằm bảo đảm an toàn giao thông và phục vụ công tác thi công.",
+            "Thời gian bắt đầu thực hiện: Từ 14 giờ 00 phút, ngày 18 tháng 10 năm 2026."
+          ],
+          "published": null,
+          "tier": "A",
+          "url": "https://truongquangtrong.quangngai.gov.vn/tin-tuc/thong-bao-dong-cau-tra-khuc-1-cu-va-cam-luu-thong-tren-mot-so-tuyen-duong-de-phuc-vu-thi-cong-du-an-cau-tra-khuc-12.html"
+        }
+      ],
+      "start": "2026-10-18",
+      "street": "cầu Trà Khúc 1 (cũ)",
+      "to_cross": null,
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "phường Trương Quang Trọng"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Quảng Ngãi",
+      "daily_hours": "06:30-07:30,17:00-18:00",
+      "end": null,
+      "from_cross": null,
+      "note": "Cấm đi thẳng lên cầu Thạch Bích giờ cao điểm mọi ngày; start lấy ngày hoàn thành triển khai 30/10/2026 theo bài hạng A. Cấm đi thẳng qua nút giao (không phải rẽ lên cầu); bản ghi rẽ trái lên cầu tách riêng.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Theo phương án được thống nhất, tại khu vực đầu cầu Thạch Bích sẽ bổ sung hệ thống biển báo cấm tất cả các loại xe lưu thông trên đường Tế Hanh theo hướng Đông – Tây và đường Tôn Đức Thắng theo hướng Tây – Đông đi thẳng và rẽ trái lên cầu Thạch Bích trong các khung giờ cao điểm. Cụ thể, buổi sáng từ 6 giờ 30 phút đến 7 giờ 30 phút, buổi chiều từ 17 giờ đến 18 giờ, áp dụng vào tất cả các ngày trong tuần.",
+            "Theo kế hoạch, các nội dung điều chỉnh, bổ sung hệ thống báo hiệu và tổ chức giao thông nêu trên sẽ được các đơn vị liên quan triển khai, hoàn thành trong ngày 30/10/2026."
+          ],
+          "published": null,
+          "tier": "A",
+          "url": "https://truongquangtrong.quangngai.gov.vn/gioi-thieu/tin-chi-dao-dieu-hanh/dieu-chinh-to-chuc-giao-thong-tren-cau-thach-bich-va-khu-vuc-hai-dau-cau-tu-ngay-30-10-2026.html"
+        }
+      ],
+      "start": "2026-10-30",
+      "street": "đường Tế Hanh",
+      "to_cross": "Tế Hanh",
+      "turn": "đi thẳng sang Tế Hanh bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "phường Trương Quang Trọng"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Quảng Ngãi",
+      "daily_hours": "06:30-07:30,17:00-18:00",
+      "end": null,
+      "from_cross": null,
+      "note": "Cấm rẽ trái lên cầu Thạch Bích giờ cao điểm mọi ngày; start lấy ngày hoàn thành triển khai 30/10/2026 theo bài hạng A.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Theo phương án được thống nhất, tại khu vực đầu cầu Thạch Bích sẽ bổ sung hệ thống biển báo cấm tất cả các loại xe lưu thông trên đường Tế Hanh theo hướng Đông – Tây và đường Tôn Đức Thắng theo hướng Tây – Đông đi thẳng và rẽ trái lên cầu Thạch Bích trong các khung giờ cao điểm. Cụ thể, buổi sáng từ 6 giờ 30 phút đến 7 giờ 30 phút, buổi chiều từ 17 giờ đến 18 giờ, áp dụng vào tất cả các ngày trong tuần.",
+            "Theo kế hoạch, các nội dung điều chỉnh, bổ sung hệ thống báo hiệu và tổ chức giao thông nêu trên sẽ được các đơn vị liên quan triển khai, hoàn thành trong ngày 30/10/2026."
+          ],
+          "published": null,
+          "tier": "A",
+          "url": "https://truongquangtrong.quangngai.gov.vn/gioi-thieu/tin-chi-dao-dieu-hanh/dieu-chinh-to-chuc-giao-thong-tren-cau-thach-bich-va-khu-vuc-hai-dau-cau-tu-ngay-30-10-2026.html"
+        }
+      ],
+      "start": "2026-10-30",
+      "street": "đường Tế Hanh",
+      "to_cross": "cầu Thạch Bích",
+      "turn": "rẽ trái sang cầu Thạch Bích bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "phường Trương Quang Trọng"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Quảng Ngãi",
+      "daily_hours": "06:30-07:30,17:00-18:00",
+      "end": null,
+      "from_cross": null,
+      "note": "Cấm đi thẳng lên cầu Thạch Bích giờ cao điểm mọi ngày; start lấy ngày hoàn thành triển khai 30/10/2026 theo bài hạng A. Cấm đi thẳng qua nút giao (không phải rẽ lên cầu); bản ghi rẽ trái lên cầu tách riêng.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Theo phương án được thống nhất, tại khu vực đầu cầu Thạch Bích sẽ bổ sung hệ thống biển báo cấm tất cả các loại xe lưu thông trên đường Tế Hanh theo hướng Đông – Tây và đường Tôn Đức Thắng theo hướng Tây – Đông đi thẳng và rẽ trái lên cầu Thạch Bích trong các khung giờ cao điểm. Cụ thể, buổi sáng từ 6 giờ 30 phút đến 7 giờ 30 phút, buổi chiều từ 17 giờ đến 18 giờ, áp dụng vào tất cả các ngày trong tuần.",
+            "Theo kế hoạch, các nội dung điều chỉnh, bổ sung hệ thống báo hiệu và tổ chức giao thông nêu trên sẽ được các đơn vị liên quan triển khai, hoàn thành trong ngày 30/10/2026."
+          ],
+          "published": null,
+          "tier": "A",
+          "url": "https://truongquangtrong.quangngai.gov.vn/gioi-thieu/tin-chi-dao-dieu-hanh/dieu-chinh-to-chuc-giao-thong-tren-cau-thach-bich-va-khu-vuc-hai-dau-cau-tu-ngay-30-10-2026.html"
+        }
+      ],
+      "start": "2026-10-30",
+      "street": "đường Tôn Đức Thắng",
+      "to_cross": "Tôn Đức Thắng",
+      "turn": "đi thẳng sang Tôn Đức Thắng bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "phường Trương Quang Trọng"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Quảng Ngãi",
+      "daily_hours": "06:30-07:30,17:00-18:00",
+      "end": null,
+      "from_cross": null,
+      "note": "Cấm rẽ trái lên cầu Thạch Bích giờ cao điểm mọi ngày; start lấy ngày hoàn thành triển khai 30/10/2026 theo bài hạng A.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Theo phương án được thống nhất, tại khu vực đầu cầu Thạch Bích sẽ bổ sung hệ thống biển báo cấm tất cả các loại xe lưu thông trên đường Tế Hanh theo hướng Đông – Tây và đường Tôn Đức Thắng theo hướng Tây – Đông đi thẳng và rẽ trái lên cầu Thạch Bích trong các khung giờ cao điểm. Cụ thể, buổi sáng từ 6 giờ 30 phút đến 7 giờ 30 phút, buổi chiều từ 17 giờ đến 18 giờ, áp dụng vào tất cả các ngày trong tuần.",
+            "Theo kế hoạch, các nội dung điều chỉnh, bổ sung hệ thống báo hiệu và tổ chức giao thông nêu trên sẽ được các đơn vị liên quan triển khai, hoàn thành trong ngày 30/10/2026."
+          ],
+          "published": null,
+          "tier": "A",
+          "url": "https://truongquangtrong.quangngai.gov.vn/gioi-thieu/tin-chi-dao-dieu-hanh/dieu-chinh-to-chuc-giao-thong-tren-cau-thach-bich-va-khu-vuc-hai-dau-cau-tu-ngay-30-10-2026.html"
+        }
+      ],
+      "start": "2026-10-30",
+      "street": "đường Tôn Đức Thắng",
+      "to_cross": "cầu Thạch Bích",
+      "turn": "rẽ trái sang cầu Thạch Bích bị cấm",
+      "type": "TURN_BAN",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "phường Trương Quang Trọng"
+    },
+    {
+      "allowed_direction": "từ Gia Lai đến Đắk Lắk",
+      "backlog": true,
+      "city": "Đắk Lắk",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "Gia Lai",
+      "note": "Đơn nguyên cầu 110 mới Km1667+950 khai thác tạm một chiều Gia Lai -> Đắk Lắk; bài không nêu ngày bắt đầu.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Ban Quản lý dự án đường Hồ Chí Minh gửi văn bản đến UBND tỉnh Đắk Lắk, đề nghị sớm đầu tư hoàn chỉnh một đơn nguyên cầu 110 (Km1667+950) thuộc dự án đầu tư nâng cấp, mở rộng đường Hồ Chí Minh (đoạn Km1667+570 - Km1738+148).",
+            "Ban này cũng có các văn bản đề nghị Phòng Cảnh sát giao thông công an các tỉnh Gia Lai, Đắk Lắk hỗ trợ việc đảm bảo an toàn giao thông trong thời gian thông cầu, để khai thác tạm đơn nguyên cầu 110 (mới) thông xe một chiều theo hướng Bắc - Nam từ Gia Lai đi Đắk Lắk."
+          ],
+          "published": "2026-12-03",
+          "tier": "B",
+          "url": "https://tuoitre.vn/de-nghi-dak-lak-som-hoan-thien-cau-110-noi-voi-gia-lai-100261203155234645.htm"
+        }
+      ],
+      "start": null,
+      "street": "cầu 110 (đơn nguyên mới)",
+      "to_cross": "Đắk Lắk",
+      "turn": null,
+      "type": "ONEWAY",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": null
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Đồng Nai",
+      "daily_hours": "05:00-22:00",
+      "end": null,
+      "from_cross": null,
+      "note": "Đường Bùi Hữu Nghĩa (tỉnh lộ 16), phường Biên Hòa; xe tải từ 5 tấn cấm 05:00-22:00. Bài không nêu hai đầu đoạn.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Từ ngày 1-12, xe tải trên 5 tấn từ hướng TP.HCM không được đi vào đường Bùi Hữu Nghĩa, phường Biên Hòa, tỉnh Đồng Nai.",
+            "Cụ thể, phường Biên Hòa cho biết từ sáng 1-12, phường cấm xe tải trên 5 tấn trở lên đi vào đường Bùi Hữu Nghĩa trong khung giờ 5h - 22h hằng ngày.",
+            "Ông Phong cho biết sau khi tuyên truyền, hiện tất cả các đầu đường giao cắt và trên 16 tuyến đường nhánh dẫn vào đường Bùi Hữu Nghĩa đã được lắp đặt biển báo cấm xe tải có khối lượng chuyên chở cho phép từ 5 tấn trở lên đi vào khung giờ 5h - 22h."
+          ],
+          "published": "2025-11-30",
+          "tier": "B",
+          "url": "https://tuoitre.vn/print/dong-nai-chong-ket-xe-cam-xe-tai-tren-5-tan-vao-duong-bui-huu-nghia-trong-ngay-20251130141127435.htm"
+        }
+      ],
+      "start": "2025-12-01",
+      "street": "Bùi Hữu Nghĩa",
+      "to_cross": null,
+      "turn": null,
+      "type": "VEHICLE_BAN",
+      "vehicles": [
+        "truck"
+      ],
+      "ward_or_district": "phường Biên Hòa"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "TP.HCM",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": "phường Tân Khánh",
+      "note": "Cầu Khánh Vân hiện hữu đóng cả hai hướng, xe đi 2 cầu tạm song song; mô hình cầu tạm, bài không nêu ngày kết thúc.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Ngày 7.12, theo UBND phường Tân Hiệp (TPHCM), để phục vụ thi công lắp đặt cống thoát nước thuộc dự án nạo vét, gia cố suối Cái (đoạn từ cầu Thợ Ụt đến sông Đồng Nai), Ban Quản lý dự án đầu tư xây dựng Hạ tầng đô thị TPHCM đã thông báo kế hoạch rào chắn và tổ chức phân luồng giao thông tại khu vực cầu Khánh Vân (đường ĐT 747B).",
+            "Theo đó, từ ngày 9.12.2026, cơ quan chức năng sẽ rào chắn, cấm lưu thông tất cả các phương tiện đi qua cầu Khánh Vân hiện hữu theo cả hai hướng.",
+            "Các phương tiện di chuyển qua 2 cầu tạm được bố trí song song (cách cầu Khánh Vân hiện hữu 18 m về phía trái và phía phải tuyến)."
+          ],
+          "published": "2026-12-07",
+          "tier": "B",
+          "url": "https://laodong.vn/xa-hoi/phan-luong-giao-thong-qua-cau-khanh-van-o-tphcm-de-lap-dat-cong-thoat-nuoc-1812928.ldo"
+        }
+      ],
+      "start": "2026-12-09",
+      "street": "ĐT.747B",
+      "to_cross": "phường Tân Hiệp",
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "phường Tân Hiệp / phường Tân Khánh"
+    },
+    {
+      "allowed_direction": null,
+      "backlog": true,
+      "city": "Vĩnh Long",
+      "daily_hours": null,
+      "end": null,
+      "from_cross": null,
+      "note": "Cầu Mỏ Cày cũ Km30+456 QL60, xã Mỏ Cày; xe đi cầu Mỏ Cày mới/tuyến tránh. Bài không nêu hai đầu đoạn theo tên đường.",
+      "notice_no": null,
+      "sources": [
+        {
+          "evidence": [
+            "Từ 6h ngày 20-9, cầu Mỏ Cày trên quốc lộ 60, thuộc tỉnh Vĩnh Long, sẽ ngưng giao thông hoàn toàn để phục vụ tháo dỡ, xây dựng cầu mới.",
+            "Theo đó, từ 6h ngày 20-9, cắt hoàn toàn giao thông đối với người đi bộ và các xe cộ đường bộ qua cầu Mỏ Cày (xã Mỏ Cày, tỉnh Vĩnh Long). Thời gian cắt kéo dài đến khi hoàn thành xây dựng cầu mới.",
+            "Trong thời gian này, người dân và xe cộ được điều chỉnh lưu thông qua cầu Mỏ Cày mới kết nối với quốc lộ 60 hoặc tuyến tránh quốc lộ 60 qua cầu Mỏ Cày 2."
+          ],
+          "published": "2026-09-17",
+          "tier": "B",
+          "url": "https://tuoitre.vn/ngung-giao-thong-cau-mo-cay-tu-ngay-20-9-nguoi-dan-di-lai-nhu-the-nao-100260917162138059.htm"
+        }
+      ],
+      "start": "2026-09-20",
+      "street": "Quốc lộ 60",
+      "to_cross": null,
+      "turn": null,
+      "type": "ROAD_CLOSED",
+      "vehicles": [
+        "all"
+      ],
+      "ward_or_district": "xã Mỏ Cày"
     }
   ]
 }
