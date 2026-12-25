@@ -3,6 +3,10 @@
 Kho này đăng tệp overlay phân luồng giao thông đường bộ Việt Nam, cập nhật mỗi sáng.
 Muse trích từ thông báo chính thức và báo lớn, kiểm bằng chứng nguyên văn, gắn đoạn đường vào dữ liệu OpenStreetMap, xếp mức áp dụng, rồi đăng ở đây. Kho chỉ chứa tệp tĩnh — không có máy chủ nào chạy trong kho này.
 
+## Cập nhật lần cuối
+
+- 2026-12-25: quét backlog toàn quốc 34 tỉnh/thành; áp luật mới của chủ dự án (lệnh cấm HARD lên main đúng ngày hiệu lực, NEW_ROAD_OPEN qua cổng hằng tuần, lệnh cấm không ngày kết thúc không tự gỡ). Tuần chạy bóng đầu tiên đã xong từ 2026-11-26.
+
 ## Tệp Lane / VPS đọc
 
 `active.json` ở nhánh `main` — địa chỉ cố định:
@@ -12,21 +16,23 @@ https://raw.githubusercontent.com/ngnhan1399/Lane-map/main/active.json
 ```
 
 - `active.json` chỉ chứa các bản ghi đang hiệu lực hôm nay, mức `HARD` và `SOFT`.
-- Trong tuần chạy bóng đầu tiên, `active.json` trên `main` giữ `"records": []`; bản thật nằm ở nhánh `shadow`.
+- Lệnh cấm (`ONEWAY`, `TURN_BAN`, `ROAD_CLOSED`, `VEHICLE_BAN`) mức HARD đã qua kiểm hướng được đăng lên `main` đúng ngày hiệu lực. `NEW_ROAD_OPEN` ở nhánh `shadow` tới cổng đánh giá hằng tuần.
+- Lệnh cấm không có ngày kết thúc không tự gỡ theo thời gian; chỉ gỡ khi có tin bãi bỏ, đường mở lại mức HARD, hoặc OpenStreetMap đã cập nhật đúng. `NEW_ROAD_OPEN` giữ tới khi OpenStreetMap đã mở đường đó.
 
 ## Cấu trúc
 
-| Đường dẫn | Nội dung |
-|---|---|
-| `active.json` | Tập bản ghi đang hiệu lực (khuôn version 1) |
-| `days/YYYY-MM-DD.json` | Ảnh chụp `active.json` từng ngày, để quay về |
-| `inbox/YYYY-MM-DD.json` | Bản ghi thô Muse trích trong ngày |
-| `matched/YYYY-MM-DD.json` | Kết quả kiểm bằng chứng + gắn bản đồ, kèm lý do loại |
-| `logs/YYYY-MM-DD.md` | Nhật ký ngày |
+| Đường dẫn | Nhánh | Nội dung |
+|---|---|---|
+| `active.json` | `main` + `shadow` | Tập bản ghi đang hiệu lực (khuôn version 1) |
+| `days/YYYY-MM-DD.json` | `shadow` | Ảnh chụp `active.json` từng ngày, để quay về |
+| `inbox/YYYY-MM-DD.json` | `shadow` | Bản ghi thô Muse trích trong ngày |
+| `matched/YYYY-MM-DD.json` | `shadow` | Kết quả kiểm bằng chứng + gắn bản đồ, kèm lý do loại |
+| `logs/YYYY-MM-DD.md` | `shadow` | Nhật ký ngày |
+| `pending.md` | `main` + `shadow` | Danh sách chờ chủ dự án quyết, mỗi mục một dòng |
 
 ## Khuôn bản ghi (tóm tắt)
 
-Mỗi bản ghi gồm: `id`, `city`, `type` (`ONEWAY | ROAD_CLOSED | TURN_BAN | VEHICLE_BAN | NEW_ROAD_OPEN | ROAD_REOPENED`), `level` (`HARD | SOFT`), `vehicles`, `start`, `end`, `daily_hours`, `street`, `from_cross`, `to_cross`, `geometry` (đường gấp khúc `[lat, lon]` từ `from_cross` sang `to_cross`, điểm cách nhau ≤ 30 m), `banned` (`forward | backward | both | null`), `turn` (chỉ với `TURN_BAN`), `osm_knows`, `first_seen`, `last_seen`, `source`.
+Mỗi bản ghi gồm: `id`, `city`, `type` (`ONEWAY | ROAD_CLOSED | TURN_BAN | VEHICLE_BAN | NEW_ROAD_OPEN | ROAD_REOPENED`), `level` (`HARD | SOFT`), `vehicles`, `start`, `end`, `daily_hours`, `street`, `from_cross`, `to_cross`, `geometry` (đường gấp khúc `[lat, lon]` từ `from_cross` sang `to_cross`, điểm cách nhau ≤ 30 m), `banned` (`forward | backward | both | null`), `turn` (chỉ với `TURN_BAN`), `osm_knows`, `first_seen`, `last_seen`, `source` (nguồn chính) và `sources` (mảng đủ các nguồn làm căn cứ xếp mức).
 
 ## Ghi công và giấy phép
 
