@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T09:46:15+07:00",
-  "osm_date": "2026-12-24",
+  "generated_at": "2026-12-28T05:17:42+07:00",
+  "osm_date": "2026-12-26",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
     {
@@ -308,7 +308,7 @@
       "turn": null,
       "osm_knows": true,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-28",
       "source": {
         "url": "https://tuoitre.vn/print/13-tuyen-buyt-doi-lo-trinh-de-lam-duong-khu-dai-hoc-quoc-gia-tphcm-va-metro-ben-thanh-tham-luong-100261106134213697.htm",
         "tier": "B",
@@ -841,7 +841,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-28",
       "source": {
         "url": "https://tuoitre.vn/print/tu-28-11-mot-doan-duong-truong-chinh-thanh-mot-chieu-de-thi-cong-metro-so-2-ben-thanh-tham-luong-100261123182034581.htm",
         "tier": "B",
@@ -983,7 +983,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-28",
       "source": {
         "url": "https://tuoitre.vn/print/tu-28-11-mot-doan-duong-truong-chinh-thanh-mot-chieu-de-thi-cong-metro-so-2-ben-thanh-tham-luong-100261123182034581.htm",
         "tier": "B",
@@ -1113,7 +1113,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-28",
       "source": {
         "url": "https://tuoitre.vn/print/tu-28-11-mot-doan-duong-truong-chinh-thanh-mot-chieu-de-thi-cong-metro-so-2-ben-thanh-tham-luong-100261123182034581.htm",
         "tier": "B",
@@ -1291,7 +1291,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-28",
       "source": {
         "url": "https://tuoitre.vn/print/tu-28-11-mot-doan-duong-truong-chinh-thanh-mot-chieu-de-thi-cong-metro-so-2-ben-thanh-tham-luong-100261123182034581.htm",
         "tier": "B",
@@ -1422,7 +1422,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-28",
       "source": {
         "url": "https://tuoitre.vn/print/tu-28-11-mot-doan-duong-truong-chinh-thanh-mot-chieu-de-thi-cong-metro-so-2-ben-thanh-tham-luong-100261123182034581.htm",
         "tier": "B",
