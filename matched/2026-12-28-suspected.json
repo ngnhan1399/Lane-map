@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-28",
+  "kind": "suspected_finished_monday",
+  "source_url": "https://route.wriline.com/candidates/suspected-finished.json",
+  "list_generated_at": "2026-12-19T20:40:19+00:00",
+  "total": 262,
+  "newly_paved": 119,
+  "paved_since_before": 143,
+  "new_items": 0,
+  "checked_this_run": 0,
+  "confirmed_new": 0,
+  "new_records": [],
+  "skip_confirmed": 33,
+  "skip_no_news_not_due": 229,
+  "no_news_oldest_checked_date": "2026-11-30",
+  "no_news_oldest_age_days": 28,
+  "recheck_rule": "no_news > 28 days",
+  "recheck_due": 0,
+  "osm_date": "2026-12-26",
+  "osm_already_normal": [
+    {
+      "way_id": 771909991,
+      "name": "Phố Dương Đình Nghệ kéo dài",
+      "record_id": "hanoi-new-road-open-duong-dinh-nghe-keo-dai-w771909991",
+      "osm_tags": {
+        "highway": "primary",
+        "lanes": "4",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "action": "removed_from_shadow_and_main_retired_osm_already_open"
+    }
+  ],
+  "state_bookkeeping_osm_already_normal": [
+    873057537,
+    1545671974
+  ],
+  "new_road_open_ways_checked_in_osm": 33,
+  "still_construction": 32,
+  "osm_suggestions": [],
+  "position_misses": [],
+  "downgraded_soft": []
+}
