@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T05:17:42+07:00",
+  "generated_at": "2026-12-28T05:34:35+07:00",
   "osm_date": "2026-12-26",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
@@ -2437,120 +2437,6 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-08-25"
-        }
-      ]
-    },
-    {
-      "id": "hanoi-new-road-open-duong-dinh-nghe-keo-dai-w771909991",
-      "city": "Hà Nội",
-      "type": "NEW_ROAD_OPEN",
-      "level": "HARD",
-      "vehicles": [
-        "all"
-      ],
-      "start": "2026-10-10",
-      "end": null,
-      "daily_hours": null,
-      "street": "Phố Dương Đình Nghệ kéo dài",
-      "from_cross": "Dịch Vọng",
-      "to_cross": "Dương Đình Nghệ",
-      "geometry": [
-        [
-          21.029847,
-          105.795683
-        ],
-        [
-          21.030016,
-          105.7957455
-        ],
-        [
-          21.030185,
-          105.795808
-        ],
-        [
-          21.0304247,
-          105.7959158
-        ],
-        [
-          21.0306643,
-          105.7960236
-        ],
-        [
-          21.030904,
-          105.7961314
-        ],
-        [
-          21.0311437,
-          105.7962392
-        ],
-        [
-          21.0313833,
-          105.796347
-        ],
-        [
-          21.031623,
-          105.7964548
-        ],
-        [
-          21.0318627,
-          105.7965626
-        ],
-        [
-          21.0321023,
-          105.7966704
-        ],
-        [
-          21.032342,
-          105.7967782
-        ],
-        [
-          21.0325817,
-          105.796886
-        ],
-        [
-          21.0328213,
-          105.7969938
-        ],
-        [
-          21.033061,
-          105.7971016
-        ],
-        [
-          21.0333007,
-          105.7972094
-        ],
-        [
-          21.0335403,
-          105.7973172
-        ],
-        [
-          21.03378,
-          105.797425
-        ]
-      ],
-      "banned": null,
-      "turn": null,
-      "osm_knows": false,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "source": {
-        "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
-        "tier": "B",
-        "notice_no": null,
-        "published": "2026-11-13"
-      },
-      "sources": [
-        {
-          "url": "https://laodong.vn/giao-thong/ha-noi-vanh-dai-25-thong-xe-ky-thuat-nhieu-nut-giao-van-un-tac-gio-cao-diem-1799322.ldo",
-          "tier": "B",
-          "notice_no": null,
-          "published": "2026-11-13"
-        },
-        {
-          "url": "https://dantri.com.vn/bat-dong-san/ba-tuyen-vanh-dai-ha-noi-tang-toc-thi-cong-truoc-them-apec-2027-20261128113807138.htm",
-          "tier": "B",
-          "notice_no": null,
-          "published": "2026-11-28"
         }
       ]
     },
