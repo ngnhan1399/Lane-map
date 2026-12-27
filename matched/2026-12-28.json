@@ -1,0 +1,202 @@
+{
+  "run_date": "2026-12-28",
+  "today": "2026-12-28",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Hà Nội",
+        "daily_hours": null,
+        "end": "2027-01-10",
+        "from_cross": "Nam Dư",
+        "note": "TB 2045/TB-SXD 26/12/2026: cam ca hai chieu duong Linh Nam doan pho Nam Du den ngo 419A, 27/12/2026-10/1/2027, thi cong nang cap mo rong (Vanh dai 2,5). Xe thi cong/uu tien/dan trong pham vi cong truong duoc ra vao theo huong dan.",
+        "notice_no": "2045/TB-SXD",
+        "sources": [
+          {
+            "evidence": [
+              "Cụ thể, thành phố cấm tất cả các phương tiện lưu thông theo cả hai chiều trên đường Lĩnh Nam, đoạn từ phố Nam Dư đến ngõ 419A.",
+              "Theo Thông báo số 2045/TB-SXD ngày 26/12/2026 của Sở Xây dựng thành phố Hà Nội do Phó Giám đốc Đỗ Việt Hải ký ban hành, việc điều chỉnh tổ chức giao thông được thực hiện trên cơ sở đề nghị của Ủy ban nhân dân phường Vĩnh Hưng và thống nhất liên ngành, nhằm phục vụ thi công hạng mục nền, mặt đường Lĩnh Nam thuộc đoạn tuyến Vành đai 2,5."
+            ],
+            "published": "2026-12-26",
+            "tier": "B",
+            "url": "https://nhandan.vn/ha-noi-dieu-chinh-to-chuc-giao-thong-duong-linh-nam-tu-ngay-2712-post1013491.html"
+          },
+          {
+            "evidence": [
+              "Từ ngày 27/12/2026 đến hết ngày 10/1/2027, các phương tiện bị cấm lưu thông cả hai chiều trên đường Lĩnh Nam, đoạn từ phố Nam Dư đến ngõ 419A, để phục vụ thi công dự án nâng cấp, mở rộng đường Lĩnh Nam theo quy hoạch."
+            ],
+            "published": "2026-12-26",
+            "tier": "B",
+            "url": "https://vov.vn/xa-hoi/tu-2712-ha-noi-cam-phuong-tien-luu-thong-tren-mot-doan-duong-linh-nam-post1801445.vov"
+          },
+          {
+            "evidence": [
+              "Từ ngày 27-12-2026 đến hết ngày 10-1-2027, các phương tiện bị cấm lưu thông cả hai chiều trên đường Lĩnh Nam, đoạn từ phố Nam Dư đến ngõ 419A, để phục vụ thi công dự án nâng cấp, mở rộng đường Lĩnh Nam theo quy hoạch."
+            ],
+            "published": "2026-12-26",
+            "tier": "B",
+            "url": "https://hanoimoi.vn/ha-noi-cam-phuong-tien-luu-thong-tren-mot-doan-duong-linh-nam-tu-ngay-27-12-1772704.html"
+          }
+        ],
+        "start": "2026-12-27",
+        "street": "Lĩnh Nam",
+        "to_cross": "Ngõ 419A",
+        "turn": null,
+        "type": "ROAD_CLOSED",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": "Vĩnh Hưng"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://nhandan.vn/ha-noi-dieu-chinh-to-chuc-giao-thong-duong-linh-nam-tu-ngay-2712-post1013491.html",
+            "tier": "B"
+          },
+          {
+            "url": "https://vov.vn/xa-hoi/tu-2712-ha-noi-cam-phuong-tien-luu-thong-tren-mot-doan-duong-linh-nam-post1801445.vov",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "cross_not_found:Ngõ 419A",
+      "level": "REJECT",
+      "level_reason": "cross_not_found:Ngõ 419A"
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Cao Bằng",
+        "daily_hours": null,
+        "end": "2027-01-08",
+        "from_cross": null,
+        "note": "Quet sau Cao Bang: phan luong tam thoi duong tinh 216 doan Binh Lang - Quoc lo 34, 27/12/2026-8/1/2027; doan thi cong Km0+067,36-Km0+213,73 khong dam bao cho xe 4 banh, xe di vong qua Km32+00 cho Thanh Long - duong di Trieu Nguyen. Doan ghi theo Km, chi 1 nguon B, mo hinh Km chua co.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Ngày 26.12, thông tin từ Sở Xây dựng, đơn vị đã ban hành thông báo về việc phân luồng giao thông tạm thời trên đường tỉnh 216 (đoạn Bình Lãng - Quốc lộ 34) nhằm phục vụ thi công sửa chữa đột xuất các vị trí hư hỏng do ảnh hưởng của thiên tai.",
+              "Để bảo đảm an toàn giao thông và chất lượng công trình, từ ngày 27.12.2026 đến ngày 8.1.2027, Sở Xây dựng tổ chức phân luồng giao thông tạm thời theo lộ trình cụ thể:"
+            ],
+            "published": "2026-12-26",
+            "tier": "B",
+            "url": "https://laodong.vn/xa-hoi/cao-bang-phan-luong-giao-thong-tam-thoi-tren-duong-tinh-216-1823305.ldo"
+          }
+        ],
+        "start": "2026-12-27",
+        "street": "Đường tỉnh 216",
+        "to_cross": null,
+        "turn": null,
+        "type": "ROAD_CLOSED",
+        "vehicles": [
+          "car",
+          "truck",
+          "coach"
+        ],
+        "ward_or_district": "Thông Nông - Nguyên Bình"
+      },
+      "evidence": {
+        "valid_sources": [],
+        "field_checks": {},
+        "reject_reason": "evidence_not_found"
+      },
+      "match": null,
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "evidence_not_found"
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Thái Nguyên",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": null,
+        "note": "Thong xe ky thuat cau Gia Bay sang 27/12/2026, van duy tri rao chan hai dau cau, truoc mat chi mo duong dan phia Bac Kan, hoan thanh cham nhat trua 31/12/2026. Chua xac nhan cho xe luu thong qua cau; nguon tim thay ngoai whitelist. Khong lap NEW_ROAD_OPEN.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Sáng 27-12, tỉnh Thái Nguyên tổ chức Lễ thông xe kỹ thuật Dự án xây dựng mới cầu Gia Bảy sau gần 11 tháng thi công."
+            ],
+            "published": "2026-12-27",
+            "tier": null,
+            "url": "https://baothainguyen.vn/cau-gia-bay-chinh-thuc-thong-xe-ky-thuat-sau-gan-11-thang-thi-cong"
+          }
+        ],
+        "start": "2026-12-27",
+        "street": "Cầu Gia Bảy",
+        "to_cross": null,
+        "turn": null,
+        "type": "NEW_ROAD_OPEN",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": "Phan Đình Phùng - Linh Sơn"
+      },
+      "evidence": {
+        "valid_sources": [],
+        "field_checks": {},
+        "reject_reason": "evidence_not_found"
+      },
+      "match": null,
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "evidence_not_found"
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": true,
+        "city": "An Giang",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": "Cầu Phú Thạnh",
+        "note": "Quet sau An Giang (backlog tu 19/11/2026): UBND xa Phu Huu thong bao cam nguoi va moi phuong tien tren tuyen duong xa doan cau Phu Thanh den UBND xa Phu Huu do sat lo, chua thay tin mo lai. Chi tim thay vietnamplus.vn ngoai whitelist (Nhan Dan chi thay o trang muc, chua lay duoc URL bai); duong xa khong ten ro trong OSM.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Theo Ủy ban Nhân dân xã Phú Hữu, tỉnh An Giang, tối 18/11, tuyến đường từ cầu Phú Thạnh đến Ủy ban Nhân dân xã Phú Hữu xảy ra sạt lở, sụp lún tại 4 vị trí với tổng chiều dài khoảng 190m, gây hư hỏng nền, mặt đường và ảnh hưởng đến việc đi lại của người dân; trong đó ba vị trí đầu sạt lở có chiều dài lần lượt khoảng 40m, 50m và 40m, phạm vi sạt lở lấn vào mặt đường nhựa từ 0,5-1,5m."
+            ],
+            "published": "2026-11-19",
+            "tier": null,
+            "url": "https://www.vietnamplus.vn/an-giang-sat-lo-tuyen-duong-vao-trung-tam-hanh-chinh-xa-phu-huu-post1149482.vnp"
+          }
+        ],
+        "start": "2026-11-19",
+        "street": "Đường xã Phú Hữu",
+        "to_cross": "Ủy ban nhân dân xã Phú Hữu",
+        "turn": null,
+        "type": "ROAD_CLOSED",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": "Phú Hữu"
+      },
+      "evidence": {
+        "valid_sources": [],
+        "field_checks": {},
+        "reject_reason": "evidence_not_found"
+      },
+      "match": null,
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "evidence_not_found"
+    }
+  ]
+}
