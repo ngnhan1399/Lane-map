@@ -5,6 +5,7 @@ Muse trích từ thông báo chính thức và báo lớn, kiểm bằng chứng
 
 ## Cập nhật lần cuối
 
+- 2026-12-30: cụm ngã sáu Máy Tơ Hải Phòng (TB 891/TB-SXD, từ 29/12/2026) thêm 3 SOFT ở shadow (Máy Tơ một chiều ô tô, 2 cấm rẽ trái giờ cao điểm Điện Biên Phủ/Đà Nẵng; Võ Thị Sáu/Trần Khánh Dư REJECT chờ nguồn/nút giao, xem pending.md); Vành đai 3 TP.HCM 17 km trên cao đã khai thác 28/12 nhưng OSM đã là motorway đúng hạn chế giai đoạn 1 nên không lập bản vá; quét sâu Hưng Yên, Lạng Sơn, Ninh Bình, Sơn La; OSM 2026-12-28.
 - 2026-12-28 (nghi vấn thông xe thứ Hai): danh sách nghi vấn chưa tạo lại (262 mục, bản 19/12), 0 mục mới/0 mục đến hạn kiểm lại; OSM đã mở Phố Dương Đình Nghệ kéo dài (way 771909991) nên gỡ bản ghi NEW_ROAD_OPEN khỏi main+shadow, ghi retired.json; OSM 2026-12-26.
 - 2026-12-28: đồng bộ bản ghi đèo Khánh Lê (QL27C, HARD cấm mọi phương tiện 18:00–05:00) chủ dự án thêm trên main 27/12 vào shadow; Lĩnh Nam TB 2045 đóng cả hai chiều Nam Dư → ngõ 419A chưa đăng vì OSM không có ngõ 419A (pending.md); quét sâu An Giang, Cao Bằng, Cà Mau, Hà Tĩnh không bản ghi mới; Vành đai 3 TP.HCM thông xe 9h 28/12 kiểm lại lượt sau; OSM 2026-12-26.
 - 2026-12-26: Quán Sứ (Hà Nội) TB 2035/TB-SXD một chiều mọi phương tiện Trần Hưng Đạo → Lý Thường Kiệt từ 25/12/2026, cập nhật bản ghi HARD trên main + shadow; QL1A nút giao Olympic rào chắn theo Km từ 26/12 chưa đăng chờ mô hình đoạn Km (pending.md); quét sâu Nghệ An, Bắc Ninh, Tây Ninh, Đồng Tháp không bản ghi mới; OSM 2026-12-24.
