@@ -1,6 +1,6 @@
 # Quét sâu theo tỉnh/thành — Lane Maps
 
-Mỗi ngày quét sâu thêm 3–4 tỉnh trong nhóm chưa quét sâu, cập nhật bảng này trong nhật ký ngày. Ưu tiên tiếp theo: Hưng Yên, Lạng Sơn, Ninh Bình, Sơn La, Tuyên Quang (28/12 đã quét sâu An Giang, Cao Bằng, Cà Mau, Hà Tĩnh).
+Mỗi ngày quét sâu thêm 3–4 tỉnh trong nhóm chưa quét sâu, cập nhật bảng này trong nhật ký ngày. Ưu tiên tiếp theo: Tuyên Quang, rồi luân phiên các tỉnh quét sâu từ 25/12 (30/12 đã quét sâu Hưng Yên, Lạng Sơn, Ninh Bình, Sơn La).
 
 | Tỉnh/thành | Ngày quét sâu gần nhất |
 |---|---|
@@ -13,21 +13,21 @@ Mỗi ngày quét sâu thêm 3–4 tỉnh trong nhóm chưa quét sâu, cập nh
 | Huế | 2026-12-25 |
 | Hà Nội | 2026-12-25 |
 | Hà Tĩnh | 2026-12-28 |
-| Hưng Yên | chưa quét sâu (quét nông 2026-12-25) |
+| Hưng Yên | 2026-12-30 |
 | Hải Phòng | 2026-12-25 |
 | Hồ Chí Minh | 2026-12-25 |
 | Khánh Hòa | 2026-12-25 |
 | Lai Châu | 2026-12-25 |
 | Lào Cai | 2026-12-25 |
 | Lâm Đồng | 2026-12-25 |
-| Lạng Sơn | chưa quét sâu (quét nông 2026-12-25) |
+| Lạng Sơn | 2026-12-30 |
 | Nghệ An | 2026-12-26 |
-| Ninh Bình | chưa quét sâu (quét nông 2026-12-25) |
+| Ninh Bình | 2026-12-30 |
 | Phú Thọ | 2026-12-25 |
 | Quảng Ngãi | 2026-12-25 |
 | Quảng Ninh | 2026-12-25 |
 | Quảng Trị | 2026-12-25 |
-| Sơn La | chưa quét sâu (quét nông 2026-12-25) |
+| Sơn La | 2026-12-30 |
 | Thanh Hóa | 2026-12-25 |
 | Thái Nguyên | 2026-12-25 |
 | Tuyên Quang | chưa quét sâu (quét nông 2026-12-25) |

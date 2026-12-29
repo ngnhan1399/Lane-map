@@ -1,0 +1,626 @@
+{
+  "run_date": "2026-12-30",
+  "today": "2026-12-30",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": "từ Nguyễn Trãi đến Ngã Sáu Máy Tơ",
+        "backlog": false,
+        "city": "Hải Phòng",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": "Máy Tơ",
+        "note": "TB 891/TB-SXD 25/12/2026 Hai Phong, ap dung 29/12/2026 den khi co thong bao thay the, thi cong cau Nguyen Trai. Bao Hai Phong (ngoai whitelist) khop chi tiet; VOV Giao thong tom tat. Vo Thi Sau toan tuyen mot chieu tat ca phuong tien theo Lao Dong/Bao Hai Phong; VOV chi noi o to nen vehicles=car (phan chung ca hai nguon B). to_cross Dien Bien Phu la nhanh tai nga sau May To. Hinh hoc: dau Nguyen Trai cua Vo Thi Sau trung nut voi pho May To, dau nga sau May To gan nhanh Da Nang; dung hai moc giao cat nay de tranh doan 0m.",
+        "notice_no": "891/TB-SXD",
+        "sources": [
+          {
+            "url": "https://laodong.vn/xa-hoi/tu-2912-hai-phong-dieu-chinh-giao-thong-nhieu-tuyen-duong-quanh-cau-nguyen-trai-1823080.ldo",
+            "tier": "B",
+            "published": "2026-12-26",
+            "evidence": [
+              "Theo thông báo của Sở Xây dựng, phương án phân luồng giao thông tạm thời được áp dụng từ ngày 29.12 đến khi có thông báo thay thế.",
+              "Trên đường Võ Thị Sáu (toàn tuyến), tổ chức giao thông một chiều đối với tất cả các loại phương tiện theo hướng từ đường Nguyễn Trãi đến Ngã Sáu Máy Tơ."
+            ]
+          },
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B",
+            "published": "2026-12-29",
+            "evidence": [
+              "Theo Sở Xây dựng Hải Phòng, từ hôm nay 29/12, khu vực ngã sáu Máy Tơ sẽ điều chỉnh giao thông tạm thời đến khi có thông báo thay thế.",
+              "Cụ thể, trên toàn tuyến Võ Thị Sáu, ô tô chỉ được lưu thông một chiều từ đường Nguyễn Trãi đến ngã sáu Máy Tơ; hai đường gom cầu Nguyễn Trãi chỉ lưu thông một chiều mỗi bên.",
+              "Đặc biệt, trong 2 khung giờ cao điểm 6h-8h và 16h30-18h30 hằng ngày sẽ cấm ô tô rẽ trái từ đường Điện Biên Phủ vào đường Trần Khánh Dư và từ đường Đà Nẵng vào đường Phạm Minh Đức."
+            ]
+          }
+        ],
+        "start": "2026-12-29",
+        "street": "Võ Thị Sáu",
+        "to_cross": "Trần Khánh Dư",
+        "turn": null,
+        "type": "ONEWAY",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": "Ngô Quyền"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "allowed_direction_dest": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "no_intersection:Trần Khánh Dư",
+      "level": "REJECT",
+      "level_reason": "no_intersection:Trần Khánh Dư"
+    },
+    {
+      "record": {
+        "allowed_direction": "từ Ngã Sáu Máy Tơ đến Lê Thánh Tông",
+        "backlog": false,
+        "city": "Hải Phòng",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": "Võ Thị Sáu",
+        "note": "TB 891/TB-SXD 25/12/2026 Hai Phong, ap dung 29/12/2026 den khi co thong bao thay the, thi cong cau Nguyen Trai. Bao Hai Phong (ngoai whitelist) khop chi tiet; VOV Giao thong tom tat. Tran Khanh Du toan tuyen o to mot chieu nga sau May To -> Le Thanh Tong; phuong tien khac hai chieu. from_cross Vo Thi Sau tai nga sau.",
+        "notice_no": "891/TB-SXD",
+        "sources": [
+          {
+            "url": "https://laodong.vn/xa-hoi/tu-2912-hai-phong-dieu-chinh-giao-thong-nhieu-tuyen-duong-quanh-cau-nguyen-trai-1823080.ldo",
+            "tier": "B",
+            "published": "2026-12-26",
+            "evidence": [
+              "Theo thông báo của Sở Xây dựng, phương án phân luồng giao thông tạm thời được áp dụng từ ngày 29.12 đến khi có thông báo thay thế. Cụ thể, trên đường Trần Khánh Dư (toàn tuyến), tổ chức giao thông một chiều đối với xe ô tô theo hướng từ Ngã Sáu Máy Tơ đi đường Lê Thánh Tông; các phương tiện khác lưu thông hai chiều."
+            ]
+          },
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B",
+            "published": "2026-12-29",
+            "evidence": [
+              "Theo Sở Xây dựng Hải Phòng, từ hôm nay 29/12, khu vực ngã sáu Máy Tơ sẽ điều chỉnh giao thông tạm thời đến khi có thông báo thay thế.",
+              "Đối với đường Trần Khánh Dư và đường Máy Tơ, ô tô chỉ được phép lưu thông 1 chiều, các phương tiện khác vẫn đi hai chiều."
+            ]
+          }
+        ],
+        "start": "2026-12-29",
+        "street": "Trần Khánh Dư",
+        "to_cross": "Lê Thánh Tông",
+        "turn": null,
+        "type": "ONEWAY",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": "Ngô Quyền"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": false,
+          "to_cross": false,
+          "allowed_direction_dest": false,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": false
+        },
+        "reject_reason": "evidence_fields_missing:from_cross,to_cross,allowed_direction_dest,core_single_article"
+      },
+      "match": null,
+      "match_error": null,
+      "level": "REJECT",
+      "level_reason": "evidence_fields_missing:from_cross,to_cross,allowed_direction_dest,core_single_article"
+    },
+    {
+      "record": {
+        "allowed_direction": "từ Nguyễn Trãi đến Trần Khánh Dư",
+        "backlog": false,
+        "city": "Hải Phòng",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": "Nguyễn Trãi",
+        "note": "TB 891/TB-SXD 25/12/2026 Hai Phong, ap dung 29/12/2026 den khi co thong bao thay the, thi cong cau Nguyen Trai. Bao Hai Phong (ngoai whitelist) khop chi tiet; VOV Giao thong tom tat. May To doan Nguyen Trai -> Tran Khanh Du o to mot chieu.",
+        "notice_no": "891/TB-SXD",
+        "sources": [
+          {
+            "url": "https://laodong.vn/xa-hoi/tu-2912-hai-phong-dieu-chinh-giao-thong-nhieu-tuyen-duong-quanh-cau-nguyen-trai-1823080.ldo",
+            "tier": "B",
+            "published": "2026-12-26",
+            "evidence": [
+              "Theo thông báo của Sở Xây dựng, phương án phân luồng giao thông tạm thời được áp dụng từ ngày 29.12 đến khi có thông báo thay thế.",
+              "Đối với đường Máy Tơ (đoạn từ đường Nguyễn Trãi đến đường Trần Khánh Dư), tổ chức giao thông một chiều đối với xe ô tô theo hướng từ đường Nguyễn Trãi đi đường Trần Khánh Dư; các phương tiện khác lưu thông hai chiều."
+            ]
+          },
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B",
+            "published": "2026-12-29",
+            "evidence": [
+              "Theo Sở Xây dựng Hải Phòng, từ hôm nay 29/12, khu vực ngã sáu Máy Tơ sẽ điều chỉnh giao thông tạm thời đến khi có thông báo thay thế.",
+              "Đối với đường Trần Khánh Dư và đường Máy Tơ, ô tô chỉ được phép lưu thông 1 chiều, các phương tiện khác vẫn đi hai chiều.",
+              "Cụ thể, trên toàn tuyến Võ Thị Sáu, ô tô chỉ được lưu thông một chiều từ đường Nguyễn Trãi đến ngã sáu Máy Tơ; hai đường gom cầu Nguyễn Trãi chỉ lưu thông một chiều mỗi bên."
+            ]
+          }
+        ],
+        "start": "2026-12-29",
+        "street": "Máy Tơ",
+        "to_cross": "Trần Khánh Dư",
+        "turn": null,
+        "type": "ONEWAY",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": "Ngô Quyền"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "allowed_direction_dest": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "geometry_raw": [
+          [
+            20.8640941,
+            106.695272
+          ],
+          [
+            20.8641663,
+            106.6950425
+          ],
+          [
+            20.8644486,
+            106.694141
+          ],
+          [
+            20.8645401,
+            106.693846
+          ],
+          [
+            20.8647551,
+            106.6931383
+          ],
+          [
+            20.8647782,
+            106.6930596
+          ]
+        ],
+        "length_m": 242.1,
+        "way_nodes": [
+          1851180666,
+          11630746983,
+          2498262677,
+          11209278179,
+          8236535171,
+          1851180663
+        ],
+        "osm_blocked_tags": false,
+        "osm_oneway": {
+          "forward_m": 0.0,
+          "backward_m": 0.0,
+          "forward_way_ids": [],
+          "backward_way_ids": []
+        },
+        "osm_highway_values": [
+          "tertiary"
+        ]
+      },
+      "match_error": null,
+      "level": "SOFT",
+      "level_reason": null,
+      "banned": "backward",
+      "valhalla_banned": {
+        "motor_scooter": {
+          "straight_through": true,
+          "coverage": 1.0,
+          "route_km": 0.242
+        },
+        "auto": {
+          "straight_through": true,
+          "coverage": 1.0,
+          "route_km": 0.242
+        },
+        "osm_knows": false
+      },
+      "osm_knows": false,
+      "valhalla_allowed": {
+        "motor_scooter": {
+          "direct": true,
+          "coverage": 1.0,
+          "route_km": 0.242
+        },
+        "auto": {
+          "direct": true,
+          "coverage": 1.0,
+          "route_km": 0.242
+        },
+        "suspect_direction": false,
+        "scooter_only_divergence": false
+      }
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Hải Phòng",
+        "daily_hours": "06:00-08:00,16:30-18:30",
+        "end": null,
+        "from_cross": null,
+        "note": "TB 891/TB-SXD 25/12/2026 Hai Phong, ap dung 29/12/2026 den khi co thong bao thay the, thi cong cau Nguyen Trai. Bao Hai Phong (ngoai whitelist) khop chi tiet; VOV Giao thong tom tat. Cam o to re trai Điện Biên Phủ -> Trần Khánh Dư gio cao diem.",
+        "notice_no": "891/TB-SXD",
+        "sources": [
+          {
+            "url": "https://laodong.vn/xa-hoi/tu-2912-hai-phong-dieu-chinh-giao-thong-nhieu-tuyen-duong-quanh-cau-nguyen-trai-1823080.ldo",
+            "tier": "B",
+            "published": "2026-12-26",
+            "evidence": [
+              "Theo thông báo của Sở Xây dựng, phương án phân luồng giao thông tạm thời được áp dụng từ ngày 29.12 đến khi có thông báo thay thế.",
+              "Đường Điện Biên Phủ cấm xe ô tô từ đường Điện Biên Phủ rẽ trái vào đường Trần Khánh Dư trong các khung giờ cao điểm buổi sáng từ 6h đến 8h và buổi chiều từ 16h30 đến 18h30. Tương tự, trên đường Đà Nẵng, cấm xe ô tô từ đường Đà Nẵng rẽ trái vào đường Phạm Minh Đức trong các khung giờ cao điểm nêu trên."
+            ]
+          },
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B",
+            "published": "2026-12-29",
+            "evidence": [
+              "Theo Sở Xây dựng Hải Phòng, từ hôm nay 29/12, khu vực ngã sáu Máy Tơ sẽ điều chỉnh giao thông tạm thời đến khi có thông báo thay thế.",
+              "Đặc biệt, trong 2 khung giờ cao điểm 6h-8h và 16h30-18h30 hằng ngày sẽ cấm ô tô rẽ trái từ đường Điện Biên Phủ vào đường Trần Khánh Dư và từ đường Đà Nẵng vào đường Phạm Minh Đức."
+            ]
+          }
+        ],
+        "start": "2026-12-29",
+        "street": "Điện Biên Phủ",
+        "to_cross": null,
+        "turn": "từ Điện Biên Phủ rẽ trái sang Trần Khánh Dư bị cấm",
+        "type": "TURN_BAN",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": "Ngô Quyền"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "turn": {
+          "from": [
+            [
+              20.861501762612612,
+              106.69169613733976
+            ],
+            [
+              20.8614825,
+              106.692273
+            ]
+          ],
+          "via": [
+            20.8614825,
+            106.692273
+          ],
+          "to": [
+            [
+              20.8614825,
+              106.692273
+            ],
+            [
+              20.861949199438676,
+              106.69251228955677
+            ]
+          ],
+          "kind": "no_left_turn"
+        },
+        "check_from": [
+          20.8615314,
+          106.6905006
+        ],
+        "check_to": [
+          20.8622904,
+          106.6925939
+        ],
+        "via_node": 1851209867,
+        "via_approx": false,
+        "via_directed_ok": true,
+        "turn_angle_deg": -50.3
+      },
+      "match_error": null,
+      "level": "SOFT",
+      "level_reason": null,
+      "valhalla_banned": {
+        "motor_scooter": {
+          "straight_through": true,
+          "coverage": 1.0,
+          "route_km": 0.342
+        },
+        "auto": {
+          "straight_through": true,
+          "coverage": 1.0,
+          "route_km": 0.342
+        },
+        "osm_knows": false
+      },
+      "osm_knows": false
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Hải Phòng",
+        "daily_hours": "06:00-08:00,16:30-18:30",
+        "end": null,
+        "from_cross": null,
+        "note": "TB 891/TB-SXD 25/12/2026 Hai Phong, ap dung 29/12/2026 den khi co thong bao thay the, thi cong cau Nguyen Trai. Bao Hai Phong (ngoai whitelist) khop chi tiet; VOV Giao thong tom tat. Cam o to re trai Đà Nẵng -> Phạm Minh Đức gio cao diem.",
+        "notice_no": "891/TB-SXD",
+        "sources": [
+          {
+            "url": "https://laodong.vn/xa-hoi/tu-2912-hai-phong-dieu-chinh-giao-thong-nhieu-tuyen-duong-quanh-cau-nguyen-trai-1823080.ldo",
+            "tier": "B",
+            "published": "2026-12-26",
+            "evidence": [
+              "Theo thông báo của Sở Xây dựng, phương án phân luồng giao thông tạm thời được áp dụng từ ngày 29.12 đến khi có thông báo thay thế.",
+              "Đường Điện Biên Phủ cấm xe ô tô từ đường Điện Biên Phủ rẽ trái vào đường Trần Khánh Dư trong các khung giờ cao điểm buổi sáng từ 6h đến 8h và buổi chiều từ 16h30 đến 18h30. Tương tự, trên đường Đà Nẵng, cấm xe ô tô từ đường Đà Nẵng rẽ trái vào đường Phạm Minh Đức trong các khung giờ cao điểm nêu trên."
+            ]
+          },
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B",
+            "published": "2026-12-29",
+            "evidence": [
+              "Theo Sở Xây dựng Hải Phòng, từ hôm nay 29/12, khu vực ngã sáu Máy Tơ sẽ điều chỉnh giao thông tạm thời đến khi có thông báo thay thế.",
+              "Đặc biệt, trong 2 khung giờ cao điểm 6h-8h và 16h30-18h30 hằng ngày sẽ cấm ô tô rẽ trái từ đường Điện Biên Phủ vào đường Trần Khánh Dư và từ đường Đà Nẵng vào đường Phạm Minh Đức."
+            ]
+          }
+        ],
+        "start": "2026-12-29",
+        "street": "Đà Nẵng",
+        "to_cross": null,
+        "turn": "từ Đà Nẵng rẽ trái sang Phạm Minh Đức bị cấm",
+        "type": "TURN_BAN",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": "Ngô Quyền"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "turn_dest": true,
+          "turn_verb": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": {
+        "turn": {
+          "from": [
+            [
+              20.861487692163553,
+              106.69317909517689
+            ],
+            [
+              20.861495,
+              106.6926017
+            ]
+          ],
+          "via": [
+            20.861495,
+            106.6926017
+          ],
+          "to": [
+            [
+              20.861495,
+              106.6926017
+            ],
+            [
+              20.861008578473857,
+              106.69243132042673
+            ]
+          ],
+          "kind": "no_left_turn"
+        },
+        "check_from": [
+          20.8614775,
+          106.6939782
+        ],
+        "check_to": [
+          20.8593656,
+          106.6923603
+        ],
+        "via_node": 1851209871,
+        "via_approx": false,
+        "via_directed_ok": true,
+        "turn_angle_deg": -51.1
+      },
+      "match_error": null,
+      "level": "SOFT",
+      "level_reason": null,
+      "valhalla_banned": {
+        "motor_scooter": {
+          "straight_through": false,
+          "coverage": 0.154,
+          "route_km": 0.32
+        },
+        "auto": {
+          "straight_through": true,
+          "coverage": 1.0,
+          "route_km": 0.441
+        },
+        "osm_knows": false
+      },
+      "osm_knows": false
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Hồ Chí Minh",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": "Mỹ Phước - Tân Vạn",
+        "note": "Vanh dai 3 tren cao ~17km nut giao cao toc HCM-Long Thanh-Dau Giay (Long Truong/HLD) den nut giao Tan Van, khai thac giai doan 1 tu 12h 28/12/2026 (Dan Tri: mo luu thong 15h 28/12), chi o to duoi 16 cho + tai duoi 1,5 tan; chua loi len/xuong Long Binh/QL1. Kiem OSM 2026-12-28: tuyen chinh way 1134512019/1134512020 da highway=motorway, khong access=no, hgv=no, bus:conditional seats>16, maxspeed 80 - OSM da mo, du kien khong can NEW_ROAD_OPEN.",
+        "notice_no": null,
+        "sources": [
+          {
+            "url": "https://tuoitre.vn/thong-xe-17km-tuyen-chinh-vanh-dai-3-tphcm-giam-un-tac-cua-ngo-phia-dong-ket-noi-den-san-bay-long-thanh-100261228083352762.htm",
+            "tier": "B",
+            "published": "2026-12-28",
+            "evidence": [
+              "Ngày 28-12, Ban Quản lý đầu tư xây dựng các công trình giao thông TP.HCM phối hợp với Sở Xây dựng TP.HCM cùng các cơ quan liên quan tổ chức buổi lễ thông xe 17km tuyến chính đường Vành đai 3 TP.HCM (đoạn từ nút giao với cao tốc TP.HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn), thuộc dự án đường vành đai 3 đoạn qua TP.HCM.",
+              "Ông Nguyễn Anh Minh - Giám đốc Ban Quản lý đầu tư xây dựng các công trình giao thông TP.HCM - cho biết đoạn tuyến thông xe dài khoảng 17km, đi trên cao với 4 làn xe, vận tốc khai thác 80km/h, qua các phường: Long Trường, Long Phước, Long Bình và Đông Hòa (TP.HCM). Điểm đầu kết nối với cầu Nhơn Trạch, điểm cuối kết nối vào đường Mỹ Phước - Tân Vạn."
+            ]
+          },
+          {
+            "url": "https://nhandan.vn/chinh-thuc-thong-xe-17km-tuyen-chinh-duong-vanh-dai-3-thanh-pho-ho-chi-minh-post1013792.html",
+            "tier": "B",
+            "published": "2026-12-28",
+            "evidence": [
+              "Theo phương án tổ chức giao thông, từ 12 giờ ngày 28/12, giai đoạn 1 tuyến chính Vành đai 3 Thành phố Hồ Chí Minh bắt đầu lưu thông. Tuyến chỉ cho xe ô-tô dưới 16 chỗ và xe tải dưới 1,5 tấn lưu thông."
+            ]
+          }
+        ],
+        "start": "2026-12-28",
+        "street": "Đường vành đai 3 Thành phố Hồ Chí Minh",
+        "to_cross": "Cao tốc TP.HCM - Long Thành - Dầu Giây",
+        "turn": null,
+        "type": "NEW_ROAD_OPEN",
+        "vehicles": [
+          "car"
+        ],
+        "ward_or_district": "Long Trường - Đông Hòa"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://tuoitre.vn/thong-xe-17km-tuyen-chinh-vanh-dai-3-tphcm-giam-un-tac-cua-ngo-phia-dong-ket-noi-den-san-bay-long-thanh-100261228083352762.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://nhandan.vn/chinh-thuc-thong-xe-17km-tuyen-chinh-duong-vanh-dai-3-thanh-pho-ho-chi-minh-post1013792.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "cross_not_found:Cao tốc TP.HCM - Long Thành - Dầu Giây",
+      "level": "REJECT",
+      "level_reason": "cross_not_found:Cao tốc TP.HCM - Long Thành - Dầu Giây"
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Lạng Sơn",
+        "daily_hours": null,
+        "end": "2027-02-24",
+        "from_cross": null,
+        "note": "Quet sau Lang Son: QL279 Km156+100-Km156+200 xa Chi Lang, so tan dan 22/12/2026-24/2/2027 phuc vu thi cong xu ly sat lo da, So Xay dung phan luong tam thoi qua doan tuyen; bai khong neu huong cam/segment giao cat, doan ghi theo Km - mo hinh Km chua co.",
+        "notice_no": null,
+        "sources": [
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/lang-son-so-tan-nguoi-dan-khoi-khu-vuc-nguy-co-sat-lo-da-tren-quoc-lo-279-d58261.html",
+            "tier": "B",
+            "published": "2026-12-29",
+            "evidence": [
+              "Ngày 29/12, UBND xã Chi Lăng thông tin ban hành thông báo di dời tạm thời với các hộ dân sinh sống gần khu vực thi công xử lý sạt lở đá từ Km156+100 đến Km156+200 trên Quốc lộ 279.",
+              "Để phục vụ thi công, Sở Xây dựng tỉnh Lạng Sơn cũng tổ chức phân luồng giao thông tạm thời qua đoạn tuyến trên.",
+              "Công tác sơ tán được triển khai từ ngày 22/12/2026, dự kiến kéo dài đến hết ngày 24/2/2027 hoặc đến khi công trình hoàn thành, được cơ quan chức năng thẩm định và xác nhận bảo đảm an toàn."
+            ]
+          }
+        ],
+        "start": "2026-12-22",
+        "street": "Quốc lộ 279",
+        "to_cross": null,
+        "turn": null,
+        "type": "ROAD_CLOSED",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": "Chi Lăng"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://vovgiaothong.vn/newsaudio/lang-son-so-tan-nguoi-dan-khoi-khu-vuc-nguy-co-sat-lo-da-tren-quoc-lo-279-d58261.html",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "missing_from_cross",
+      "level": "REJECT",
+      "level_reason": "missing_from_cross"
+    }
+  ]
+}

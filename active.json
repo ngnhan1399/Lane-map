@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T05:34:00+07:00",
-  "osm_date": "2026-12-26",
+  "generated_at": "2026-12-30T05:19:21+07:00",
+  "osm_date": "2026-12-28",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
     {
@@ -88,7 +88,7 @@
       "turn": null,
       "osm_knows": true,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
         "tier": "A",
@@ -340,7 +340,7 @@
       "turn": null,
       "osm_knows": true,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
         "tier": "A",
@@ -438,7 +438,7 @@
       },
       "osm_knows": true,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
         "tier": "A",
@@ -536,7 +536,7 @@
       },
       "osm_knows": true,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
         "tier": "A",
@@ -636,7 +636,7 @@
       },
       "osm_knows": true,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
         "tier": "A",
@@ -2522,7 +2522,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-ngay-27-11-d57041.html",
         "tier": "B",
@@ -2686,7 +2686,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
         "tier": "A",
@@ -2768,7 +2768,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://ttbc-hcm.gov.vn/print/1022128.html",
         "tier": "A",
@@ -2850,7 +2850,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://hanoimoi.vn/du-an-vanh-dai-4-la-kinh-nghiem-de-ha-noi-trien-khai-duong-vanh-dai-5-1766588.html",
         "tier": "B",
@@ -2978,7 +2978,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://thanhnien.vn/cau-n4-mo-huong-moi-giao-thong-tai-nut-giao-an-phu-thay-doi-ra-sao-185260824165538043.htm",
         "tier": "B",
@@ -3034,7 +3034,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://dantri.com.vn/bat-dong-san/toan-canh-duong-vanh-dai-ha-noi-tuyen-da-khep-kin-tuyen-con-dang-do-20261126014020516.htm",
         "tier": "B",
@@ -3096,7 +3096,7 @@
       "turn": null,
       "osm_knows": false,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-30",
       "source": {
         "url": "https://dantri.com.vn/bat-dong-san/toan-canh-duong-vanh-dai-ha-noi-tuyen-da-khep-kin-tuyen-con-dang-do-20261126014020516.htm",
         "tier": "B",
@@ -13571,6 +13571,254 @@
           "tier": "B",
           "notice_no": null,
           "published": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "hai-phong-oneway-may-to-nguyen-trai-tran-khanh-du",
+      "city": "Hải Phòng",
+      "type": "ONEWAY",
+      "level": "SOFT",
+      "vehicles": [
+        "car"
+      ],
+      "start": "2026-12-29",
+      "end": null,
+      "daily_hours": null,
+      "street": "Máy Tơ",
+      "from_cross": "Nguyễn Trãi",
+      "to_cross": "Trần Khánh Dư",
+      "geometry": [
+        [
+          20.8640941,
+          106.695272
+        ],
+        [
+          20.8641663,
+          106.6950425
+        ],
+        [
+          20.8642369,
+          106.6948171
+        ],
+        [
+          20.8643074,
+          106.6945918
+        ],
+        [
+          20.864378,
+          106.6943664
+        ],
+        [
+          20.8644486,
+          106.694141
+        ],
+        [
+          20.8644944,
+          106.6939935
+        ],
+        [
+          20.8645401,
+          106.693846
+        ],
+        [
+          20.8646118,
+          106.6936101
+        ],
+        [
+          20.8646834,
+          106.6933742
+        ],
+        [
+          20.8647551,
+          106.6931383
+        ],
+        [
+          20.8647782,
+          106.6930596
+        ]
+      ],
+      "banned": "backward",
+      "turn": null,
+      "osm_knows": false,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "source": {
+        "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+        "tier": "B",
+        "notice_no": "891/TB-SXD",
+        "published": "2026-12-29"
+      },
+      "sources": [
+        {
+          "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+          "tier": "B",
+          "notice_no": "891/TB-SXD",
+          "published": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "hai-phong-turn-ban-dien-bien-phu-tran-khanh-du",
+      "city": "Hải Phòng",
+      "type": "TURN_BAN",
+      "level": "SOFT",
+      "vehicles": [
+        "car"
+      ],
+      "start": "2026-12-29",
+      "end": null,
+      "daily_hours": "06:00-08:00,16:30-18:30",
+      "street": "Điện Biên Phủ",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          20.8615018,
+          106.6916961
+        ],
+        [
+          20.8614921,
+          106.6919846
+        ],
+        [
+          20.8614825,
+          106.692273
+        ],
+        [
+          20.8617158,
+          106.6923926
+        ],
+        [
+          20.8619492,
+          106.6925123
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            20.861501762612612,
+            106.69169613733976
+          ],
+          [
+            20.8614825,
+            106.692273
+          ]
+        ],
+        "via": [
+          20.8614825,
+          106.692273
+        ],
+        "to": [
+          [
+            20.8614825,
+            106.692273
+          ],
+          [
+            20.861949199438676,
+            106.69251228955677
+          ]
+        ],
+        "kind": "no_left_turn"
+      },
+      "osm_knows": false,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "source": {
+        "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+        "tier": "B",
+        "notice_no": "891/TB-SXD",
+        "published": "2026-12-29"
+      },
+      "sources": [
+        {
+          "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+          "tier": "B",
+          "notice_no": "891/TB-SXD",
+          "published": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "hai-phong-turn-ban-da-nang-pham-minh-duc",
+      "city": "Hải Phòng",
+      "type": "TURN_BAN",
+      "level": "SOFT",
+      "vehicles": [
+        "car"
+      ],
+      "start": "2026-12-29",
+      "end": null,
+      "daily_hours": "06:00-08:00,16:30-18:30",
+      "street": "Đà Nẵng",
+      "from_cross": null,
+      "to_cross": null,
+      "geometry": [
+        [
+          20.8614877,
+          106.6931791
+        ],
+        [
+          20.8614913,
+          106.6928904
+        ],
+        [
+          20.861495,
+          106.6926017
+        ],
+        [
+          20.8612518,
+          106.6925165
+        ],
+        [
+          20.8610086,
+          106.6924313
+        ]
+      ],
+      "banned": null,
+      "turn": {
+        "from": [
+          [
+            20.861487692163553,
+            106.69317909517689
+          ],
+          [
+            20.861495,
+            106.6926017
+          ]
+        ],
+        "via": [
+          20.861495,
+          106.6926017
+        ],
+        "to": [
+          [
+            20.861495,
+            106.6926017
+          ],
+          [
+            20.861008578473857,
+            106.69243132042673
+          ]
+        ],
+        "kind": "no_left_turn"
+      },
+      "osm_knows": false,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "source": {
+        "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+        "tier": "B",
+        "notice_no": "891/TB-SXD",
+        "published": "2026-12-29"
+      },
+      "sources": [
+        {
+          "url": "https://vovgiaothong.vn/newsaudio/ban-tin-nha-chuc-trach-thong-bao-29-12-ha-noi-mien-phi-ve-phuong-tien-cong-cong-dip-tet-2027-d58238.html",
+          "tier": "B",
+          "notice_no": "891/TB-SXD",
+          "published": "2026-12-29"
         }
       ]
     }
