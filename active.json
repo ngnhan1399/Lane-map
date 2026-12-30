@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T05:19:21+07:00",
-  "osm_date": "2026-12-28",
+  "generated_at": "2026-12-31T05:07:51+07:00",
+  "osm_date": "2026-12-29",
   "attribution": "© OpenStreetMap contributors (ODbL). Overlay compiled from official notices and press reports; see logs/ for sources.",
   "records": [
     {
@@ -13819,6 +13819,66 @@
           "tier": "B",
           "notice_no": "891/TB-SXD",
           "published": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "ho-chi-minh-oneway-le-thi-hong-nguyen-oanh-hem-136-nguyen-oanh",
+      "city": "Hồ Chí Minh",
+      "type": "ONEWAY",
+      "level": "SOFT",
+      "vehicles": [
+        "all"
+      ],
+      "start": "2026-12-31",
+      "end": null,
+      "daily_hours": null,
+      "street": "Lê Thị Hồng",
+      "from_cross": "Nguyễn Oanh",
+      "to_cross": "Hẻm 136 Nguyễn Oanh",
+      "geometry": [
+        [
+          10.8308755,
+          106.6776466
+        ],
+        [
+          10.831029,
+          106.6776695
+        ],
+        [
+          10.8310956,
+          106.6776816
+        ],
+        [
+          10.8313026,
+          106.6777193
+        ],
+        [
+          10.8315171,
+          106.6777203
+        ],
+        [
+          10.8317316,
+          106.6777213
+        ]
+      ],
+      "banned": "backward",
+      "turn": null,
+      "osm_knows": false,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "source": {
+        "url": "https://tuoitre.vn/tphcm-ap-dung-loat-dieu-chinh-giao-thong-khu-vuc-go-vap-tu-ngay-mai-31-12-100261230172107335.htm",
+        "tier": "B",
+        "notice_no": null,
+        "published": "2026-12-30"
+      },
+      "sources": [
+        {
+          "url": "https://tuoitre.vn/tphcm-ap-dung-loat-dieu-chinh-giao-thong-khu-vuc-go-vap-tu-ngay-mai-31-12-100261230172107335.htm",
+          "tier": "B",
+          "notice_no": null,
+          "published": "2026-12-30"
         }
       ]
     }
