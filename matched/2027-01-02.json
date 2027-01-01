@@ -1,0 +1,179 @@
+{
+  "run_date": "2027-01-02",
+  "today": "2027-01-02",
+  "results": [
+    {
+      "record": {
+        "allowed_direction": "từ Võ Chí Công đến Nguyễn Hữu Thọ",
+        "backlog": false,
+        "city": "Đà Nẵng",
+        "daily_hours": null,
+        "end": null,
+        "from_cross": "Nguyễn Hữu Thọ",
+        "note": "Da Nang kiem dinh cau Nguyen Tri Phuong: cam xe tai chuyen cho tren 3,5 tan 24/24 huong Nguyen Huu Tho -> Vo Chi Cong tu 12h 2/1/2027 den khi co thong bao moi; chieu nguoc lai giu nguyen. Nguon A danang.gov.vn (Sở Xây dựng thông báo); baodanang.vn ngoai whitelist khop chi tiet, khong tinh hang. Schema VEHICLE_BAN khong co nguong tai trong, ghi o note.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Cấm xe có khối lượng chuyên chở trên 3,5 tấn lưu thông 24/24 giờ trên cầu Nguyễn Tri Phương - hướng từ đường Nguyễn Hữu Thọ đến đường Võ Chí Công; thời gian cấm từ 12 giờ ngày 2/1/2027 đến khi có thông báo mới.",
+              "Hướng ngược lại (từ đường Võ Chí Công đến đường Nguyễn Hữu Thọ) sẽ giữ nguyên hiện trạng tổ chức giao thông."
+            ],
+            "published": "2027-01-01",
+            "tier": "A",
+            "url": "https://danang.gov.vn/web/dng/-/phan-luong-giao-thong-phuc-vu-cong-tac-kiem-dinh-cau-nguyen-tri-phuong"
+          }
+        ],
+        "start": "2027-01-02",
+        "street": "Nguyễn Tri Phương",
+        "to_cross": "Võ Chí Công",
+        "turn": null,
+        "type": "VEHICLE_BAN",
+        "vehicles": [
+          "truck"
+        ],
+        "ward_or_district": "Cẩm Lệ, Hòa Xuân"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://danang.gov.vn/web/dng/-/phan-luong-giao-thong-phuc-vu-cong-tac-kiem-dinh-cau-nguyen-tri-phuong",
+            "tier": "A"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "no_intersection:Võ Chí Công",
+      "level": "REJECT",
+      "level_reason": "no_intersection:Võ Chí Công"
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Khánh Hòa",
+        "daily_hours": null,
+        "end": "2027-01-03",
+        "from_cross": null,
+        "note": "Khanh Hoa: tam ngung luu thong qua cau go Phu Kieng 2/1-3/1/2027 de thao do tam thoi nhip cau, lai dat sa lan thi cong cau moi. Bai khong neu duong cat hai dau cau - mo hinh thieu from/to. Chi 1 nguon B baoxaydung.vn.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "UBND phường Tây Nha Trang (Khánh Hòa) thông báo tạm ngừng lưu thông qua cầu gỗ Phú Kiểng từ ngày 2/1 đến ngày 3/1/2027 nhằm phục vụ công tác tháo dỡ tạm thời nhịp cầu, mở luồng lai dắt sà lan và tập kết thiết bị thi công dự án cầu Phú Kiểng mới.",
+              "Ngày 1/1, UBND phường Tây Nha Trang ban hành Thông báo về việc tạm ngừng lưu thông qua cầu gỗ Phú Kiểng để phục vụ thi công dự án cầu Phú Kiểng trên địa bàn phường. Trong thời gian trên, toàn bộ người dân và phương tiện sẽ không được phép qua cầu gỗ Phú Kiểng."
+            ],
+            "published": "2027-01-01",
+            "tier": "B",
+            "url": "https://baoxaydung.vn/print/khanh-hoa-tam-ngung-luu-thong-qua-cau-go-phu-kieng-de-phuc-vu-thi-cong-cau-moi-192270101153012738.htm"
+          }
+        ],
+        "start": "2027-01-02",
+        "street": "Cầu gỗ Phú Kiểng",
+        "to_cross": null,
+        "turn": null,
+        "type": "ROAD_CLOSED",
+        "vehicles": [
+          "all"
+        ],
+        "ward_or_district": "Tây Nha Trang"
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://baoxaydung.vn/print/khanh-hoa-tam-ngung-luu-thong-qua-cau-go-phu-kieng-de-phuc-vu-thi-cong-cau-moi-192270101153012738.htm",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "missing_from_cross",
+      "level": "REJECT",
+      "level_reason": "missing_from_cross"
+    },
+    {
+      "record": {
+        "allowed_direction": null,
+        "backlog": false,
+        "city": "Huế",
+        "daily_hours": null,
+        "end": "2027-06-30",
+        "from_cross": "La Sơn",
+        "note": "Cao toc La Son-Hoa Lien (Hue-Da Nang, 66 km): tiep tuc cam xe khach tu 9 cho va xe tai tu 6 truc 1/1/2027-30/6/2027 toan tuyen. Nay du 2 nguon B (baoxaydung 30/12 + tuoitre 1/1) nhung tuyen xuyen 2 tinh, doan dai hon gioi han gan - chay lai de xac nhan REJECT, pending han 2027-01-07 giu nguyen.",
+        "notice_no": null,
+        "sources": [
+          {
+            "evidence": [
+              "Ngày 30/12, Ban QLDA đường Hồ Chí Minh vừa có thông báo kéo dài thời gian tổ chức giao thông tạm thời trên tuyến cao tốc đoạn La Sơn - Hòa Liên từ ngày 1/1 đến 30/6/2027 để đảm bảo an toàn trong quá trình thi công khắc phục sạt trượt.",
+              "Ban QLDA đường Hồ Chí Minh cho hay, nhằm đảm bảo an toàn cho người và phương tiện tham gia giao thông trong suốt thời gian thi công tiếp theo, từ ngày 1/1 đến ngày 30/6/2027, tuyến cao tốc La Sơn - Hòa Liên tiếp tục cấm xe khách từ 9 chỗ ngồi trở lên và xe tải từ 6 trục trở lên lưu thông."
+            ],
+            "published": "2026-12-30",
+            "tier": "B",
+            "url": "https://baoxaydung.vn/print/gia-han-cam-xe-khach-tu-9-cho-va-xe-tai-tu-6-truc-tren-cao-toc-la-son-hoa-lien-192261230161338822.htm"
+          },
+          {
+            "evidence": [
+              "Phương án này áp dụng từ ngày 1-1-2027 đến hết ngày 30-6-2027 để phục vụ thi công xử lý sạt trượt và hệ thống giao thông thông minh.",
+              "Cụ thể, cấm xe khách từ 9 chỗ ngồi trở lên và xe tải từ 6 trục trở lên lưu thông trên tuyến."
+            ],
+            "published": "2027-01-01",
+            "tier": "B",
+            "url": "https://tuoitre.vn/print/cao-toc-la-son-hoa-lien-ap-dung-toc-do-toi-da-60km-h-cam-mot-so-loai-xe-10027010110593766.htm"
+          }
+        ],
+        "start": "2027-01-01",
+        "street": "Cao tốc La Sơn - Hòa Liên",
+        "to_cross": "Hòa Liên",
+        "turn": null,
+        "type": "VEHICLE_BAN",
+        "vehicles": [
+          "coach",
+          "truck"
+        ],
+        "ward_or_district": null
+      },
+      "evidence": {
+        "valid_sources": [
+          {
+            "url": "https://baoxaydung.vn/print/gia-han-cam-xe-khach-tu-9-cho-va-xe-tai-tu-6-truc-tren-cao-toc-la-son-hoa-lien-192261230161338822.htm",
+            "tier": "B"
+          },
+          {
+            "url": "https://tuoitre.vn/print/cao-toc-la-son-hoa-lien-ap-dung-toc-do-toi-da-60km-h-cam-mot-so-loai-xe-10027010110593766.htm",
+            "tier": "B"
+          }
+        ],
+        "field_checks": {
+          "street": true,
+          "from_cross": true,
+          "to_cross": true,
+          "start": true,
+          "start_via_published": false,
+          "core_single_article": true
+        },
+        "reject_reason": null
+      },
+      "match": null,
+      "match_error": "street_not_found",
+      "level": "REJECT",
+      "level_reason": "street_not_found"
+    }
+  ]
+}
