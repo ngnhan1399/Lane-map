@@ -38,5 +38,10 @@
     "id": "hanoi-new-road-open-duong-dinh-nghe-keo-dai-w771909991",
     "reason": "osm_already_open",
     "retired_date": "2026-12-28"
+  },
+  {
+    "id": "hcm-road-closed-nguyen-binh-khiem-nguyen-hien-dai-lo-dai-hoc",
+    "reason": "end_passed",
+    "retired_date": "2027-01-02"
   }
 ]
